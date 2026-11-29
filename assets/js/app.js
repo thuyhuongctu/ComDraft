@@ -135,6 +135,11 @@
       if (b.dataset.trang === t_) b.setAttribute('aria-current', 'page');
       else b.removeAttribute('aria-current');
     });
+    // Các bước của tour chỉ trỏ vào nội dung trang chủ (xem BUOC trong tour.js),
+    // nên nút gọi tour ở trang khác vừa vô dụng vừa che mất nút "Bắt đầu"/"Tiếp"
+    // của bài làm (dieu-huong nằm ngay góc dưới-phải, trùng chỗ nút tour nổi).
+    var tg = $('#tour-goi');
+    if (tg) tg.classList.toggle('an', t_ !== 'nha');
     ve();
   }
 
