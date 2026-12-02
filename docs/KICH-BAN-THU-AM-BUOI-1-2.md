@@ -10,7 +10,8 @@ Lời đọc bám theo slide Chương 1 và Chương 2 đang có trong ứng d�
 - Thu bằng điện thoại trong phòng kín, để máy cách miệng khoảng một gang tay, tắt quạt.
 - Gặp dòng **[chuyển trang]** thì ngừng khoảng hai giây rồi đọc tiếp; chỗ ngừng ấy là mốc đổi slide.
 - Đọc vấp thì ngừng hai giây và đọc lại cả câu, không cần thu lại từ đầu.
-- Tốc độ nói như khi giảng trên lớp. Mỗi kịch bản dài 4 – 5 phút.
+- Tốc độ nói như khi giảng trên lớp. Mỗi kịch bản dài 325 – 548 tiếng, đọc hết khoảng 2 – 4 phút;
+  video 3 và 4 ngắn nhất vì mỗi mục chỉ có một, hai trang slide.
 
 | Video | Mục đề cương | Trang slide | Tệp | Dùng ở |
 |---|---|---|---|---|
