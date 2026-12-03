@@ -147,6 +147,13 @@ Hai phép soát ấy là lưới, không phải chứng minh. Chúng đã để 
 (chữ Việt không dấu), và có lần nhánh ghi bỏ qua hẳn việc tráo hình mà vẫn báo
 đủ. **Vẫn phải dựng ra ảnh và nhìn.**
 
+**Mã QR trên slide phải quét được thật.** Trang 15 bộ slide giới thiệu từng mang một mã QR
+do công cụ tạo ảnh vẽ ra, nhìn giống mã QR nhưng quét không ra gì. Đã thay bằng mã thật trỏ
+tới `https://comdraft.jemappellehuong.com/` (sinh bằng `segno`, mỗi ô đúng 4 điểm ảnh để không
+bị nội suy làm nhoè). Thêm hay sửa mã QR thì giải mã thử bằng `cv2.QRCodeDetector` ở cỡ
+1280 và 960 trước khi đưa lên; ảnh do công cụ tạo ra có hình mã QR thì coi như mã giả cho tới
+khi quét được.
+
 **Đổi tệp trong `assets/` thì nâng `PHIEN_BAN` trong `sw.js`.** Quên là máy sinh
 viên vẫn dùng bản cũ trong bộ nhớ đệm, sửa xong cũng như không.
 
@@ -191,6 +198,7 @@ tay tệp kết quả** — sửa tay thì lần chạy sau đè mất:
 | `build_decks.js` + `build_ch5_practice.js` | Nội dung gốc của tám deck |
 | `apply_upgrade.py` (dùng `upgrade_decks.py`, `notes_data.py`) | Ghi chú giảng bài, slide phân cách, slide số liệu |
 | `add_images.py` | Hình minh họa và ảnh nhân vật |
+| `dung_video_bai_giang.py` | Video bài giảng theo từng mục đề cương (`videos/BAI GIANG *.mp4` và `.vi.vtt`): ghép các đoạn giọng do giảng viên gửi với ảnh slide; lời và trang slide của từng đoạn ghi ở `videos/kich_ban_bai_giang.json`. Các tệp giọng gốc không nằm trong repo. Chỉ có phụ đề tiếng Việt, hình 1280×720 |
 | `dung_slide.py` | Tám bộ slide `.pptx` — chạy cả `build_decks.js`/`build_ch5_practice.js`, `apply_upgrade.py` rồi `add_images.py` theo đúng thứ tự |
 
 Dựng lại slide thì gọi một lệnh:

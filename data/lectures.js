@@ -11,9 +11,19 @@
    hiện ra sẽ kể một câu chuyện khác hẳn slide đang xem — ẩn tạm cho tới khi
    có video mới khớp nội dung. Video hướng dẫn ba bài thực hành (thucHanh)
    vẫn giữ vì slide th1-th3 chưa đổi, không bị lệch.
+
+   Trường baiGiang (từ 03/12/2026) là các video bài giảng theo từng mục của
+   đề cương: ghép từ tệp giọng do giảng viên gửi và ảnh slide đang hiển thị
+   (scripts/dung_video_bai_giang.py), nên khớp slide hiện tại. Chỉ có phụ đề
+   tiếng Việt (.vi.vtt), chưa có bản dịch tiếng Anh, vì vậy đặt chiViPhuDe để
+   trình xem không gắn một tệp .en.vtt không tồn tại. Hình 1280×720, đừng ghi
+   «Full HD» cho nhóm này.
    © Đỗ Thùy Hương, 2026. */
 var REPO = 'https://github.com/thuyhuongctu/ComDraft/raw/main/';
 var VIDEO = './videos/';
+/* Video «Giới thiệu học phần và hình thức thi»: không thuộc chương nào nên
+   không nằm trong danh mục dưới; app.js đặt nó cạnh bộ slide giới thiệu. */
+var VIDEO_GIOI_THIEU_HP = { tep: VIDEO + 'BAI%20GIANG%20-%20GIOI%20THIEU%20HOC%20PHAN%20VA%20HINH%20THUC%20THI.mp4', chiViPhuDe: true };
 
 registerLectures([
   {
@@ -22,7 +32,15 @@ registerLectures([
     en: 'An overview of business communication',
     tomTatVi: 'Bốn trụ cột giao tiếp kinh doanh, mô hình năm bước và nhiễu, phương tiện ngôn ngữ và phi ngôn ngữ (quy tắc 7-38-55), các hình thức giao tiếp, chẩn đoán nhiễu qua tình huống thực tế.',
     tomTatEn: 'The four pillars of business communication, the five-step model and noise, verbal and non-verbal channels (the 7-38-55 rule), forms of communication, diagnosing noise through a real scenario.',
-    slide: { bo: 'ch1' }
+    slide: { bo: 'ch1' },
+    baiGiang: [
+      { vi: '1.1 Khái niệm và tầm quan trọng của giao tiếp trong kinh doanh', en: '1.1 What business communication is and why it matters',
+        video: { tep: VIDEO + 'BAI%20GIANG%201.1%20-%20KHAI%20NIEM%20VA%20TAM%20QUAN%20TRONG.mp4', chiViPhuDe: true } },
+      { vi: '1.2 Các phương tiện giao tiếp', en: '1.2 Means of communication',
+        video: { tep: VIDEO + 'BAI%20GIANG%201.2%20-%20PHUONG%20TIEN%20GIAO%20TIEP.mp4', chiViPhuDe: true } },
+      { vi: '1.3 Các hình thức giao tiếp', en: '1.3 Forms of communication',
+        video: { tep: VIDEO + 'BAI%20GIANG%201.3%20-%20HINH%20THUC%20GIAO%20TIEP.mp4', chiViPhuDe: true } }
+    ]
   },
   {
     id: 'ch2', so: 2,

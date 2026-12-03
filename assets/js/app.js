@@ -567,6 +567,20 @@
     a.appendChild(x);
     a.addEventListener('click', function () { xem_slide(t('gt.tieude'), 'gt', null); });
     ds.appendChild(a);
+    // Video giới thiệu học phần và hình thức thi (data/lectures.js). Kiểm biến
+    // có tồn tại vì tệp dữ liệu nạp riêng, thiếu nó thì khối này vẫn phải vẽ được.
+    if (typeof VIDEO_GIOI_THIEU_HP !== 'undefined') {
+      var bv = el('button'); bv.type = 'button';
+      bv.appendChild(bieu_tuong('i-phat', 'bt'));
+      var xv = el('span');
+      xv.appendChild(el('b', null, t('gt.video')));
+      xv.appendChild(el('small', null, t('bai.baigiang.phu')));
+      bv.appendChild(xv);
+      bv.addEventListener('click', function () {
+        xem_video(t('gt.video'), VIDEO_GIOI_THIEU_HP.tep, null, VIDEO_GIOI_THIEU_HP.chiViPhuDe);
+      });
+      ds.appendChild(bv);
+    }
     d.appendChild(ds);
     return d;
   }
@@ -633,6 +647,15 @@
     }
 
     if (b.slide) ds.appendChild(muc_slide(t('bai.slide'), b.slide));
+    // Video bài giảng theo từng mục của đề cương, đặt ngay dưới slide vì người
+    // học xem video rồi mới làm nhiệm vụ. Nhãn phụ riêng: nhóm này 720p và chỉ
+    // có phụ đề tiếng Việt, không dùng chung câu «Full HD, hai phụ đề».
+    (b.baiGiang || []).forEach(function (x) {
+      var ten = t('bai.baigiang') + ' ' + (ngu() === 'en' ? x.en : x.vi);
+      ds.appendChild(muc_tn('i-phat', ten, t('bai.baigiang.phu'), function () {
+        xem_video(ten, x.video.tep, x.video.taiVe, x.video.chiViPhuDe);
+      }));
+    });
     if (b.video) ds.appendChild(muc_video(t('bai.video'), b.video));
     (b.thucHanh || []).forEach(function (x) {
       var ten = ngu() === 'en' ? x.en : x.vi;
@@ -767,7 +790,9 @@
     hien();
   }
 
-  function xem_video(ten, tep, tai_ve) {
+  // chi_vi: video chỉ có phụ đề tiếng Việt (video bài giảng) — không gắn rãnh
+  // .en.vtt, kẻo trình duyệt đi tải một tệp không có và hiện nút phụ đề rỗng.
+  function xem_video(ten, tep, tai_ve, chi_vi) {
     var k = khung_xem(ten, tai_ve);
     var v = document.createElement('video');
     v.controls = true;
@@ -789,13 +814,16 @@
     pd_en.kind = 'subtitles'; pd_en.srclang = 'en'; pd_en.label = 'English';
     pd_en.src = tep.replace(/\.mp4$/, '.en.vtt');
     v.appendChild(pd_vi);
-    v.appendChild(pd_en);
+    if (!chi_vi) v.appendChild(pd_en);
     // Bật đúng phụ đề theo ngôn ngữ giao diện đang chọn lúc mở video. Nút
     // VI/EN nằm ở cột trái, bị khung xem (z-index 40, phủ kín màn hình) che
     // mất nên không đổi được trong lúc đang xem — không cần nghe sự kiện
     // đổi ngôn ngữ ở đây.
-    (ngu() === 'en' ? pd_en : pd_vi).track.mode = 'showing';
-    (ngu() === 'en' ? pd_vi : pd_en).track.mode = 'hidden';
+    if (chi_vi) pd_vi.track.mode = 'showing';
+    else {
+      (ngu() === 'en' ? pd_en : pd_vi).track.mode = 'showing';
+      (ngu() === 'en' ? pd_vi : pd_en).track.mode = 'hidden';
+    }
     // Máy nào không phát được (thiếu bộ giải mã, mạng đứt) thì nói rõ và
     // đưa đường dẫn tải về, chứ không để khung đen im lặng.
     v.addEventListener('error', function () {
