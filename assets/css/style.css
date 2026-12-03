@@ -770,7 +770,7 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
 .thanh-duoi { display: none; }
 @media (max-width: 840px) {
   .thanh-duoi {
-    display: grid; grid-template-columns: repeat(4, 1fr);
+    display: grid; grid-template-columns: repeat(5, 1fr);
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
     background: var(--mat); border-radius: 22px 22px 0 0;
     box-shadow: 0 -5px 22px rgba(172, 77, 51, .16);
@@ -1106,3 +1106,46 @@ html[data-theme="dark"] .hero-ban-do {
 .phieu .loi-gd:empty { min-height: 0; }
 .o-phut.o-mp { width: 150px; }
 .phieu .o-phong { max-width: 320px; margin-top: 12px; }
+
+/* ------------------------------------------------------- màn video bài giảng */
+.vd-tien-do { display: grid; gap: 12px; }
+.vd-dong { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; }
+.vd-dong small, .vd-het, .vd-chua { color: var(--chu-mo); font-size: 13px; }
+.vd-tien-do .nut { justify-self: start; text-align: left; max-width: 100%; }
+.vd-nhom { margin-top: 26px; scroll-margin-top: 14px; }
+.vd-nhom h2 { font-family: var(--head); font-size: 18px; margin: 0 0 12px; }
+.vd-nhom > .nut { margin-top: 14px; }
+.vd-chua { background: var(--mat-2); border-radius: var(--bo-nho); padding: 13px 15px; margin: 0; }
+.luoi-video { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.the-video {
+  display: flex; flex-direction: column; text-align: left; padding: 0; overflow: hidden;
+  border: none; cursor: pointer; font-family: var(--body); color: var(--chu);
+  background: var(--mat); border-radius: var(--bo-nho); box-shadow: var(--clay-nho);
+  transition: transform .16s var(--nhanh-ra);
+}
+.the-video:hover { transform: translateY(-2px); }
+.bia-video { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--mat-2); }
+.bia-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bia-video .phat {
+  position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; padding: 11px;
+  transform: translate(-50%, -50%); border-radius: 50%;
+  background: rgba(28, 24, 20, .62); color: #fff;
+}
+.bia-video .dai {
+  position: absolute; right: 8px; bottom: 8px; padding: 2px 7px; border-radius: 8px;
+  background: rgba(28, 24, 20, .78); color: #fff; font-size: 12px; font-weight: 600;
+}
+.chu-video { display: grid; gap: 3px; padding: 11px 14px 13px; }
+.chu-video b { font-size: 14.5px; line-height: 1.35; }
+.chu-video small { color: var(--chu-mo); font-size: 12px; }
+.chu-video .nhan { color: var(--chinh); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 11px; }
+.the-video.da-xem .bia-video img { opacity: .55; }
+.the-video.da-xem .chu-video small:last-child { color: var(--chinh); font-weight: 600; }
+@media (max-width: 560px) {
+  .luoi-video { grid-template-columns: 1fr; gap: 10px; }
+  .the-video { flex-direction: row; align-items: stretch; }
+  .bia-video { flex: none; width: 42%; max-width: 168px; aspect-ratio: auto; min-height: 84px; }
+  .bia-video .phat { width: 34px; height: 34px; padding: 8px; }
+  .chu-video { align-content: center; padding: 9px 12px; }
+  .thanh-duoi button { font-size: 10.5px; }
+}
