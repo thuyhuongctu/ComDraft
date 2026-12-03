@@ -44,7 +44,7 @@ registerBank({
         "Compromising on price and avoiding every other issue in the contract's content",
         "The stronger side imposing terms and the weaker side accepting unconditionally"
       ],
-      "explainEn": "Section 4.1: negotiation has a dual nature — cooperating so the pie exists and grows, and competing when dividing it."
+      "explainEn": "Section 4.1: negotiation has a dual nature: cooperating so the pie exists and grows, and competing when dividing it."
     },
     {
       "q": "Ba nguồn sức mạnh của người đàm phán gồm những yếu tố nào?",
@@ -224,7 +224,7 @@ registerBank({
         "The overlap between one side's acceptable limit and the other's",
         "The final deadline both sides agree the formal contract must be signed by"
       ],
-      "explainEn": "Section 4.2: ZOPA is the Zone Of Possible Agreement — the overlap between the two sides' limits; outside this zone, no agreement is feasible."
+      "explainEn": "Section 4.2: ZOPA is the Zone Of Possible Agreement, the overlap between the two sides' limits; outside this zone, no agreement is feasible."
     },
     {
       "q": "Trong giai đoạn chuẩn bị, mục tiêu đàm phán nên được xác định theo ba mức nào?",
@@ -244,7 +244,7 @@ registerBank({
         "The lead negotiator's target, the specialist department's target, and the note-taker's target",
         "An ideal target, an expected target, and a minimum target (the walk-away point)"
       ],
-      "explainEn": "Section 4.2: negotiation preparation requires setting three levels of target: ideal, expected, and minimum — the walk-away point."
+      "explainEn": "Section 4.2: negotiation preparation requires setting three levels of target: ideal, expected, and minimum (the walk-away point)."
     },
     {
       "q": "Giai đoạn nào được xem là quyết định khoảng 70% thành bại của cuộc đàm phán?",
@@ -600,7 +600,7 @@ registerBank({
       "qEn": "Which requirement is correct when negotiating as a team?",
       "aEn": [
         "Every member speaks up together, to show the whole team is highly unified",
-        "Clearly assign roles — lead, specialist, note-taker — and never let internal disagreement show in front of the partner",
+        "Clearly assign roles (lead, specialist, note-taker) and never let internal disagreement show in front of the partner",
         "The lead decides everything, and other members don't need to prepare any content beforehand",
         "A member who spots a teammate's mistake should contradict them right at the table"
       ],
@@ -724,7 +724,7 @@ registerBank({
         "Bring in an intermediary to decide on behalf of both sides",
         "Tan Thanh delivers ahead of schedule, in exchange for the importer paying 50% of the value upfront"
       ],
-      "explainEn": "Section 4.1: the difference in priorities (early cash versus on-season delivery) is traded so both sides gain — exactly the nature of integrative negotiation."
+      "explainEn": "Section 4.1: the difference in priorities (early cash versus on-season delivery) is traded so both sides gain, exactly the nature of integrative negotiation."
     },
     {
       "q": "Sau ba giờ tranh luận về giá cước, cuộc đàm phán giữa một công ty logistics và nhà máy thủy sản rơi vào bế tắc, không khí căng thẳng. Trưởng đoàn nên làm gì trước tiên?",
@@ -764,7 +764,7 @@ registerBank({
         "Show irritation and accuse the partner of dishonesty right at the table",
         "Accept the 20% price rise, to show goodwill for a long-term partnership"
       ],
-      "explainEn": "Section 4.3: this is a fake-deadline tactic; recognise it, verify it in writing, and don't let time pressure dictate your decision (section 4.1 — the power of time)."
+      "explainEn": "Section 4.3: this is a fake-deadline tactic; recognise it, verify it in writing, and don't let time pressure dictate your decision (section 4.1: the power of time)."
     },
     {
       "q": "Trước phiên đàm phán với một tập đoàn bán lẻ, nhóm của bạn mới chỉ chuẩn bị bảng giá sản phẩm. Theo yêu cầu của giai đoạn chuẩn bị, nội dung quan trọng còn thiếu là gì?",

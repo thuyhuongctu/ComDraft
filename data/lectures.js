@@ -90,7 +90,7 @@ registerLectures([
     slide: { bo: 'ch5' },
     thucHanh: [
       {
-        vi: 'Bài 1 — Thể thức văn bản', en: 'Lab 1 — Document formality',
+        vi: 'Bài 1: Thể thức văn bản', en: 'Lab 1: Document formality',
         slide: { bo: 'th1', taiVe: REPO + 'practice/bai-1-the-thuc.pptx' },
         video: {
           tep: VIDEO + 'HUONG%20DAN%20THUC%20HANH%20BAI%201%20-%20THE%20THUC%20VAN%20BAN.mp4',
@@ -98,7 +98,7 @@ registerLectures([
         }
       },
       {
-        vi: 'Bài 2 — Văn bản hành chính', en: 'Lab 2 — Administrative documents',
+        vi: 'Bài 2: Văn bản hành chính', en: 'Lab 2: Administrative documents',
         slide: { bo: 'th2', taiVe: REPO + 'practice/bai-2-hanh-chinh.pptx' },
         video: {
           tep: VIDEO + 'HUONG%20DAN%20THUC%20HANH%20BAI%202%20-%20VAN%20BAN%20HANH%20CHINH.mp4',
@@ -106,7 +106,7 @@ registerLectures([
         }
       },
       {
-        vi: 'Bài 3 — Văn bản thương mại', en: 'Lab 3 — Commercial documents',
+        vi: 'Bài 3: Văn bản thương mại', en: 'Lab 3: Commercial documents',
         slide: { bo: 'th3', taiVe: REPO + 'practice/bai-3-thuong-mai.pptx' },
         video: {
           tep: VIDEO + 'HUONG%20DAN%20THUC%20HANH%20BAI%203%20-%20VAN%20BAN%20THUONG%20MAI.mp4',

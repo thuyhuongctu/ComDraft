@@ -24,7 +24,7 @@ registerBank({
         "Written information conveyed in language or symbols, formed in the activities of agencies and organizations, and presented in the format and technique prescribed",
         "A document issued by a competent state agency containing general rules of conduct with binding effect"
       ],
-      "explainEn": "Section 5.1 — the exact definition in Decree 30/2020/ND-CP. It stresses three markers: written information, formed in the activities of an agency, and presented in the prescribed format and technique."
+      "explainEn": "Section 5.1: the exact definition in Decree 30/2020/ND-CP. It stresses three markers: written information, formed in the activities of an agency, and presented in the prescribed format and technique."
     },
     {
       "q": "Nghị định 30/2020/NĐ-CP quy định hệ thống văn bản hành chính gồm bao nhiêu loại?",
@@ -44,7 +44,7 @@ registerBank({
         "32 types",
         "25 types"
       ],
-      "explainEn": "Section 5.1 — Decree 30/2020/ND-CP lists 29 types of administrative documents (resolutions, decisions, official letters, notices, reports, proposals, minutes...)."
+      "explainEn": "Section 5.1: Decree 30/2020/ND-CP lists 29 types of administrative documents (resolutions, decisions, official letters, notices, reports, proposals, minutes...)."
     },
     {
       "q": "Thể thức văn bản hành chính theo Nghị định 30/2020/NĐ-CP gồm bao nhiêu thành phần chính bắt buộc?",
@@ -64,7 +64,7 @@ registerBank({
         "10 components",
         "9 components"
       ],
-      "explainEn": "Section 5.2 — there are 9 main components: national title and motto; issuing agency's name; number and symbol; place and date; document type and summary; content; position, name and signature of the signer; seal/digital signature; recipients."
+      "explainEn": "Section 5.2: there are 9 main components: national title and motto; issuing agency's name; number and symbol; place and date; document type and summary; content; position, name and signature of the signer; seal/digital signature; recipients."
     },
     {
       "q": "Văn bản hành chính được trình bày trên khổ giấy A4 có kích thước là bao nhiêu?",
@@ -84,7 +84,7 @@ registerBank({
         "200 mm × 297 mm",
         "216 mm × 279 mm"
       ],
-      "explainEn": "Section 5.2 — the presentation technique under Decree 30/2020/ND-CP specifies standard A4 size, 210 mm × 297 mm."
+      "explainEn": "Section 5.2: the presentation technique under Decree 30/2020/ND-CP specifies standard A4 size, 210 mm × 297 mm."
     },
     {
       "q": "Lề trái của văn bản hành chính được quy định cách mép giấy bao nhiêu?",
@@ -104,7 +104,7 @@ registerBank({
         "15 – 20 mm",
         "25 – 30 mm"
       ],
-      "explainEn": "Section 5.2 — the left margin is the widest (30 – 35 mm), leaving room for binding or filing the document."
+      "explainEn": "Section 5.2: the left margin is the widest (30 – 35 mm), leaving room for binding or filing the document."
     },
     {
       "q": "Theo quy định về kỹ thuật trình bày, lề phải của văn bản cách mép giấy bao nhiêu?",
@@ -124,7 +124,7 @@ registerBank({
         "15 – 20 mm",
         "10 – 15 mm"
       ],
-      "explainEn": "Section 5.2 — the right margin is the narrowest, set at 15 – 20 mm, opposite the 30 – 35 mm left margin."
+      "explainEn": "Section 5.2: the right margin is the narrowest, set at 15 – 20 mm, opposite the 30 – 35 mm left margin."
     },
     {
       "q": "Lề trên và lề dưới của văn bản hành chính được quy định cách mép giấy bao nhiêu?",
@@ -144,7 +144,7 @@ registerBank({
         "25 – 30 mm",
         "30 – 35 mm"
       ],
-      "explainEn": "Section 5.2 — both the top and bottom margins are 20 – 25 mm under Decree 30/2020/ND-CP."
+      "explainEn": "Section 5.2: both the top and bottom margins are 20 – 25 mm under Decree 30/2020/ND-CP."
     },
     {
       "q": "Phông chữ, cỡ chữ và màu chữ dùng trình bày văn bản hành chính được quy định như thế nào?",
@@ -164,7 +164,7 @@ registerBank({
         "Times New Roman, Unicode encoding, size 11 – 12, blue",
         "Times New Roman, Unicode encoding, size 13 – 14, black"
       ],
-      "explainEn": "Section 5.2 — Decree 30/2020/ND-CP requires the Vietnamese font Times New Roman, Unicode character encoding under TCVN 6909:2001, size 13 – 14, black."
+      "explainEn": "Section 5.2: Decree 30/2020/ND-CP requires the Vietnamese font Times New Roman, Unicode character encoding under TCVN 6909:2001, size 13 – 14, black."
     },
     {
       "q": "Việc đánh số trang của văn bản hành chính được thực hiện như thế nào?",
@@ -184,7 +184,7 @@ registerBank({
         "Starting from page two, in Roman numerals, centered on the bottom margin",
         "Starting from page two, in Arabic numerals, centered on the top margin"
       ],
-      "explainEn": "Section 5.2 — under Decree 30/2020/ND-CP, page numbers start from page two, in Arabic numerals, centered horizontally within the top margin."
+      "explainEn": "Section 5.2: under Decree 30/2020/ND-CP, page numbers start from page two, in Arabic numerals, centered horizontally within the top margin."
     },
     {
       "q": "Quốc hiệu và Tiêu ngữ được trình bày ở vị trí nào của văn bản?",
@@ -204,7 +204,7 @@ registerBank({
         "Centered at the top of the first page",
         "Bottom-right corner of the last page"
       ],
-      "explainEn": "Section 5.2 — the national title and motto sit at the top-right corner of the first page, mirroring the issuing agency's name at the top-left."
+      "explainEn": "Section 5.2: the national title and motto sit at the top-right corner of the first page, mirroring the issuing agency's name at the top-left."
     },
     {
       "q": "Thành phần \"Nơi nhận\" được trình bày ở vị trí nào của văn bản?",
@@ -224,7 +224,7 @@ registerBank({
         "Top-left corner of the first page",
         "Centered at the bottom of the last page"
       ],
-      "explainEn": "Section 5.2 — \"Recipients\" sits at the bottom-left corner, while the signer's position, signature and seal sit at the bottom-right."
+      "explainEn": "Section 5.2: \"Recipients\" sits at the bottom-left corner, while the signer's position, signature and seal sit at the bottom-right."
     },
     {
       "q": "Nguyên tắc 5C trong soạn thảo thư tín thương mại gồm những yếu tố nào?",
@@ -244,7 +244,7 @@ registerBank({
         "Clear, Concise, Correct, Complete, Courteous",
         "Correct, Complete, Concrete, Concise, Careful"
       ],
-      "explainEn": "Section 5.4 — the 5C principle: Clear, Concise, Correct, Complete, Courteous."
+      "explainEn": "Section 5.4: the 5C principle: Clear, Concise, Correct, Complete, Courteous."
     },
     {
       "q": "Hợp đồng thương mại ở Việt Nam hiện nay được soạn thảo chủ yếu căn cứ vào các văn bản pháp luật nào?",
@@ -264,7 +264,7 @@ registerBank({
         "The 2005 Civil Code and the 2015 Commercial Law",
         "The 2005 Commercial Law and the 2018 Competition Law"
       ],
-      "explainEn": "Section 5.4 — commercial contracts rest on the 2015 Civil Code (general contract law) and the 2005 Commercial Law (the specialized law)."
+      "explainEn": "Section 5.4: commercial contracts rest on the 2015 Civil Code (general contract law) and the 2005 Commercial Law (the specialized law)."
     },
     {
       "q": "Theo thông lệ giao dịch, email thương mại nên được phản hồi trong khoảng thời gian nào?",
@@ -284,7 +284,7 @@ registerBank({
         "Within 72 hours of receipt",
         "Within 24 hours of receipt"
       ],
-      "explainEn": "Section 5.4 — the norm for commercial e-correspondence is a reply within 24 hours, showing professionalism and respect for the partner."
+      "explainEn": "Section 5.4: the norm for commercial e-correspondence is a reply within 24 hours, showing professionalism and respect for the partner."
     },
     {
       "q": "Văn bản được phân chia thành bốn nhóm nào?",
@@ -304,7 +304,7 @@ registerBank({
         "Legal normative, administrative, specialized, commercial",
         "Legal normative, specialized, technical, civil"
       ],
-      "explainEn": "Section 5.1 — the four groups are legal normative documents, administrative documents, specialized documents, and commercial documents."
+      "explainEn": "Section 5.1: the four groups are legal normative documents, administrative documents, specialized documents, and commercial documents."
     },
     {
       "q": "Điểm đặc thù về thể thức của công văn so với các văn bản hành chính khác là gì?",
@@ -324,7 +324,7 @@ registerBank({
         "It has no \"Recipients\" component at the end",
         "It has no national title and motto at the top"
       ],
-      "explainEn": "Sections 5.2 and 5.3 — the official letter is the only administrative document with no type name; its summary follows the number/symbol and starts with \"V/v\" (regarding)."
+      "explainEn": "Sections 5.2 and 5.3: the official letter is the only administrative document with no type name; its summary follows the number/symbol and starts with \"V/v\" (regarding)."
     },
     {
       "q": "Dấu hiệu nào giúp phân biệt văn bản quy phạm pháp luật với văn bản hành chính?",
@@ -344,7 +344,7 @@ registerBank({
         "Resolves one specific matter for one identified subject",
         "Presented on A4 paper in the prescribed format"
       ],
-      "explainEn": "Section 5.1 — legal normative documents (laws, decrees, circulars) contain general, repeatedly-applied rules; administrative documents only resolve specific matters."
+      "explainEn": "Section 5.1: legal normative documents (laws, decrees, circulars) contain general, repeatedly-applied rules; administrative documents only resolve specific matters."
     },
     {
       "q": "Quyết định bổ nhiệm một trưởng phòng của công ty thuộc nhóm văn bản nào?",
@@ -364,7 +364,7 @@ registerBank({
         "Commercial document, since it arises from business activity",
         "Administrative document, specifically an individual (cá biệt) decision"
       ],
-      "explainEn": "Section 5.1 — an appointment decision applies to one identified individual, once, so it is an individual decision within the administrative document group."
+      "explainEn": "Section 5.1: an appointment decision applies to one identified individual, once, so it is an individual decision within the administrative document group."
     },
     {
       "q": "Điều khoản cuối cùng trong phần nội dung của một Quyết định thường ghi nội dung gì?",
@@ -384,7 +384,7 @@ registerBank({
         "The summary and the number/symbol of the decision issued",
         "The list of dossiers/documents and the cost estimate attached"
       ],
-      "explainEn": "Section 5.3 — a decision's structure opens with the grounds, then the articles; the final article always states the effective date and who is responsible for implementation."
+      "explainEn": "Section 5.3: a decision's structure opens with the grounds, then the articles; the final article always states the effective date and who is responsible for implementation."
     },
     {
       "q": "Trình tự ba phần của một Tờ trình là gì?",
@@ -404,7 +404,7 @@ registerBank({
         "Reason/necessity → proposed plan → request for approval",
         "Legal grounds → specific articles → effective date"
       ],
-      "explainEn": "Section 5.3 — a proposal moves from reason/necessity to the proposed plan (benefits, feasibility) and closes with a request for the superior's approval."
+      "explainEn": "Section 5.3: a proposal moves from reason/necessity to the proposed plan (benefits, feasibility) and closes with a request for the superior's approval."
     },
     {
       "q": "Yếu tố nào tạo nên giá trị pháp lý cho một biên bản?",
@@ -424,7 +424,7 @@ registerBank({
         "Being sent to all related agencies and units",
         "The confirming signatures of the participating parties, the secretary and the chair"
       ],
-      "explainEn": "Section 5.3 — minutes only have legal validity once signed by the participating parties, showing they acknowledge the recorded content as true."
+      "explainEn": "Section 5.3: minutes only have legal validity once signed by the participating parties, showing they acknowledge the recorded content as true."
     },
     {
       "q": "Mạch nội dung bốn phần của một bản Báo cáo được sắp xếp theo trình tự nào?",
@@ -444,7 +444,7 @@ registerBank({
         "Reason/necessity → implementation plan → benefits → request for approval",
         "Issuing grounds → article content → effective date → recipients"
       ],
-      "explainEn": "Section 5.3 — a report first sets the context, then results, then limitations and causes, and finally direction and recommendations."
+      "explainEn": "Section 5.3: a report first sets the context, then results, then limitations and causes, and finally direction and recommendations."
     },
     {
       "q": "Cách phân loại nào sau đây là đúng đối với văn bản báo cáo?",
@@ -464,7 +464,7 @@ registerBank({
         "Periodic report, ad-hoc report, thematic report, review/summary report",
         "Normative report, individual report, specialized report, commercial report"
       ],
-      "explainEn": "Section 5.3 — reports are classified by nature and timing: periodic, ad-hoc, thematic, review/summary. The other options are actually types of official letters and commercial correspondence."
+      "explainEn": "Section 5.3: reports are classified by nature and timing: periodic, ad-hoc, thematic, review/summary. The other options are actually types of official letters and commercial correspondence."
     },
     {
       "q": "Nhóm nào dưới đây liệt kê đúng các loại công văn thường gặp?",
@@ -484,7 +484,7 @@ registerBank({
         "Appointment, commendation, discipline, and procurement official letters",
         "Acceptance, liquidation, quotation, and order official letters"
       ],
-      "explainEn": "Section 5.3 — official letters handle work exchanges and transactions: request, response (reply), follow-up/reminder, guidance/explanation, meeting invitation."
+      "explainEn": "Section 5.3: official letters handle work exchanges and transactions: request, response (reply), follow-up/reminder, guidance/explanation, meeting invitation."
     },
     {
       "q": "Vì sao bản báo giá bắt buộc phải ghi rõ thời hạn hiệu lực?",
@@ -504,7 +504,7 @@ registerBank({
         "Because the law requires every quotation to be valid for exactly 30 days",
         "So the tax authority can determine when to issue an invoice for the shipment"
       ],
-      "explainEn": "Section 5.4 — the validity period matters because material costs and exchange rates fluctuate; stating it limits the commitment and prevents disputes."
+      "explainEn": "Section 5.4: the validity period matters because material costs and exchange rates fluctuate; stating it limits the commitment and prevents disputes."
     },
     {
       "q": "Điểm khác biệt cơ bản giữa biên bản nghiệm thu và biên bản thanh lý hợp đồng là gì?",
@@ -524,7 +524,7 @@ registerBank({
         "The acceptance record confirms the volume/quality completed; the liquidation record confirms fulfilled obligations and terminates the contract",
         "The acceptance record is drawn up and signed unilaterally, while the liquidation record must be notarized"
       ],
-      "explainEn": "Section 5.4 — the acceptance record is the basis for payment on completed work; the liquidation record closes the contract, settling the remaining rights and obligations."
+      "explainEn": "Section 5.4: the acceptance record is the basis for payment on completed work; the liquidation record closes the contract, settling the remaining rights and obligations."
     },
     {
       "q": "Việc sử dụng từ ngữ khẩu ngữ, suồng sã trong văn bản hành chính vi phạm yêu cầu nào về nội dung?",
@@ -544,7 +544,7 @@ registerBank({
         "The requirement for correct purpose and issuing authority",
         "The requirement for clarity, conciseness and ease of understanding"
       ],
-      "explainEn": "Section 5.2 — one of the four content requirements is legal and linguistic correctness: use administrative-official style, never colloquialisms or slang."
+      "explainEn": "Section 5.2: one of the four content requirements is legal and linguistic correctness: use administrative-official style, never colloquialisms or slang."
     },
     {
       "q": "Nội dung nào sau đây KHÔNG phải là vai trò của văn bản trong hoạt động của cơ quan, tổ chức?",
@@ -564,7 +564,7 @@ registerBank({
         "A means of storing and conveying information over time",
         "A tool that fully replaces face-to-face communication in the organization"
       ],
-      "explainEn": "Section 5.1 — documents serve management, provide a legal basis, store information, and project a professional image, but they do not replace face-to-face communication."
+      "explainEn": "Section 5.1: documents serve management, provide a legal basis, store information, and project a professional image, but they do not replace face-to-face communication."
     },
     {
       "q": "Nhóm tài liệu nào sau đây thuộc văn bản chuyên ngành?",
@@ -584,7 +584,7 @@ registerBank({
         "Sales letters, purchase orders, quotations, sales contracts",
         "Laws, decrees, circulars, joint resolutions"
       ],
-      "explainEn": "Section 5.1 — specialized documents carry the specific professional nature of each field: accounting vouchers, technical dossiers, bidding dossiers."
+      "explainEn": "Section 5.1: specialized documents carry the specific professional nature of each field: accounting vouchers, technical dossiers, bidding dossiers."
     },
     {
       "q": "Nhóm tài liệu nào sau đây thuộc văn bản thương mại?",
@@ -604,7 +604,7 @@ registerBank({
         "Commercial correspondence, quotations, purchase orders, commercial contracts",
         "Laws, ordinances, decrees, and joint circulars of ministries"
       ],
-      "explainEn": "Sections 5.1 and 5.4 — commercial documents arise from business transactions: commercial correspondence, quotations, purchase orders, contracts."
+      "explainEn": "Sections 5.1 and 5.4: commercial documents arise from business transactions: commercial correspondence, quotations, purchase orders, contracts."
     },
     {
       "q": "Vì sao lề trái của văn bản hành chính được quy định rộng hơn các lề còn lại?",
@@ -624,7 +624,7 @@ registerBank({
         "To balance the signature placed at the bottom-right corner",
         "To save paper when the document is printed on both sides"
       ],
-      "explainEn": "Section 5.2 — the 30 – 35 mm left margin, wider than the 15 – 20 mm right margin, leaves room to bind and file the document without covering the text."
+      "explainEn": "Section 5.2: the 30 – 35 mm left margin, wider than the 15 – 20 mm right margin, leaves room to bind and file the document without covering the text."
     },
     {
       "q": "Nhóm điều khoản nào sau đây là các điều khoản chính của một hợp đồng thương mại?",
@@ -644,7 +644,7 @@ registerBank({
         "Reason/necessity; proposed plan; benefits; request for approval",
         "Subject matter; price and payment method; parties' rights and obligations; penalties; dispute resolution"
       ],
-      "explainEn": "Section 5.4 — the other options are, respectively, an administrative document's format, a report's structure, and a proposal's structure — not contract clauses."
+      "explainEn": "Section 5.4: the other options are, respectively, an administrative document's format, a report's structure, and a proposal's structure, not contract clauses."
     },
     {
       "q": "Hiệu trưởng một trường đại học muốn bổ nhiệm ông Nguyễn Văn A giữ chức Trưởng khoa Cơ khí. Loại văn bản phù hợp cần ban hành là gì?",
@@ -664,7 +664,7 @@ registerBank({
         "Proposal",
         "Official letter"
       ],
-      "explainEn": "Section 5.3 — a personnel appointment is a specific matter within the head's authority, requiring an (individual) decision with a symbol such as No. .../QD-..."
+      "explainEn": "Section 5.3: a personnel appointment is a specific matter within the head's authority, requiring an (individual) decision with a symbol such as No. .../QD-..."
     },
     {
       "q": "Khoa Điện – Điện tử muốn đề nghị Hiệu trưởng phê duyệt kinh phí mua sắm thiết bị thí nghiệm, có kèm dự toán chi tiết. Khoa nên soạn loại văn bản nào?",
@@ -684,7 +684,7 @@ registerBank({
         "Notice",
         "Proposal"
       ],
-      "explainEn": "Section 5.3 — a proposal is the document used to ask a superior to approve a plan or policy, usually with supporting dossiers and a cost estimate."
+      "explainEn": "Section 5.3: a proposal is the document used to ask a superior to approve a plan or policy, usually with supporting dossiers and a cost estimate."
     },
     {
       "q": "Trường A muốn gửi văn bản sang Sở B để trao đổi và mời phối hợp tổ chức một hội thảo khoa học. Loại văn bản phù hợp nhất là gì?",
@@ -704,7 +704,7 @@ registerBank({
         "Minutes",
         "Quotation"
       ],
-      "explainEn": "Section 5.3 — an official letter is used to exchange and transact work between agencies; here it is a cooperation-request letter, closing with \"Respectfully./.\""
+      "explainEn": "Section 5.3: an official letter is used to exchange and transact work between agencies; here it is a cooperation-request letter, closing with \"Respectfully./.\""
     },
     {
       "q": "Một sinh viên soạn công văn của khoa và trình bày dòng chữ \"CÔNG VĂN\" in đậm ở chính giữa, ngay dưới tên cơ quan. Nhận xét nào đúng?",
@@ -720,11 +720,11 @@ registerBank({
       "qEn": "A student drafts the faculty's official letter and bolds the words \"OFFICIAL LETTER\" centered right under the agency's name. Which comment is correct?",
       "aEn": [
         "Wrong, because the document is still missing the national title and motto at the top",
-        "Not wrong — this is the correct way to present the document-type name",
+        "Not wrong: this is the correct way to present the document-type name",
         "Wrong, because an official letter has no type name; instead the summary is written after the number/symbol, starting with \"V/v\"",
         "Wrong, because the type name must be placed at the top-right corner"
       ],
-      "explainEn": "Section 5.2 — under Decree 30/2020/ND-CP, the official letter is the only administrative document with no type name; adding a \"OFFICIAL LETTER\" line is a formatting error."
+      "explainEn": "Section 5.2: under Decree 30/2020/ND-CP, the official letter is the only administrative document with no type name; adding a \"OFFICIAL LETTER\" line is a formatting error."
     },
     {
       "q": "Một văn bản được trình bày với lề trái 15 mm, lề phải 30 mm và đánh số trang bắt đầu từ trang thứ nhất. Nhận xét nào đúng?",
@@ -744,7 +744,7 @@ registerBank({
         "The only error is that the right margin is set as wide as 30 mm",
         "All three are wrong: the left margin should be 30 – 35 mm, the right margin 15 – 20 mm, and page numbers should start from page two"
       ],
-      "explainEn": "Section 5.2 — the document has swapped the left and right margins and numbered pages incorrectly; all three details violate Decree 30/2020/ND-CP's presentation technique."
+      "explainEn": "Section 5.2: the document has swapped the left and right margins and numbered pages incorrectly; all three details violate Decree 30/2020/ND-CP's presentation technique."
     },
     {
       "q": "Doanh nghiệp nhận lô hàng bị thiếu 20 thùng so với đơn đặt hàng và muốn yêu cầu nhà cung cấp giải quyết. Loại thư tín thương mại phù hợp là gì?",
@@ -764,7 +764,7 @@ registerBank({
         "Inquiry letter",
         "Confirmation letter"
       ],
-      "explainEn": "Section 5.4 — a complaint letter is used when goods or services fail to meet commitments; it must still follow the 5C principle, especially Courteous, to preserve the partnership."
+      "explainEn": "Section 5.4: a complaint letter is used when goods or services fail to meet commitments; it must still follow the 5C principle, especially Courteous, to preserve the partnership."
     },
     {
       "q": "Hai bên đã hoàn thành toàn bộ nghĩa vụ của hợp đồng cung cấp thiết bị và muốn xác nhận chấm dứt hiệu lực hợp đồng, quyết toán phần còn lại. Văn bản cần lập là gì?",
@@ -784,7 +784,7 @@ registerBank({
         "Contract liquidation record",
         "Proposal to extend the contract term"
       ],
-      "explainEn": "Section 5.4 — a contract liquidation record confirms the parties have fulfilled their obligations, terminates the contract, and settles the remaining rights and obligations."
+      "explainEn": "Section 5.4: a contract liquidation record confirms the parties have fulfilled their obligations, terminates the contract, and settles the remaining rights and obligations."
     },
     {
       "q": "Một công văn của phòng Đào tạo cùng lúc đề cập ba việc: mời họp giao ban, đôn đốc nộp báo cáo học kỳ và đề nghị hỗ trợ kinh phí. Nhận xét nào đúng?",
@@ -804,7 +804,7 @@ registerBank({
         "It is only wrong if the three matters are sent to three different agencies",
         "It is only wrong if the letter exceeds two A4 pages"
       ],
-      "explainEn": "Sections 5.2 and 5.3 — the \"one document, one topic\" rule and the nature of official letters require each letter to handle a single matter, for easier registration, tracking and filing."
+      "explainEn": "Sections 5.2 and 5.3: the \"one document, one topic\" rule and the nature of official letters require each letter to handle a single matter, for easier registration, tracking and filing."
     }
   ]
 });
