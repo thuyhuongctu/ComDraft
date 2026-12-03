@@ -385,6 +385,23 @@ def kiem_tren_trinh_duyet(pw):
     ghi("Màn hẹp hiện thanh điều hướng dưới",
         q.evaluate("getComputedStyle(document.querySelector('.thanh-duoi')).display") == "grid")
 
+    # Email quản trị của học phần là ngoại lệ duy nhất của cổng email trường (xem
+    # EMAIL_QUAN_TRI trong app.js): giảng viên dùng địa chỉ cá nhân vẫn mở được học liệu.
+    cq = b.new_context(viewport={"width": 1300, "height": 1000})
+    cq.route(MAY_CHU + "**", may_chu_gia)
+    r = cq.new_page()
+    r.on("pageerror", lambda e: loi_js.append("(quản trị) " + str(e)))
+    r.goto(DIA_CHI, wait_until="networkidle"); r.wait_for_timeout(300)
+    r.locator('.menu button[data-trang="bai"]').click(); r.wait_for_timeout(300)
+    r.locator(".chuong").nth(4).click(); r.wait_for_timeout(300)
+    r.locator(".tai-nguyen button").nth(1).click(); r.wait_for_timeout(500)
+    r.locator(".lop-ghi-danh input[type='text']").fill("Giảng viên")
+    r.locator(".lop-ghi-danh input[type='email']").fill("ThuyHuongCTU@gmail.com")
+    r.locator(".lop-ghi-danh .dong-y input").check()
+    r.locator(".lop-ghi-danh button[type='submit']").click(); r.wait_for_timeout(600)
+    ghi("Email quản trị ghi danh được dù không có đuôi trường",
+        r.locator(".lop-ghi-danh").count() == 0 and r.locator(".xem .dem").count() == 1)
+
     ghi("Chỉ gửi ra ngoài tới máy chủ của học phần", not ra_ngoai, str(ra_ngoai[:2]))
     ghi("Chỉ gửi đúng hai loại dữ liệu: mở học liệu và bài kiểm tra",
         all(x.get("viec") in ("tai_lieu", "trang_thai", "bat_dau", "nop") for x in gui_len),
