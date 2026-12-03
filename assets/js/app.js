@@ -277,10 +277,11 @@
       chay();
     }, 1000);
 
-    // --- nhạc: bài hát giảng viên làm bằng Suno (công cụ tạo nhạc AI), không phải bản tự sáng tác
+    // --- nhạc: bài hát giảng viên làm bằng Suno (công cụ tạo nhạc AI), không phải bản tự sáng tác.
+    // Từ 03/12/2026 tác giả quyết định không hiện dòng mô tả công cụ ở đây; khối chỉ còn tên
+    // bài và nút phát. Đừng thay bằng «sáng tác», «composed by» (xem CLAUDE.md).
     var n = el('div', 'khoi-nhac');
     n.appendChild(el('h3', null, t('nhac.tieude')));
-    n.appendChild(el('p', 'gioi-thieu', t('nhac.mo')));
 
     var au = document.createElement('audio');
     au.preload = 'none';

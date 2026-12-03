@@ -83,7 +83,10 @@ rất dễ bị hiểu là giấy của nhà trường.
   sáng tác. Trước 26/10/2026 giao diện ghi "nhạc do cô sáng tác" / "composed
   by", đã sửa. Đừng viết lại "sáng tác", "composed by" hay "nhạc của cô"; theo
   điều khoản Suno, người dùng gói trả phí có quyền dùng thương mại nhưng nói
-  chung không được coi là chủ sở hữu bài hát.
+  chung không được coi là chủ sở hữu bài hát. Ngày 03/12/2026 tác giả quyết định bỏ dòng
+  «làm bằng công cụ tạo nhạc AI (Suno)» khỏi khối nhạc ở Trang chủ: khối chỉ còn tên bài và
+  nút phát, không ghi gì về người làm. Quyết định ấy không đổi hai điều trên: không viết
+  «sáng tác», và ai hỏi thì nói đúng là bài làm bằng Suno.
 - Cổng ghi danh chỉ khoá cái nút tải, và từ khi thêm điều kiện email đuôi
   `.edu`/`.ac` (`email_hop_le` trong `assets/js/app.js`) cũng chỉ xét ĐÚNG
   DẠNG chữ, không xác minh ai đó có thật là sinh viên hay không — ai gõ một
