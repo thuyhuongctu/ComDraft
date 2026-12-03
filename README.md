@@ -61,8 +61,15 @@ the 55-38-7 communication rule.
 
 The repository root is also a small offline-first web app for students,
 **ComDraft**, published from this repository via GitHub Pages. It serves the whole
-200-question bank with the explanation for every question, and needs no account, no
-server and no network once it has been opened for the first time.
+200-question bank with the explanation for every question. Practice works without an
+account and without a network once the app has been opened for the first time.
+
+Since December 2026 two features talk to a course server (Supabase; source in
+[`supabase/`](supabase/)): opening a slide deck or video requires enrolment with a school
+email and each opening is logged (email, name, item, time), and the graded Test 1 (40
+questions, 30 minutes, one attempt, checked against the class list) sends the score and
+answers to the lecturer. Practice scores never leave the device. See the
+[privacy policy](https://comdraft.jemappellehuong.com/chinh-sach.html).
 
 | | |
 |---|---|

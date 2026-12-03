@@ -1078,3 +1078,29 @@ html[data-theme="dark"] .hero-ban-do {
   border-right: 0;
 }
 @media (max-width: 600px) { .ket-nv img { display: none; } .ket-nv .bong { margin-bottom: 0; } }
+
+/* ---------- bài kiểm tra có điểm và bảng quản trị ---------- */
+.the-thi { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; flex-wrap: wrap; }
+.the-thi > div { flex: 1; min-width: 200px; }
+.the-thi b { font-family: var(--head); font-size: 17px; color: var(--coral-dam); }
+.the-thi p { font-size: 13.5px; color: var(--chu-mo); margin-top: 4px; line-height: 1.5; }
+.luat-thi { margin: 12px 0 4px 20px; font-size: 14.5px; line-height: 1.6; }
+.luat-thi li { margin-bottom: 6px; }
+.dong-ho-thi { font-variant-numeric: tabular-nums; font-size: 16px; color: var(--chinh); }
+.dong-ho-thi.gap { color: var(--sai); }
+.bang-cau { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 8px; margin-top: 14px; }
+.bang-cau button {
+  height: 38px; border: 0; border-radius: 12px; font: inherit; font-size: 13.5px; cursor: pointer;
+  background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom);
+}
+.bang-cau button[data-tt="xong"] { background: var(--chinh); color: var(--tren-chinh); box-shadow: none; }
+.bang-cau button[aria-current] { outline: 2px solid var(--coral-dam); outline-offset: 2px; }
+.loi-qt { margin-top: 14px; opacity: .75; }
+.bang-cuon { overflow-x: auto; }
+.bang-qt { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.bang-qt th, .bang-qt td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--mat-2); vertical-align: top; white-space: nowrap; }
+.bang-qt th { color: var(--chu-mo); font-weight: 600; }
+.bang-qt td small { display: block; color: var(--chu-mo); font-size: 12px; }
+.o-phut { width: 76px; padding: 8px 10px; border: 0; border-radius: 12px; font: inherit; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); }
+.o-ten .o-ds { width: 100%; margin-top: 10px; padding: 11px 13px; border: 0; border-radius: 14px; font: inherit; font-size: 13.5px; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); resize: vertical; }
+.phieu .loi-gd:empty { min-height: 0; }

@@ -7,14 +7,42 @@ biên soạn. Ai — người hay trợ lý — sửa gì trong repo này thì �
 
 ## 1. Ràng buộc không được vi phạm
 
-**Không thu thập dữ liệu sinh viên.** Ứng dụng không có máy chủ. Điểm số, câu đã
-đánh dấu, tên người học và thông tin ghi danh đều chỉ nằm trong `localStorage`
-trên máy người học, không gửi đi đâu, tác giả cũng không nhận được. Phép kiểm
-*"Không gửi yêu cầu nào ra ngoài trang"* trong `tests/kiem_tra.py` canh điều này
-— nó bắt mọi yêu cầu mạng lúc chạy và báo đỏ nếu có cái nào ra ngoài.
+**Chỉ gửi về máy chủ đúng hai loại dữ liệu, không thêm loại thứ ba.** Trước 03/12/2026
+luật này là «không thu thập dữ liệu sinh viên, ứng dụng không có máy chủ». Tác giả đã
+quyết định đổi (03/12/2026) để tổ chức bài kiểm tra có điểm và theo dõi việc xem học
+liệu, theo cơ chế của EnQuiz. Từ đó ứng dụng gửi về Edge Function `ec1103` (dự án
+Supabase «EnQuiz», bảng tiền tố `ec1103_`, mã ở `supabase/`):
 
-Hệ quả: đừng thêm công cụ đo lượt truy cập, đừng nhúng phông chữ hay thư viện
-lấy từ máy chủ ngoài, đừng gửi biểu mẫu đi đâu.
+1. **Nhật ký mở slide/video**: email và họ tên ghi danh, tên học liệu, giờ mở
+   (`ghi_mo()` trong `assets/js/app.js`). Phải ghi danh mới mở được slide, video.
+2. **Bài kiểm tra có điểm** (KT1: 40 câu Chương 1–3, 30 phút, một lượt): email trường,
+   mã số sinh viên, điểm, bài làm, số lần rời màn hình (`vao_thi()` … `nop_thi()`).
+
+Điểm ôn tập, câu đã đánh dấu, tên ở mục Hồ sơ và giấy ghi nhận **vẫn chỉ nằm trong
+`localStorage`**. Phép kiểm *"Chỉ gửi ra ngoài tới máy chủ của học phần"* trong
+`tests/kiem_tra.py` bắt mọi yêu cầu mạng và báo đỏ nếu có cái nào đi tới máy khác; trong
+lúc kiểm, máy chủ được giả lập, không gọi máy chủ thật.
+
+Thêm bất kỳ dữ liệu gửi đi nào thì sửa cùng lúc: `chinh-sach.html` (bảng mục 2a, cả hai
+thứ tiếng), các khoá `gd.rieng`, `hs.rieng`, `thi.rieng` trong `i18n.js`, README, và
+nhắc tác giả cập nhật mục Data safety trên Google Play. Vẫn không thêm công cụ đo lượt
+truy cập, không nhúng phông chữ hay thư viện từ máy chủ ngoài.
+
+Ba giới hạn phải nói thật, đừng viết quá lên:
+
+- **Điểm do máy sinh viên tự chấm rồi gửi lên**, và ngân hàng câu hỏi kèm đáp án nằm
+  công khai trong `data/ch*.js`. Bài kiểm tra chỉ đáng tin khi làm tại lớp có người coi.
+  Máy chủ giữ bài làm (`answers`) để đối chiếu, không tự chấm lại.
+- **Đăng nhập sinh viên là email trường + mã số sinh viên** đối chiếu danh sách lớp, không
+  gửi mã qua email. Bạn cùng lớp biết mã số của nhau thì giả được.
+- **Quản trị cần email trong `ec1103_admins` VÀ mã quản trị** (biến bí mật
+  `EC1103_ADMIN_CODE` do tác giả tự đặt trong Supabase; chưa đặt thì mọi việc quản trị bị
+  từ chối). EnQuiz chỉ hỏi email quản trị; ở đây không làm thế vì email của tác giả nằm
+  công khai trong lịch sử commit. Không ghi mã ấy vào kho, commit hay trò chuyện.
+
+Danh sách lớp chỉ nằm trên Supabase (nhập qua bảng quản trị trong ứng dụng), **không đưa
+vào kho này**: kho công khai. Sửa `supabase/functions/ec1103/index.ts` thì phải triển khai
+lại hàm trên Supabase, và không triển khai trong giờ có lớp đang làm bài.
 
 **Chỉ đưa lên học liệu do cô Hương biên soạn.** Không lấy tài liệu của đồng
 nghiệp vào repo này. Đây không phải chuyện hình thức: học liệu của nhóm từng bị
@@ -180,6 +208,7 @@ thử được ở máy có trình duyệt thường. Báo "đã chạy thử" c
 | `data/slides-gt.js` | Số trang bộ slide "Giới thiệu chung học phần" — **tự tay ghi**, không qua `xuat_slide.py` vì không có nguồn `.pptx` (dựng từ ảnh PDF ngoài); gọi `registerSlides`/`registerSlidesEn` gộp thêm vào, không phải bộ nào trong ba bài trên |
 | `data/slides-ch.js` | Số trang năm bộ slide Chương 1-5 (`ch1`-`ch5`), cả bản tiếng Anh của cả năm chương và ba bài thực hành (`registerSlidesEn`: `ch1`-`ch5`, `th1`-`th3`) — **tự tay ghi**, cùng lý do như `slides-gt.js`: ảnh dựng từ tài liệu ngoài do cô Hương chọn, không phải từ `slides/0N-*.pptx` hay `practice/*.pptx`. Các bản tiếng Anh này dựng từ tài liệu tiếng Anh riêng, không phải bản dịch — xem mục "Sửa bản tiếng Việt thì dựng lại bản tiếng Anh" |
 | `tests/kiem_tra.py` | Bộ kiểm tra |
+| `supabase/` | Mã máy chủ của bài kiểm tra có điểm và nhật ký mở học liệu: `migrations/` (năm bảng `ec1103_*`, bật RLS, không chính sách nào) và `functions/ec1103/index.ts`. Đây là bản lưu để đọc và triển khai lại; GitHub Pages không phục vụ thư mục này |
 
 **Trong `scripts/` là các trình sinh. Sửa ở trình sinh rồi chạy lại, đừng sửa
 tay tệp kết quả** — sửa tay thì lần chạy sau đè mất:
