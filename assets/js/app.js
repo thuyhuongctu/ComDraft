@@ -329,9 +329,15 @@
   // gia như .edu.vn) — không hardcode một trường cụ thể để dùng chung được
   // cho mọi nơi dạy học phần này. Đây vẫn là cổng lịch sự: ai cố tình gõ một
   // địa chỉ có đuôi .edu giả vẫn qua được, không có cách nào xác minh thật.
+  // Ngoại lệ duy nhất: email quản trị của học phần (trùng bảng ec1103_admins trên máy chủ, đã
+  // có trong supabase/migrations). Giảng viên dùng địa chỉ cá nhân nên không có đuôi trường;
+  // thiếu ngoại lệ này thì chính giảng viên không mở được slide, video để thử trước buổi dạy.
+  var EMAIL_QUAN_TRI = ['thuyhuongctu@gmail.com', 'huongdt@vlute.edu.vn'];
   function email_hop_le(e) {
     var m = /^[^\s@]+@([^\s@]+\.[^\s@]{2,})$/.exec(e);
-    return !!m && /\.(edu|ac)(\.[a-z]{2,3})?$/i.test(m[1]);
+    if (!m) return false;
+    if (EMAIL_QUAN_TRI.indexOf(String(e).trim().toLowerCase()) >= 0) return true;
+    return /\.(edu|ac)(\.[a-z]{2,3})?$/i.test(m[1]);
   }
   // Nút tải dùng chung: khoá cho tới khi ghi danh xong thì tự thay bằng
   // liên kết tải thật — dùng lại ở khung xem, lúc video lỗi không phát được
