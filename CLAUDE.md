@@ -299,3 +299,15 @@ Chú thích trả lời **vì sao**, không kể lại việc mã đang làm. So
 ```
 
 Chỗ nào từng sai thì ghi lại cái sai ấy ngay tại chỗ, đừng để người sau vấp lại.
+
+## Màn «Video» (video bài giảng là một nội dung riêng)
+
+Từ 03/12/2026 video bài giảng có mục điều hướng riêng (`data-trang="vd"`, `ve_video_bg()` trong
+`assets/js/app.js`); trang từng chương chỉ còn một dòng dẫn sang. Thêm video mới thì:
+
+- khai trong `data/lectures.js` kèm `giay` (thời lượng đo bằng `ffmpeg -i`, không ước lượng) và
+  `bia` (một khung hình 480×270 cắt từ chính video, đặt ở `assets/video-bia/`);
+- chương chưa có video thì màn này tự ghi «chưa có», đừng thêm thẻ giữ chỗ;
+- dấu «đã xem» và chỗ đang xem dở (`luu.video_xem`, `luu.video_cho`) chỉ nằm trong máy người
+  học. Lượt MỞ video thì vẫn gửi về máy chủ như cũ (mục 1); đừng gửi thêm tiến độ xem khi chưa
+  sửa chính sách quyền riêng tư.

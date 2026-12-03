@@ -162,6 +162,7 @@
     cap_nhat_dong_ho();
     if (trang === 'nha') ve_nha();
     else if (trang === 'bai') ve_bai();
+    else if (trang === 'vd') ve_video_bg();
     else if (trang === 'hs') ve_ho_so();
     else ve_on();
   }
@@ -588,6 +589,94 @@
     return d;
   }
 
+  // ------------------------------------------------------------ video bài giảng
+  // Màn riêng cho video bài giảng: xếp theo chương và mục của đề cương, mỗi video một thẻ có
+  // ảnh bìa, thời lượng và dấu đã xem. Chương chưa có video thì nói rõ là chưa có, không để
+  // trống. Trạng thái đã xem chỉ nằm trong máy người học.
+  function khoa_video(tep) { return decodeURIComponent(tep.split('/').pop()).replace(/\.mp4$/, ''); }
+  function ds_video_bg() {
+    var ds = [];
+    if (typeof VIDEO_GIOI_THIEU_HP !== 'undefined') ds.push({ ten: t('gt.video'), v: VIDEO_GIOI_THIEU_HP });
+    BAI.forEach(function (b) {
+      (b.baiGiang || []).forEach(function (x) { ds.push({ ten: ngu() === 'en' ? x.en : x.vi, v: x.video, chuong: b }); });
+    });
+    return ds;
+  }
+  function cuon_toi_chuong(id) {
+    var n = document.getElementById('vd-' + id);
+    if (n) n.scrollIntoView({ block: 'start' });
+  }
+  function the_video(ten, v, nhan) {
+    var da = !!(luu.video_xem || {})[khoa_video(v.tep)];
+    var a = el('button', 'the-video' + (da ? ' da-xem' : '')); a.type = 'button';
+    var h = el('span', 'bia-video');
+    if (v.bia) {
+      var i = document.createElement('img');
+      i.src = v.bia; i.alt = ''; i.loading = 'lazy'; i.width = 480; i.height = 270;
+      h.appendChild(i);
+    }
+    h.appendChild(bieu_tuong('i-phat', 'phat'));
+    if (v.giay) h.appendChild(el('span', 'dai', mmss(v.giay)));
+    a.appendChild(h);
+    var x = el('span', 'chu-video');
+    if (nhan) x.appendChild(el('small', 'nhan', nhan));
+    x.appendChild(el('b', null, ten));
+    var cho = (luu.video_cho || {})[khoa_video(v.tep)];
+    x.appendChild(el('small', null, da ? '✓ ' + t('vd.daxem')
+      : (cho ? t('vd.dangxem') + ' ' + mmss(cho) : t('bai.baigiang.phu'))));
+    a.appendChild(x);
+    a.addEventListener('click', function () { xem_video(ten, v.tep, v.taiVe, v.chiViPhuDe); });
+    return a;
+  }
+  function ve_video_bg(giu_cho) {
+    var v = $('#khung'), cuon = window.scrollY;
+    v.innerHTML = '';
+    v.appendChild(mu(t('vd.tieude'), t('vd.mo'), { khung: './assets/icons/lop-hoc.jpg' }));
+    var ds = ds_video_bg();
+    var xem = ds.filter(function (x) { return (luu.video_xem || {})[khoa_video(x.v.tep)]; }).length;
+    var tong = ds.reduce(function (s, x) { return s + (x.v.giay || 0); }, 0);
+
+    var td = el('div', 'the vd-tien-do');
+    var dong = el('div', 'vd-dong');
+    dong.appendChild(el('b', null, t('vd.daxem') + ' ' + xem + '/' + ds.length + ' ' + t('vd.video')));
+    dong.appendChild(el('small', null, t('vd.tong') + ' ' + Math.round(tong / 60) + ' ' + t('vd.phut')));
+    td.appendChild(dong);
+    var th = el('div', 'thanh'); var ruot = el('i');
+    ruot.style.width = (ds.length ? Math.round(xem / ds.length * 100) : 0) + '%';
+    th.appendChild(ruot); td.appendChild(th);
+    var ke = ds.filter(function (x) { return !(luu.video_xem || {})[khoa_video(x.v.tep)]; })[0];
+    if (ke) {
+      var nut = el('button', 'nut chinh', (xem ? t('vd.tiep') : t('vd.batdau')) + ': ' + ke.ten); nut.type = 'button';
+      nut.addEventListener('click', function () { xem_video(ke.ten, ke.v.tep, ke.v.taiVe, ke.v.chiViPhuDe); });
+      td.appendChild(nut);
+    } else if (ds.length) td.appendChild(el('p', 'vd-het', t('vd.het')));
+    v.appendChild(td);
+
+    if (typeof VIDEO_GIOI_THIEU_HP !== 'undefined') {
+      var mo = el('section', 'vd-nhom');
+      mo.appendChild(el('h2', null, t('vd.modau')));
+      var l0 = el('div', 'luoi-video');
+      l0.appendChild(the_video(t('gt.video'), VIDEO_GIOI_THIEU_HP));
+      mo.appendChild(l0); v.appendChild(mo);
+    }
+    BAI.forEach(function (b) {
+      var nh = el('section', 'vd-nhom'); nh.id = 'vd-' + b.id;
+      nh.appendChild(el('h2', null, (ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ' — ' + (ngu() === 'en' ? b.en : b.vi)));
+      var co = b.baiGiang || [];
+      if (!co.length) { nh.appendChild(el('p', 'vd-chua', t('vd.chua'))); v.appendChild(nh); return; }
+      var l = el('div', 'luoi-video');
+      co.forEach(function (x) { l.appendChild(the_video(ngu() === 'en' ? x.en : x.vi, x.video)); });
+      if (b.tronChuong) l.appendChild(the_video(t('bai.baigiang.tron'), b.tronChuong, t('vd.motmach')));
+      nh.appendChild(l);
+      var sl = el('button', 'nut', t('vd.slide')); sl.type = 'button';
+      sl.addEventListener('click', function () { di('bai'); ve_chi_tiet(b); });
+      nh.appendChild(sl);
+      v.appendChild(nh);
+    });
+    them_chan(v);
+    if (giu_cho) window.scrollTo(0, cuon);
+  }
+
   // ---------------------------------------------------------------- bài giảng
   function ve_bai() {
     var v = $('#khung'); v.innerHTML = '';
@@ -653,17 +742,13 @@
     // Video bài giảng theo từng mục của đề cương, đặt ngay dưới slide vì người
     // học xem video rồi mới làm nhiệm vụ. Nhãn phụ riêng: nhóm này 720p và chỉ
     // có phụ đề tiếng Việt, không dùng chung câu «Full HD, hai phụ đề».
-    if (b.tronChuong) {
-      ds.appendChild(muc_tn('i-phat', t('bai.baigiang.tron'), t('bai.baigiang.phu'), function () {
-        xem_video(t('bai.baigiang.tron'), b.tronChuong.tep, b.tronChuong.taiVe, b.tronChuong.chiViPhuDe);
-      }));
+    // Từ 03/12/2026 video bài giảng có màn riêng («Video»): ở đây chỉ còn một dòng dẫn sang
+    // đúng chương ấy, để danh sách học liệu của chương không dài thêm mỗi lần có video mới.
+    if ((b.baiGiang || []).length) {
+      ds.appendChild(muc_tn('i-phat', t('bai.baigiang'),
+        b.baiGiang.length + ' ' + t('vd.video') + ' · ' + t('vd.sang'),
+        function () { di('vd'); cuon_toi_chuong(b.id); }));
     }
-    (b.baiGiang || []).forEach(function (x) {
-      var ten = t('bai.baigiang') + ' ' + (ngu() === 'en' ? x.en : x.vi);
-      ds.appendChild(muc_tn('i-phat', ten, t('bai.baigiang.phu'), function () {
-        xem_video(ten, x.video.tep, x.video.taiVe, x.video.chiViPhuDe);
-      }));
-    });
     if (b.video) ds.appendChild(muc_video(t('bai.video'), b.video));
     (b.thucHanh || []).forEach(function (x) {
       var ten = ngu() === 'en' ? x.en : x.vi;
@@ -809,6 +894,26 @@
   function mo_video(ten, tep, tai_ve, chi_vi) {
     var k = khung_xem(ten, tai_ve);
     var v = document.createElement('video');
+    // Nhớ chỗ đang xem và đánh dấu đã xem, chỉ trong máy người học (không gửi đi): xem được
+    // 90% thì tính là đã xem, để khỏi phải ngồi hết đoạn nhạc kết. Mở lại thì phát tiếp.
+    var khoa = khoa_video(tep), nho_luc = 0;
+    v.addEventListener('loadedmetadata', function () {
+      var cu = (luu.video_cho || {})[khoa];
+      if (cu && cu > 5 && cu < v.duration - 5) v.currentTime = cu;
+    });
+    v.addEventListener('timeupdate', function () {
+      if (!v.duration) return;
+      if (v.currentTime / v.duration >= 0.9 && !(luu.video_xem || {})[khoa]) {
+        luu.video_xem = luu.video_xem || {}; luu.video_xem[khoa] = hom_nay();
+        if (luu.video_cho) delete luu.video_cho[khoa];
+        ghi_luu();
+        if (trang === 'vd') ve_video_bg(true);
+      } else if (Math.abs(v.currentTime - nho_luc) >= 5 && !(luu.video_xem || {})[khoa]) {
+        nho_luc = v.currentTime;
+        luu.video_cho = luu.video_cho || {}; luu.video_cho[khoa] = Math.floor(nho_luc);
+        ghi_luu();
+      }
+    });
     v.controls = true;
     v.preload = 'metadata';
     v.setAttribute('playsinline', '');

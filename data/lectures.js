@@ -21,9 +21,13 @@
    © Đỗ Thùy Hương, 2026. */
 var REPO = 'https://github.com/thuyhuongctu/ComDraft/raw/main/';
 var VIDEO = './videos/';
+/* Ảnh bìa video bài giảng: một khung hình cắt từ chính video (480×270), để màn «Video»
+   có hình mà không phải tải video. giay là thời lượng đo bằng ffmpeg; dựng lại video thì
+   đo lại và cắt lại ảnh, đừng ước lượng. */
+var BIA_VIDEO = './assets/video-bia/';
 /* Video «Giới thiệu học phần và hình thức thi»: không thuộc chương nào nên
    không nằm trong danh mục dưới; app.js đặt nó cạnh bộ slide giới thiệu. */
-var VIDEO_GIOI_THIEU_HP = { tep: VIDEO + 'BAI%20GIANG%20-%20GIOI%20THIEU%20HOC%20PHAN%20VA%20HINH%20THUC%20THI.mp4', chiViPhuDe: true };
+var VIDEO_GIOI_THIEU_HP = { tep: VIDEO + 'BAI%20GIANG%20-%20GIOI%20THIEU%20HOC%20PHAN%20VA%20HINH%20THUC%20THI.mp4', chiViPhuDe: true, giay: 105, bia: BIA_VIDEO + 'bg-gioi-thieu.jpg' };
 
 registerLectures([
   {
@@ -35,19 +39,19 @@ registerLectures([
     slide: { bo: 'ch1' },
     baiGiang: [
       { vi: '1.1 Khái niệm và tầm quan trọng của giao tiếp trong kinh doanh', en: '1.1 What business communication is and why it matters',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.1%20-%20KHAI%20NIEM%20VA%20TAM%20QUAN%20TRONG.mp4', chiViPhuDe: true } },
+        video: { tep: VIDEO + 'BAI%20GIANG%201.1%20-%20KHAI%20NIEM%20VA%20TAM%20QUAN%20TRONG.mp4', chiViPhuDe: true, giay: 150, bia: BIA_VIDEO + 'bg-1-1.jpg' } },
       { vi: '1.2 Các phương tiện giao tiếp', en: '1.2 Means of communication',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.2%20-%20PHUONG%20TIEN%20GIAO%20TIEP.mp4', chiViPhuDe: true } },
+        video: { tep: VIDEO + 'BAI%20GIANG%201.2%20-%20PHUONG%20TIEN%20GIAO%20TIEP.mp4', chiViPhuDe: true, giay: 139, bia: BIA_VIDEO + 'bg-1-2.jpg' } },
       { vi: '1.3 Các hình thức giao tiếp', en: '1.3 Forms of communication',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.3%20-%20HINH%20THUC%20GIAO%20TIEP.mp4', chiViPhuDe: true } },
+        video: { tep: VIDEO + 'BAI%20GIANG%201.3%20-%20HINH%20THUC%20GIAO%20TIEP.mp4', chiViPhuDe: true, giay: 96, bia: BIA_VIDEO + 'bg-1-3.jpg' } },
       { vi: '1.4 Các yếu tố ảnh hưởng đến quá trình giao tiếp', en: '1.4 Factors that affect communication',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.4%20-%20YEU%20TO%20ANH%20HUONG.mp4', chiViPhuDe: true } },
+        video: { tep: VIDEO + 'BAI%20GIANG%201.4%20-%20YEU%20TO%20ANH%20HUONG.mp4', chiViPhuDe: true, giay: 111, bia: BIA_VIDEO + 'bg-1-4.jpg' } },
       { vi: '1.5 Các nguyên tắc giao tiếp hiệu quả', en: '1.5 Principles of effective communication',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.5%20-%20NGUYEN%20TAC%20GIAO%20TIEP.mp4', chiViPhuDe: true } }
+        video: { tep: VIDEO + 'BAI%20GIANG%201.5%20-%20NGUYEN%20TAC%20GIAO%20TIEP.mp4', chiViPhuDe: true, giay: 139, bia: BIA_VIDEO + 'bg-1-5.jpg' } }
     ],
     // Năm video trên nối liền thành một (scripts/noi_video_bai_giang.py), cho ai muốn xem một mạch.
     // Mốc từng mục: 1.1 0:00 · 1.2 2:30 · 1.3 4:49 · 1.4 6:26 · 1.5 8:17.
-    tronChuong: { tep: VIDEO + 'BAI%20GIANG%20CHUONG%201%20-%20TRON%20CHUONG.mp4', chiViPhuDe: true }
+    tronChuong: { tep: VIDEO + 'BAI%20GIANG%20CHUONG%201%20-%20TRON%20CHUONG.mp4', chiViPhuDe: true, giay: 637, bia: BIA_VIDEO + 'bg-ch1-tron.jpg' }
   },
   {
     id: 'ch2', so: 2,
@@ -58,7 +62,7 @@ registerLectures([
     slide: { bo: 'ch2' },
     baiGiang: [
       { vi: '2.1 Kỹ năng tạo ấn tượng ban đầu và xã giao', en: '2.1 First impressions and business etiquette',
-        video: { tep: VIDEO + 'BAI%20GIANG%202.1%20-%20AN%20TUONG%20BAN%20DAU%20VA%20XA%20GIAO.mp4', chiViPhuDe: true } }
+        video: { tep: VIDEO + 'BAI%20GIANG%202.1%20-%20AN%20TUONG%20BAN%20DAU%20VA%20XA%20GIAO.mp4', chiViPhuDe: true, giay: 129, bia: BIA_VIDEO + 'bg-2-1.jpg' } }
     ]
   },
   {

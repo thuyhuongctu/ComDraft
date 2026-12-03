@@ -385,6 +385,25 @@ def kiem_tren_trinh_duyet(pw):
     ghi("Màn hẹp hiện thanh điều hướng dưới",
         q.evaluate("getComputedStyle(document.querySelector('.thanh-duoi')).display") == "grid")
 
+    # Màn «Video»: video bài giảng là một nội dung riêng, xếp theo chương; chương chưa có video
+    # thì nói rõ. Trong trang chương chỉ còn một dòng dẫn sang đây.
+    q.locator('.thanh-duoi button[data-trang="vd"]').click(); q.wait_for_timeout(400)
+    so_the = q.locator(".the-video").count()
+    co_bia = q.evaluate("[...document.querySelectorAll('.the-video img')].every(i => i.getAttribute('src'))")
+    ghi("Màn Video có đủ 8 thẻ video bài giảng, thẻ nào cũng có ảnh bìa và thời lượng",
+        so_the == 8 and co_bia and q.locator(".the-video .dai").count() == 8, "%d thẻ" % so_the)
+    ghi("Chương chưa có video thì ghi rõ là chưa có", q.locator(".vd-chua").count() == 3)
+    ghi("Màn Video ở 390 px không tràn ngang",
+        not q.evaluate("document.documentElement.scrollWidth > window.innerWidth"))
+    q.locator('.thanh-duoi button[data-trang="bai"]').click(); q.wait_for_timeout(300)
+    q.locator(".chuong").nth(0).click(); q.wait_for_timeout(300)
+    ghi("Trang Chương 1 chỉ còn một dòng dẫn sang màn Video",
+        q.locator(".tai-nguyen button").count() == 2)
+    q.locator(".tai-nguyen button").nth(1).click(); q.wait_for_timeout(400)
+    ghi("Dòng ấy mở đúng màn Video",
+        q.locator('.thanh-duoi button[data-trang="vd"][aria-current="page"]').count() == 1
+        and q.locator("#vd-ch1 .the-video").count() == 6)
+
     ghi("Chỉ gửi ra ngoài tới máy chủ của học phần", not ra_ngoai, str(ra_ngoai[:2]))
     ghi("Chỉ gửi đúng hai loại dữ liệu: mở học liệu và bài kiểm tra",
         all(x.get("viec") in ("tai_lieu", "trang_thai", "bat_dau", "nop") for x in gui_len),
