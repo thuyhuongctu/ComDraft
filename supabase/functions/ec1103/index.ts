@@ -87,8 +87,11 @@ Deno.serve(async (req: Request) => {
       const quiz_id = gon(b.quiz_id, 20) || "kt1";
       if (viec === "qt_mo") {
         const phut = Math.min(Math.max(Number(b.phut_mo) || 60, 5), 24 * 60);
+        // Mã phòng thi bắt buộc khi mở bài: giảng viên đọc tại lớp, mỗi lần mở đặt một mã mới.
+        const ma_phong = gon(b.ma_phong, 40);
+        if (ma_phong.length < 4) return loi("thieu_ma_phong");
         const { error } = await db.from("ec1103_quizzes").update({
-          mo_tu: bay_gio.toISOString(), mo_den: new Date(bay_gio.getTime() + phut * 60_000).toISOString(),
+          mo_tu: bay_gio.toISOString(), mo_den: new Date(bay_gio.getTime() + phut * 60_000).toISOString(), ma_phong,
         }).eq("quiz_id", quiz_id);
         if (error) return loi("may_chu");
       } else if (viec === "qt_dong") {
@@ -154,6 +157,9 @@ Deno.serve(async (req: Request) => {
     }
 
     if (viec === "bat_dau") {
+      // Mã phòng thi không bao giờ gửi xuống máy sinh viên; chỉ so ở đây. Làm tiếp trên máy khác
+      // cũng phải gõ, kẻo người ngoài phòng dùng email của bạn để lấy lại lượt đang làm dở.
+      if (quiz.ma_phong && chuan(b.ma_phong) !== chuan(quiz.ma_phong)) return loi("sai_ma_phong", chung);
       // Đang làm dở và còn giờ: trả lại đúng lượt cũ (cùng hạt giống, cùng hạn) để tải lại trang không mất bài.
       if (con_han) return tra({ ok: true, ...chung, token: cuoi.token, seed: cuoi.seed, han: cuoi.deadline, tiep_tuc: true });
       if ((luot?.length ?? 0) >= quiz.max_attempts) return loi("het_luot", chung);

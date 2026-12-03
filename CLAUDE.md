@@ -34,7 +34,10 @@ Ba giới hạn phải nói thật, đừng viết quá lên:
   công khai trong `data/ch*.js`. Bài kiểm tra chỉ đáng tin khi làm tại lớp có người coi.
   Máy chủ giữ bài làm (`answers`) để đối chiếu, không tự chấm lại.
 - **Đăng nhập sinh viên là email trường + mã số sinh viên** đối chiếu danh sách lớp, không
-  gửi mã qua email. Bạn cùng lớp biết mã số của nhau thì giả được.
+  gửi mã qua email. Email sinh viên của trường có dạng `<mã số>@st.vlute.edu.vn`, nên mã số
+  không phải yếu tố thứ hai thật. Vì thế có thêm **mã phòng thi** (03/12/2026): giảng viên đặt
+  lúc mở bài và đọc tại lớp, máy chủ không bao giờ gửi mã xuống máy sinh viên. Mã chỉ chặn
+  được người ngoài phòng; bạn ngồi trong phòng vẫn đăng nhập thay nhau được.
 - **Quản trị cần email trong `ec1103_admins` VÀ mã quản trị** (biến bí mật
   `EC1103_ADMIN_CODE` do tác giả tự đặt trong Supabase; chưa đặt thì mọi việc quản trị bị
   từ chối). EnQuiz chỉ hỏi email quản trị; ở đây không làm thế vì email của tác giả nằm

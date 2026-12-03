@@ -7,6 +7,12 @@
 
   var TU = {
     vi: {
+      'thi.maphong': 'Mã phòng thi',
+      'thi.maphong.goiy': 'Giảng viên đọc tại lớp',
+      'thi.loi.thieu_ma_phong': 'Nhập mã phòng thi giảng viên đọc tại lớp.',
+      'thi.loi.sai_ma_phong': 'Mã phòng thi không đúng. Nghe lại mã giảng viên đọc tại lớp.',
+      'qt.maphong': 'Mã phòng thi',
+      'qt.loi.maphong': 'Đặt mã phòng thi (ít nhất 4 ký tự) rồi mới mở bài. Mã này đọc tại lớp.',
       'thi.the.tieude': 'Bài kiểm tra 1 — Trắc nghiệm',
       'thi.the.mo': '40 câu rút từ Chương 1–3, 30 phút, làm một lần. Điểm gửi về giảng viên. Chỉ mở khi cô báo tại lớp.',
       'thi.the.dang': 'Bạn đang làm dở bài này. Đồng hồ vẫn chạy.',
@@ -280,6 +286,12 @@
       'loi.chuanap.phu': 'Hãy mở trang qua một máy chủ web (hoặc GitHub Pages) thay vì mở thẳng tệp từ ổ đĩa.'
     },
     en: {
+      'thi.maphong': 'Room code',
+      'thi.maphong.goiy': 'Read out by the lecturer in class',
+      'thi.loi.thieu_ma_phong': 'Enter the room code read out in class.',
+      'thi.loi.sai_ma_phong': 'The room code is incorrect. Listen again for the code read out in class.',
+      'qt.maphong': 'Room code',
+      'qt.loi.maphong': 'Set a room code (at least 4 characters) before opening the test. Read it out in class.',
       'thi.the.tieude': 'Test 1 — Multiple choice',
       'thi.the.mo': '40 questions drawn from Chapters 1–3, 30 minutes, one attempt. The score is sent to the lecturer. Opens only when announced in class.',
       'thi.the.dang': 'You have this test in progress. The clock is still running.',
