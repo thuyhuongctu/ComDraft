@@ -64,5 +64,5 @@ insert into public.ec1103_admins (email) values
 on conflict do nothing;
 
 insert into public.ec1103_quizzes (quiz_id, title, chapters, so_cau, phut, max_attempts)
-values ('kt1', 'Bài kiểm tra 1 — Trắc nghiệm (Chương 1–3)', '{ch1,ch2,ch3}', 40, 30, 1)
+values ('kt1', 'Bài kiểm tra 1: Trắc nghiệm (Chương 1–3)', '{ch1,ch2,ch3}', 40, 30, 1)
 on conflict do nothing;

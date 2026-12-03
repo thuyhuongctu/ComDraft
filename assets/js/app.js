@@ -148,7 +148,7 @@
   function cap_nhat_dong_ho() {
     var s = so_lieu();
     var d = { 'hud-luot': String(s.lam), 'hud-chuong': s.da + '/' + KHO.length,
-              'hud-diem': s.tb == null ? '—' : s.tb + '%' };
+              'hud-diem': s.tb == null ? '–' : s.tb + '%' };
     Object.keys(d).forEach(function (k) {
       var n = document.getElementById(k);
       if (n) n.textContent = d[k];
@@ -500,7 +500,7 @@
     [[da.length + '/' + KHO.length, 'nha.dalam'],
      [String(tong_cau()), 'nha.cauhoi'],
      [String(dem_sao()), 'nha.danhdau'],
-     [tb == null ? '—' : tb + '%', 'nha.trungbinh']].forEach(function (x) {
+     [tb == null ? '–' : tb + '%', 'nha.trungbinh']].forEach(function (x) {
       var d = el('div');
       d.appendChild(el('b', null, x[0]));
       d.appendChild(el('span', null, t(x[1])));
@@ -668,7 +668,7 @@
     }
     BAI.forEach(function (b) {
       var nh = el('section', 'vd-nhom'); nh.id = 'vd-' + b.id;
-      nh.appendChild(el('h2', null, (ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ' — ' + (ngu() === 'en' ? b.en : b.vi)));
+      nh.appendChild(el('h2', null, (ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ': ' + (ngu() === 'en' ? b.en : b.vi)));
       var co = b.baiGiang || [];
       if (!co.length) { nh.appendChild(el('p', 'vd-chua', t('vd.chua'))); v.appendChild(nh); return; }
       var l = el('div', 'luoi-video');
@@ -716,7 +716,7 @@
     var bia = (ngu() === 'en' && BIA_CHUONG_EN[b.id]) ||
               (ngu() === 'vi' && BIA_CHUONG_VI[b.id]) ||
               './assets/icons/co-huong-chi.jpg';
-    v.appendChild(mu((ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ' — ' + (ngu() === 'en' ? b.en : b.vi),
+    v.appendChild(mu((ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ': ' + (ngu() === 'en' ? b.en : b.vi),
                      ngu() === 'en' ? b.tomTatEn : b.tomTatVi,
                      { khung: bia }));
 
@@ -760,7 +760,7 @@
     (b.thucHanh || []).forEach(function (x) {
       var ten = ngu() === 'en' ? x.en : x.vi;
       if (x.slide) ds.appendChild(muc_slide(ten, x.slide));
-      if (x.video) ds.appendChild(muc_video(ten + ' — ' + t('bai.huongdan'), x.video));
+      if (x.video) ds.appendChild(muc_video(ten + ': ' + t('bai.huongdan'), x.video));
     });
     if (b.id === 'ch5') {
       ds.appendChild(muc_tn('🧩', t('tt.ten'), t('tt.phu'),
@@ -1938,7 +1938,7 @@
       var l = theo[s.email], h = el('tr');
       h.appendChild(el('td', null, s.student_no));
       var o_ten = el('td', null, s.full_name || ''); o_ten.appendChild(el('small', null, s.email)); h.appendChild(o_ten);
-      h.appendChild(el('td', null, l && l.submitted_at ? l.score + '/' + l.total : (l ? t('qt.danglam') : '—')));
+      h.appendChild(el('td', null, l && l.submitted_at ? l.score + '/' + l.total : (l ? t('qt.danglam') : '–')));
       h.appendChild(el('td', null, l && l.submitted_at ? gio_vn(l.submitted_at) + (l.nop_tre ? ' ⚠' : '') : ''));
       h.appendChild(el('td', null, l ? String(l.integrity_violations) : ''));
       var o_n = el('td');
@@ -2060,7 +2060,7 @@
 
     var os = el('div', 'o-so');
     [[s.da + '/' + KHO.length, 'nha.dalam'],
-     [s.tb == null ? '—' : s.tb + '%', 'nha.trungbinh'],
+     [s.tb == null ? '–' : s.tb + '%', 'nha.trungbinh'],
      [String(s.lam), 'hs.dalam'],
      [String(s.chuoi), 'hs.chuoi'],
      [String(s.buoi), 'hs.buoi'],
@@ -2097,7 +2097,7 @@
         n.appendChild(bieu_tuong('i-giay', 'bt'));
         var x = el('span');
         x.appendChild(el('b', null, (ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so +
-                                    ' — ' + (ngu() === 'en' ? b.en : b.vi)));
+                                    ': ' + (ngu() === 'en' ? b.en : b.vi)));
         x.appendChild(el('small', null, t('hs.giay.dat', { d: luu[b.id].ty })));
         n.appendChild(x);
         n.addEventListener('click', function () { xem_giay(b); });
@@ -2160,7 +2160,7 @@
     g.beginPath(); g.moveTo(rong * 0.28, 470 * k); g.lineTo(rong * 0.72, 470 * k); g.stroke();
 
     chu(t('giay.danghoanthanh'), 522, 24, '#9A8580', false, 'Calibri, "Segoe UI", sans-serif');
-    chu((ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ' — ' + (ngu() === 'en' ? b.en : b.vi),
+    chu((ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ': ' + (ngu() === 'en' ? b.en : b.vi),
         578, 36, '#AC4D33', true);
     chu(t('giay.diem', { d: luu[b.id].ty }), 640, 26, '#2E7D53', true,
         'Calibri, "Segoe UI", sans-serif');
@@ -2241,7 +2241,7 @@
     // con dấu thương hiệu của giảng viên, đọc rõ trên cả nền sáng lẫn nền tối
     var nv = el('img', 'dau-nv');
     nv.src = './assets/img/dau-huong.png';
-    nv.alt = 'Je m’appelle Huong — Lecturer & Researcher';
+    nv.alt = 'Je m’appelle Huong, Lecturer & Researcher';
     d.appendChild(nv);
     return d;
   }

@@ -40,7 +40,7 @@ registerBank({
       "qEn": "In the 4×20 rule, what does the \"20 cm of your face\" element emphasise?",
       "aEn": [
         "The minimum distance to keep when standing and talking with a partner",
-        "Your eyes and smile — the expressions the other person notices most clearly",
+        "Your eyes and smile, the expressions the other person notices most clearly",
         "The size of the portrait photo printed on a business card or CV",
         "How much you tilt your head when bowing in a social greeting"
       ],
@@ -802,7 +802,7 @@ registerBank({
         "Answer right away but turn their back to the partner for privacy",
         "Answer and talk while signalling to the partner to wait a few minutes",
         "Hand the phone to a staff member to answer on their behalf and report back",
-        "Not take personal calls while hosting a guest — keep the phone silent and call back later"
+        "Not take personal calls while hosting a guest: keep the phone silent and call back later"
       ],
       "explainEn": "Section 2.4: not taking personal calls while hosting a guest shows respect for the partner."
     }

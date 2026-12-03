@@ -24,7 +24,7 @@ registerBank({
         "Listen, take notes, and ask questions to clarify the requirements, deadline and resources, then confirm back by message or email",
         "Wait until you run into trouble while doing the work before going back to ask the superior about each detail"
       ],
-      "explainEn": "Section 3.1 — communicating with a superior when receiving a task: listen, take notes, ask questions to clarify the requirements, deadline and resources, and confirm back in writing."
+      "explainEn": "Section 3.1: communicating with a superior when receiving a task: listen, take notes, ask questions to clarify the requirements, deadline and resources, and confirm back in writing."
     },
     {
       "q": "Theo nguyên tắc báo cáo công việc với cấp trên, trình tự trình bày hợp lý là:",
@@ -44,7 +44,7 @@ registerBank({
         "State the difficulties and objective reasons first, so the superior is sympathetic",
         "Present a proposal for more resources first, mentioning the result later if time allows"
       ],
-      "explainEn": "Section 3.1 — when reporting: be proactive and on time, state the result first and explain afterwards."
+      "explainEn": "Section 3.1: when reporting: be proactive and on time, state the result first and explain afterwards."
     },
     {
       "q": "Khi công việc phát sinh sự cố xấu, cách xử lý đúng với cấp trên là:",
@@ -64,7 +64,7 @@ registerBank({
         "Tell colleagues in the department first, to find someone to share the blame",
         "Report the bad news as early as possible, together with a proposed plan to address it"
       ],
-      "explainEn": "Section 3.1 — the reporting principle: report bad news early, together with a plan to address it."
+      "explainEn": "Section 3.1: the reporting principle: report bad news early, together with a plan to address it."
     },
     {
       "q": "Khi có ý kiến khác với quyết định của cấp trên, cách ứng xử phù hợp là:",
@@ -84,7 +84,7 @@ registerBank({
         "Stay completely silent and comply, then complain to colleagues to feel better",
         "Send a company-wide email to create public pressure to force a change of decision"
       ],
-      "explainEn": "Section 3.1 — when you disagree: choose the right time and place, usually privately, based on data and the shared interest, and respect the final decision."
+      "explainEn": "Section 3.1: when you disagree: choose the right time and place, usually privately, based on data and the shared interest, and respect the final decision."
     },
     {
       "q": "Khi giao việc cho cấp dưới, nhà quản lý cần làm rõ trước hết những yếu tố nào?",
@@ -104,7 +104,7 @@ registerBank({
         "A list of people who previously botched similar work, as a lesson",
         "An hour-by-hour progress-check schedule to make sure staff don't slack off"
       ],
-      "explainEn": "Section 3.1 — assigning work: be clear on the goal, deadline and standard, paired with trust and resources, without micromanaging."
+      "explainEn": "Section 3.1: assigning work: be clear on the goal, deadline and standard, paired with trust and resources, without micromanaging."
     },
     {
       "q": "Nguyên tắc khen và phê bình nhân viên được nêu trong chương là:",
@@ -124,7 +124,7 @@ registerBank({
         "Praise publicly, promptly and specifically; criticise privately, aimed at the behaviour",
         "Both praise and criticism should be saved for the year-end review, for convenience"
       ],
-      "explainEn": "Section 3.1 — communicating with subordinates: praise publicly, promptly and specifically; criticise privately, aimed at the behaviour, together with a way to improve."
+      "explainEn": "Section 3.1: communicating with subordinates: praise publicly, promptly and specifically; criticise privately, aimed at the behaviour, together with a way to improve."
     },
     {
       "q": "Yếu tố nào sau đây là dấu hiệu của một cuộc họp hiệu quả?",
@@ -144,7 +144,7 @@ registerBank({
         "The chair just needs to remember the content; minutes aren't really necessary",
         "An agenda sent in advance, starting on time, concise remarks, and ending with a conclusion, minutes, and a named person responsible"
       ],
-      "explainEn": "Section 3.1 — an effective meeting: an agenda sent in advance, on time, concise remarks, and a conclusion, minutes and a named person responsible."
+      "explainEn": "Section 3.1: an effective meeting: an agenda sent in advance, on time, concise remarks, and a conclusion, minutes and a named person responsible."
     },
     {
       "q": "Quy trình LAST trong xử lý phàn nàn của khách hàng gồm các bước theo thứ tự:",
@@ -164,7 +164,7 @@ registerBank({
         "Learn – Analyze – Support – Track",
         "Listen – Argue – Sell – Thank"
       ],
-      "explainEn": "Section 3.2 — the LAST process: Listen – Apologize – Solve – Thank."
+      "explainEn": "Section 3.2: the LAST process: Listen – Apologize – Solve – Thank."
     },
     {
       "q": "Trong quy trình LAST, bước \"A – Apologize\" được hiểu là:",
@@ -184,7 +184,7 @@ registerBank({
         "Apologising along with a long explanation of policy, so the customer understands the company isn't at fault",
         "Accepting full legal liability and immediately committing to compensate the customer"
       ],
-      "explainEn": "Section 3.2 — step A: a sincere apology for the poor experience, even before it's clear whose fault it is."
+      "explainEn": "Section 3.2: step A: a sincere apology for the poor experience, even before it's clear whose fault it is."
     },
     {
       "q": "Đâu là một trong những \"nguyên tắc vàng\" khi giao tiếp với khách hàng?",
@@ -204,7 +204,7 @@ registerBank({
         "Listen to the customer's needs before introducing products or services",
         "Avoid using the customer's name to maintain a professional, polite distance"
       ],
-      "explainEn": "Section 3.2 — golden rules: greet warmly, use the customer's name, listen to their needs before introducing anything, tell the truth, and keep your word."
+      "explainEn": "Section 3.2: golden rules: greet warmly, use the customer's name, listen to their needs before introducing anything, tell the truth, and keep your word."
     },
     {
       "q": "Điều nào sau đây thuộc nhóm \"tối kỵ\" trong giao tiếp với khách hàng?",
@@ -224,7 +224,7 @@ registerBank({
         "Proactively following up with the customer after the sale",
         "Arguing to win against the customer, over-promising, and blaming the customer"
       ],
-      "explainEn": "Section 3.2 — never do: argue to win, over-promise, place blame, or abandon the customer after the sale."
+      "explainEn": "Section 3.2: never do: argue to win, over-promise, place blame, or abandon the customer after the sale."
     },
     {
       "q": "Khi giao tiếp, làm việc với cơ quan nhà nước, yêu cầu cơ bản là:",
@@ -244,7 +244,7 @@ registerBank({
         "Submit a preliminary file first and fill in whatever's missing gradually as it's processed",
         "Have a third party handle everything, to avoid direct contact"
       ],
-      "explainEn": "Section 3.2 — with state agencies: follow the correct procedure and authority, keep paperwork properly formatted, be professional and punctual, and never take improper shortcuts."
+      "explainEn": "Section 3.2: with state agencies: follow the correct procedure and authority, keep paperwork properly formatted, be professional and punctual, and never take improper shortcuts."
     },
     {
       "q": "Nguyên tắc quan trọng nhất khi tổ chức giao tiếp với báo chí, truyền thông là:",
@@ -264,7 +264,7 @@ registerBank({
         "Refuse all contact with the press until the matter has fully died down",
         "Provide favourable information and delay the unfavourable parts until they're discovered"
       ],
-      "explainEn": "Section 3.2 — media: only the authorised spokesperson speaks, and information stays consistent and truthful."
+      "explainEn": "Section 3.2: media: only the authorised spokesperson speaks, and information stays consistent and truthful."
     },
     {
       "q": "Trên bàn tiệc, vị trí ngồi của khách thường mang ý nghĩa gì?",
@@ -284,7 +284,7 @@ registerBank({
         "It reflects hierarchy and esteem, so guests should wait for the host to invite them and assign seats",
         "It's determined by the order in which each guest arrives"
       ],
-      "explainEn": "Section 3.3 — before the meal: wait for the host to invite you and assign seats; seating reflects hierarchy."
+      "explainEn": "Section 3.3: before the meal: wait for the host to invite you and assign seats; seating reflects hierarchy."
     },
     {
       "q": "Trong bữa tiệc theo nghi thức phương Tây, thứ tự sử dụng dao – dĩa – thìa là:",
@@ -304,7 +304,7 @@ registerBank({
         "Whatever set the person sitting opposite you is currently holding",
         "From the outside in, matching the order the courses are served"
       ],
-      "explainEn": "Section 3.3 — during the meal: the host starts first, and utensils are used from the outside in."
+      "explainEn": "Section 3.3: during the meal: the host starts first, and utensils are used from the outside in."
     },
     {
       "q": "Nhóm quốc gia nào sau đây thường được xếp vào văn hóa giao tiếp \"nói thẳng\"?",
@@ -324,7 +324,7 @@ registerBank({
         "China, Thailand, Indonesia",
         "India, the Philippines, Malaysia"
       ],
-      "explainEn": "Section 3.4 — style of speech: direct-speech cultures (Germany, the US, the Netherlands) contrast with indirect-speech cultures (Japan, Korea, Vietnam)."
+      "explainEn": "Section 3.4: style of speech: direct-speech cultures (Germany, the US, the Netherlands) contrast with indirect-speech cultures (Japan, Korea, Vietnam)."
     },
     {
       "q": "Vì sao sau khi nhận nhiệm vụ nên xác nhận lại với cấp trên bằng tin nhắn hoặc email?",
@@ -344,7 +344,7 @@ registerBank({
         "Because it gives the employee evidence to blame the superior if the work fails",
         "Because email is more formal, so it shows deference to the manager"
       ],
-      "explainEn": "Section 3.1 — confirming in writing helps align understanding of the requirements, deadline and resources, avoiding discrepancies."
+      "explainEn": "Section 3.1: confirming in writing helps align understanding of the requirements, deadline and resources, avoiding discrepancies."
     },
     {
       "q": "Nguyên tắc \"kết quả trước, diễn giải sau\" khi báo cáo mang lại lợi ích chủ yếu nào?",
@@ -364,7 +364,7 @@ registerBank({
         "It makes the report longer and shows off the volume of work done",
         "It helps avoid having to answer probing questions from meeting attendees"
       ],
-      "explainEn": "Section 3.1 — putting the result first in a report helps the superior grasp the key point and decide quickly."
+      "explainEn": "Section 3.1: putting the result first in a report helps the superior grasp the key point and decide quickly."
     },
     {
       "q": "\"Không quản lý vụn vặt\" khi giao việc cho cấp dưới được hiểu là:",
@@ -384,7 +384,7 @@ registerBank({
         "Delegating authority and trust within the agreed goal and standard, without interfering in every single action",
         "Letting the employee set their own goal, deadline and standard for the work"
       ],
-      "explainEn": "Section 3.1 — assign work along with trust and resources, managing by the goal rather than scrutinising every action."
+      "explainEn": "Section 3.1: assign work along with trust and resources, managing by the goal rather than scrutinising every action."
     },
     {
       "q": "Phê bình \"nhắm vào hành vi, không nhắm vào con người\" nghĩa là:",
@@ -404,7 +404,7 @@ registerBank({
         "Judging the employee's character so they recognise the root of the problem",
         "Clearly stating the specific wrong behaviour and its consequences, together with a way to improve, without labelling the person's character"
       ],
-      "explainEn": "Section 3.1 — criticise privately, aimed at the behaviour together with a way to improve, never attacking the person."
+      "explainEn": "Section 3.1: criticise privately, aimed at the behaviour together with a way to improve, never attacking the person."
     },
     {
       "q": "Trong quan hệ với đồng nghiệp, cách tranh luận đúng đắn về công việc là:",
@@ -424,7 +424,7 @@ registerBank({
         "Avoid all debate to keep the peace, agreeing with whatever anyone says",
         "Escalate the matter to a superior right from the start, to avoid any friction"
       ],
-      "explainEn": "Section 3.1 — with colleagues: cooperate, share information, debate the work rather than attack the person, and avoid factions."
+      "explainEn": "Section 3.1: with colleagues: cooperate, share information, debate the work rather than attack the person, and avoid factions."
     },
     {
       "q": "Vì sao biên bản họp cần ghi rõ người chịu trách nhiệm cho từng đầu việc?",
@@ -444,7 +444,7 @@ registerBank({
         "To spread the workload evenly among everyone who attended the meeting",
         "So that anyone absent from the meeting doesn't have to take on any tasks"
       ],
-      "explainEn": "Section 3.1 — an effective meeting must end with a conclusion, minutes, and a clearly named person responsible."
+      "explainEn": "Section 3.1: an effective meeting must end with a conclusion, minutes, and a clearly named person responsible."
     },
     {
       "q": "Vì sao ở bước Apologize nhân viên nên xin lỗi ngay cả khi chưa xác định được lỗi thuộc về ai?",
@@ -464,7 +464,7 @@ registerBank({
         "Because the apology is aimed at the customer's poor experience, helping to cool emotions so both sides can find a solution",
         "Because the customer is always right, so every complaint must be accepted unconditionally"
       ],
-      "explainEn": "Section 3.2 — the A step of LAST: apologising for the poor experience is not the same as admitting fault."
+      "explainEn": "Section 3.2: the A step of LAST: apologising for the poor experience is not the same as admitting fault."
     },
     {
       "q": "Vì sao khách hàng từng phàn nàn và được xử lý tốt thường trung thành hơn khách chưa từng gặp vấn đề?",
@@ -484,7 +484,7 @@ registerBank({
         "Because their expectations are now lower, so they accept service quality more easily than before",
         "Because they've directly witnessed the business keeping its word and taking responsibility, which reinforces their trust"
       ],
-      "explainEn": "Section 3.2 — every touchpoint either builds or breaks trust; handling a complaint well turns an incident into a chance to strengthen trust."
+      "explainEn": "Section 3.2: every touchpoint either builds or breaks trust; handling a complaint well turns an incident into a chance to strengthen trust."
     },
     {
       "q": "Vì sao \"hứa quá khả năng\" bị xem là điều tối kỵ trong giao tiếp với khách hàng?",
@@ -504,7 +504,7 @@ registerBank({
         "Because the employee's pay will be docked and the customer compensated under general policy",
         "Because customers usually don't remember what was promised, so promising has no effect anyway"
       ],
-      "explainEn": "Section 3.2 — telling the truth and keeping your word is a golden rule; over-promising is a cardinal sin because it destroys trust."
+      "explainEn": "Section 3.2: telling the truth and keeping your word is a golden rule; over-promising is a cardinal sin because it destroys trust."
     },
     {
       "q": "Quan điểm \"quan hệ lâu dài quan trọng hơn lợi thế ngắn hạn\" với đối tác thể hiện ở hành vi nào?",
@@ -524,7 +524,7 @@ registerBank({
         "Concealing all unfavourable information about yourself until the contract is signed",
         "Only cooperating deal by deal, cutting contact once it's done to avoid being tied down"
       ],
-      "explainEn": "Section 3.2 — with partners: be equal, keep your word, stay transparent, and put the long-term relationship above short-term advantage."
+      "explainEn": "Section 3.2: with partners: be equal, keep your word, stay transparent, and put the long-term relationship above short-term advantage."
     },
     {
       "q": "Trong xử lý khủng hoảng truyền thông, \"thông tin nhất quán\" được hiểu là:",
@@ -544,7 +544,7 @@ registerBank({
         "Every channel and every statement conveying the same verified content, with nothing contradicting",
         "Sticking to the first press release without updating it, even with new data"
       ],
-      "explainEn": "Section 3.2 — media: keep information consistent and truthful; in a crisis, respond quickly and own your fair share of responsibility."
+      "explainEn": "Section 3.2: media: keep information consistent and truthful; in a crisis, respond quickly and own your fair share of responsibility."
     },
     {
       "q": "Vì sao khách mời nên chờ chủ tiệc mời và xếp chỗ thay vì tự chọn chỗ ngồi?",
@@ -564,7 +564,7 @@ registerBank({
         "Because it's a mandatory rule at every restaurant that serves banquets",
         "Because the seating plan is arranged by rank and the host's intent, and sitting wherever you like could cause a faux pas"
       ],
-      "explainEn": "Section 3.3 — before the meal: wait for the host to invite you and assign seats, since seating reflects hierarchy."
+      "explainEn": "Section 3.3: before the meal: wait for the host to invite you and assign seats, since seating reflects hierarchy."
     },
     {
       "q": "Vì sao trên bàn tiệc nên tránh các chủ đề chính trị, tôn giáo, thu nhập, đời tư?",
@@ -584,7 +584,7 @@ registerBank({
         "Because the law bans discussing these topics in public places like restaurants",
         "Because these topics tend to make the meal run longer than planned"
       ],
-      "explainEn": "Section 3.3 — dinner-table conversation should stay light (food, sport, travel, hometowns), avoiding topics that easily cause disagreement or are too personal."
+      "explainEn": "Section 3.3: dinner-table conversation should stay light (food, sport, travel, hometowns), avoiding topics that easily cause disagreement or are too personal."
     },
     {
       "q": "Trong văn hóa nói vòng, câu \"Để chúng tôi xem xét thêm\" thường hàm ý điều gì?",
@@ -604,7 +604,7 @@ registerBank({
         "The partner is asking for a discount and hoping the other side proposes a new price",
         "The partner hasn't understood the proposal and wants it presented again from scratch"
       ],
-      "explainEn": "Section 3.4 — in indirect-speech cultures (Japan, Korea, Vietnam), \"we'll consider it\" can be a way of saying no."
+      "explainEn": "Section 3.4: in indirect-speech cultures (Japan, Korea, Vietnam), \"we'll consider it\" can be a way of saying no."
     },
     {
       "q": "Đặc điểm \"ra quyết định tập thể\" ở một số nước như Nhật, Hàn, Trung Quốc dẫn tới hệ quả nào trong đàm phán?",
@@ -624,7 +624,7 @@ registerBank({
         "The decision process usually takes longer, since internal consultation and consensus are needed before an official answer",
         "The negotiation outcome needs no written record, since the group has already agreed verbally"
       ],
-      "explainEn": "Section 3.4 — hierarchy and decision-making: cultures that value rank tend to decide collectively, which takes time to build consensus."
+      "explainEn": "Section 3.4: hierarchy and decision-making: cultures that value rank tend to decide collectively, which takes time to build consensus."
     },
     {
       "q": "Nguyên tắc \"không suy diễn theo chuẩn của mình\" trong giao tiếp đa văn hóa nghĩa là:",
@@ -644,7 +644,7 @@ registerBank({
         "Applying the standards of whichever culture is more dominant, so both sides share one benchmark",
         "Not assuming another person's behaviour means what it would in your own culture, but learning and observing to understand it correctly"
       ],
-      "explainEn": "Section 3.4 — the adaptation principle: learn beforehand, observe and adjust, and don't interpret by your own standards."
+      "explainEn": "Section 3.4: the adaptation principle: learn beforehand, observe and adjust, and don't interpret by your own standards."
     },
     {
       "q": "Trưởng phòng giao bạn hoàn thành báo cáo trong 2 ngày, nhưng khối lượng thực tế cần ít nhất 5 ngày. Cách xử lý phù hợp nhất là:",
@@ -664,7 +664,7 @@ registerBank({
         "Announce right in the department-wide meeting that the deadline is impossible",
         "Quietly rush through it to meet the deadline, accepting whatever quality results"
       ],
-      "explainEn": "Section 3.1 — voice a differing view privately, based on data and the shared interest; and when accepting a task, the deadline and resources must be clarified."
+      "explainEn": "Section 3.1: voice a differing view privately, based on data and the shared interest; and when accepting a task, the deadline and resources must be clarified."
     },
     {
       "q": "Một nhân viên trong nhóm bạn phụ trách đi làm muộn ba lần trong tuần. Cách xử lý phù hợp nhất là:",
@@ -684,7 +684,7 @@ registerBank({
         "Name the employee in the briefing meeting to make an example for the team",
         "Let it go since it's a personal matter, and only act once work results decline"
       ],
-      "explainEn": "Section 3.1 — criticise privately, aimed at the specific behaviour, together with a way to fix it."
+      "explainEn": "Section 3.1: criticise privately, aimed at the specific behaviour, together with a way to fix it."
     },
     {
       "q": "Một khách hàng đến quầy, lớn tiếng phàn nàn về sản phẩm lỗi trước nhiều người. Việc đầu tiên bạn nên làm là:",
@@ -704,7 +704,7 @@ registerBank({
         "Hear them out fully, without interrupting or getting defensive, letting the customer state the whole problem",
         "Immediately call the manager to take over and leave your post"
       ],
-      "explainEn": "Section 3.2 — the L (Listen) step of LAST: hear them out fully, without interrupting or getting defensive."
+      "explainEn": "Section 3.2: the L (Listen) step of LAST: hear them out fully, without interrupting or getting defensive."
     },
     {
       "q": "Khách yêu cầu hoàn tiền toàn bộ nhưng mức này vượt thẩm quyền của bạn. Cách xử lý đúng theo bước Solve là:",
@@ -724,7 +724,7 @@ registerBank({
         "Ask the customer to call the hotline themselves and explain the whole case again",
         "State the limits of your authority clearly, escalate the case to the right person, and set a specific time to respond"
       ],
-      "explainEn": "Section 3.2 — the S (Solve) step: offer a concrete plan with a clear deadline; if it exceeds your authority, escalate to the right person."
+      "explainEn": "Section 3.2: the S (Solve) step: offer a concrete plan with a clear deadline; if it exceeds your authority, escalate to the right person."
     },
     {
       "q": "Bạn là nhân viên kỹ thuật, một phóng viên gọi điện hỏi về sự cố mất dữ liệu của công ty. Bạn nên:",
@@ -744,7 +744,7 @@ registerBank({
         "Say the company had no incident at all, to reassure the public",
         "Hang up immediately and tell no one at the company, to avoid getting involved"
       ],
-      "explainEn": "Section 3.2 — media: only the authorised spokesperson speaks; other staff redirect to the right contact to keep information consistent."
+      "explainEn": "Section 3.2: media: only the authorised spokesperson speaks; other staff redirect to the right contact to keep information consistent."
     },
     {
       "q": "Trong bữa tiệc, một vị khách liên tục ép bạn uống rượu trong khi bạn phải lái xe. Cách ứng xử phù hợp nhất là:",
@@ -764,7 +764,7 @@ registerBank({
         "Silently push the glass away and turn to talk to the person next to you",
         "Criticise them right at the table for pressuring people to drink being poor manners"
       ],
-      "explainEn": "Section 3.3 — toasting: respect anyone who doesn't drink and never pressure them; the response should still be courteous and keep the shared mood pleasant."
+      "explainEn": "Section 3.3: toasting: respect anyone who doesn't drink and never pressure them; the response should still be courteous and keep the shared mood pleasant."
     },
     {
       "q": "Bạn là nhân viên mới, được mời cụng ly với giám đốc trong tiệc tất niên. Cách làm đúng nghi thức là:",
@@ -784,7 +784,7 @@ registerBank({
         "Hold your glass lower than the director's when clinking, and give a brief, respectful toast",
         "Wait until the director has finished drinking before raising your own glass, to avoid being impolite"
       ],
-      "explainEn": "Section 3.3 — toasting: the person of lower status holds their glass lower when clinking, with a brief toast."
+      "explainEn": "Section 3.3: toasting: the person of lower status holds their glass lower when clinking, with a brief toast."
     },
     {
       "q": "Sau buổi làm việc, đối tác Nhật Bản nói: \"Đề xuất rất thú vị, chúng tôi sẽ xem xét thêm.\" Bạn nên:",
@@ -804,7 +804,7 @@ registerBank({
         "Conclude the partner has refused and move on to look for another provider",
         "Not interpret it by your own assumptions; send a summary email and clearly ask about the next steps and a timeline for a response"
       ],
-      "explainEn": "Section 3.4 — in an indirect-speech culture, this phrase can be a refusal; the adaptation principle is not to assume, and to confirm in writing."
+      "explainEn": "Section 3.4: in an indirect-speech culture, this phrase can be a refusal; the adaptation principle is not to assume, and to confirm in writing."
     }
   ]
 });
