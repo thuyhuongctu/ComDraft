@@ -650,6 +650,11 @@
     // Video bài giảng theo từng mục của đề cương, đặt ngay dưới slide vì người
     // học xem video rồi mới làm nhiệm vụ. Nhãn phụ riêng: nhóm này 720p và chỉ
     // có phụ đề tiếng Việt, không dùng chung câu «Full HD, hai phụ đề».
+    if (b.tronChuong) {
+      ds.appendChild(muc_tn('i-phat', t('bai.baigiang.tron'), t('bai.baigiang.phu'), function () {
+        xem_video(t('bai.baigiang.tron'), b.tronChuong.tep, b.tronChuong.taiVe, b.tronChuong.chiViPhuDe);
+      }));
+    }
     (b.baiGiang || []).forEach(function (x) {
       var ten = t('bai.baigiang') + ' ' + (ngu() === 'en' ? x.en : x.vi);
       ds.appendChild(muc_tn('i-phat', ten, t('bai.baigiang.phu'), function () {

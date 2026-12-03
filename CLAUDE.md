@@ -199,6 +199,7 @@ tay tệp kết quả** — sửa tay thì lần chạy sau đè mất:
 | `apply_upgrade.py` (dùng `upgrade_decks.py`, `notes_data.py`) | Ghi chú giảng bài, slide phân cách, slide số liệu |
 | `add_images.py` | Hình minh họa và ảnh nhân vật |
 | `dung_video_bai_giang.py` | Video bài giảng theo từng mục đề cương (`videos/BAI GIANG *.mp4` và `.vi.vtt`): ghép các đoạn giọng do giảng viên gửi với ảnh slide; lời và trang slide của từng đoạn ghi ở `videos/kich_ban_bai_giang.json`. Các tệp giọng gốc không nằm trong repo. Chỉ có phụ đề tiếng Việt, hình 1280×720 |
+| `noi_video_bai_giang.py` | Video trọn chương (`videos/BAI GIANG CHUONG N - TRON CHUONG.mp4`): nối thẳng các video từng mục, không mã hoá lại, gộp luôn phụ đề; in ra mốc bắt đầu của từng mục. Dựng lại một video mục thì phải nối lại video trọn chương |
 | `dung_slide.py` | Tám bộ slide `.pptx` — chạy cả `build_decks.js`/`build_ch5_practice.js`, `apply_upgrade.py` rồi `add_images.py` theo đúng thứ tự |
 
 Dựng lại slide thì gọi một lệnh:

@@ -142,5 +142,148 @@
     "loi_doc": "Bây giờ mỗi nhóm nhận ba tình huống: báo giá cho khách mới, xin nghỉ phép một ngày, và thông báo đổi lịch họp cho cả phòng. Với mỗi tình huống, các bạn chọn vị trí trên bốn thanh trượt và giải thích vì sao."
    }
   ]
+ },
+ "BAI GIANG 1.4 - YEU TO ANH HUONG": {
+  "slide": "assets/slides/ch1",
+  "doan": [
+   {
+    "trang": 4,
+    "loi_doc": "Chào các bạn. Muốn biết giao tiếp hỏng ở đâu, trước hết phải biết nó chạy thế nào. Các bạn nhìn cỗ máy này: quá trình giao tiếp có năm bước."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Bước một, người gửi hình thành ý tưởng và xác định mục đích. Bước hai, mã hóa: chuyển ý tưởng thành lời nói, chữ viết hay cử chỉ. Bước ba, thông điệp đi qua kênh truyền. Bước bốn, giải mã: người nhận tiếp nhận và diễn giải. Bước năm, phản hồi: người nhận đáp lại, và lúc ấy người nhận trở thành người gửi. Vòng lặp khép lại."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Trong đường ống có những con «sự cố», gọi là nhiễu: tiếng ồn, rào cản văn hóa, định kiến, cảm xúc tiêu cực. Nhiễu có thể bẻ gãy đường truyền ở bất kỳ khâu nào."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Nhiễu đến từ bốn nguồn."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Nguồn thứ nhất là người gửi: thiếu kỹ năng diễn đạt, thái độ không phù hợp, hoặc uy tín thấp khiến thông điệp bị nghi ngờ."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Nguồn thứ hai là người nhận: kỹ năng lắng nghe kém, định kiến hay ấn tượng cũ che mờ lý trí, hoặc đang ở trạng thái cảm xúc tiêu cực."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Nguồn thứ ba là thông điệp và kênh: nội dung quá phức tạp, dùng sai kênh, ví dụ dùng tin nhắn để bàn một hợp đồng lớn, hoặc đường truyền kém."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Nguồn thứ tư là môi trường: tiếng ồn vật lý, khoảng cách địa lý, khác biệt văn hóa và ngôn ngữ."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Điều cô muốn các bạn mang theo là dòng ghi chú cuối trang: hỏng ở yếu tố nào thì sửa đúng yếu tố ấy. Đừng đổ lỗi chung chung là «nói chưa khéo». Nếu khách không hiểu vì bảng báo giá quá rối thì lỗi nằm ở thông điệp, và việc cần làm là viết lại bảng giá, không phải tập nói ngọt hơn."
+   },
+   {
+    "trang": 9,
+    "loi_doc": "Bây giờ các nhóm nhận phiếu tình huống: một email giao việc bị hiểu sai. Hãy xếp các nguyên nhân vào bốn ô người gửi, người nhận, thông điệp và kênh, môi trường. Sau đó cho biết yếu tố nào nhóm mình tự kiểm soát được."
+   }
+  ]
+ },
+ "BAI GIANG 1.5 - NGUYEN TAC GIAO TIEP": {
+  "slide": "assets/slides/ch1",
+  "doan": [
+   {
+    "trang": 10,
+    "loi_doc": "Chào các bạn. Biết nhiễu ở đâu rồi, bây giờ là năm nguyên tắc để cỗ máy giao tiếp chạy trơn."
+   },
+   {
+    "trang": 10,
+    "loi_doc": "Một, tôn trọng: tôn trọng nhân cách, thời gian, lợi ích và sự khác biệt của đối tác."
+   },
+   {
+    "trang": 10,
+    "loi_doc": "Hai, thiện chí và hợp tác: mục tiêu là giải pháp, không phải thắng thua. Có một câu các bạn nên nhớ: thắng một cuộc cãi, thua một khách hàng."
+   },
+   {
+    "trang": 10,
+    "loi_doc": "Ba, lắng nghe trước: phải hiểu đúng vấn đề rồi mới mở lời phản hồi."
+   },
+   {
+    "trang": 10,
+    "loi_doc": "Bốn, phù hợp ngữ cảnh: nói đúng vai vế, đúng thời điểm, chọn đúng kênh giao tiếp."
+   },
+   {
+    "trang": 10,
+    "loi_doc": "Năm, giữ chữ tín: lời nói đi đôi với việc làm; đã hứa là phải thực hiện."
+   },
+   {
+    "trang": 11,
+    "loi_doc": "Bây giờ chúng ta thử dùng năm nguyên tắc ấy vào một tình huống. Nhân viên A gặp một khách hàng lần đầu. Lỗi thứ nhất: A đến trễ mười phút vì kẹt xe và không báo trước. Lỗi thứ hai: A mặc áo thun, với lý do «hôm nay là cuối tuần». Lỗi thứ ba: vừa ngồi xuống, A mở máy và thuyết trình sản phẩm liên tục hai mươi phút. Lỗi thứ tư: điện thoại reo hai lần, lần nào A cũng bắt máy ngay. Kết quả: khách từ chối khéo, «để anh xem lại rồi báo em sau», rồi mất hút."
+   },
+   {
+    "trang": 11,
+    "loi_doc": "Trước khi xem trang kế tiếp, các bạn dừng video một phút và tự hỏi: mỗi lỗi vi phạm nguyên tắc nào?"
+   },
+   {
+    "trang": 12,
+    "loi_doc": "Chúng ta cùng chẩn đoán. Trễ giờ mà không báo: vi phạm nguyên tắc tôn trọng, cụ thể là tôn trọng thời gian, và vi phạm chữ tín. Mặc áo thun gặp khách lần đầu: đây là lỗi mã hóa bằng phi ngôn ngữ, vi phạm nguyên tắc phù hợp ngữ cảnh. Nói liên tục hai mươi phút: thiếu vòng phản hồi, giao tiếp thành một chiều, vi phạm nguyên tắc lắng nghe trước. Nghe điện thoại cá nhân hai lần: tự mình tạo nhiễu vào đường truyền, vi phạm nguyên tắc tôn trọng và thiện chí."
+   },
+   {
+    "trang": 13,
+    "loi_doc": "Khép lại Chương một, các bạn mang theo ba điều. Thứ nhất, giao tiếp kinh doanh có mục đích và có luật chơi. Thứ hai, hỏng ở đâu thì dò lại ở đó: hệ thống có năm khâu và các điểm nhiễu, hãy dò từng bước để sửa, đừng đổ cho «duyên ăn nói». Thứ ba, phi ngôn ngữ nói to hơn lời: thái độ, trang phục, giờ giấc của các bạn luôn lên tiếng trước khi các bạn mở lời."
+   },
+   {
+    "trang": 13,
+    "loi_doc": "Bây giờ mỗi nhóm nhận một tin nhắn công việc viết cộc lốc. Hãy viết lại sao cho đạt cả năm nguyên tắc, rồi đọc cho cả lớp nghe bản trước và bản sau."
+   }
+  ]
+ },
+ "BAI GIANG 2.1 - AN TUONG BAN DAU VA XA GIAO": {
+  "slide": "assets/slides/ch2",
+  "doan": [
+   {
+    "trang": 1,
+    "loi_doc": "Chào các bạn. Chúng ta bước sang Chương hai: bốn kỹ năng cốt lõi định hình hình ảnh cá nhân của các bạn nơi công sở."
+   },
+   {
+    "trang": 2,
+    "loi_doc": "Bốn kỹ năng ấy nối nhau thành một hành trình xây dựng niềm tin. Điểm chạm đầu tiên là gây ấn tượng và xã giao cơ bản. Kế đó là truyền tải giá trị qua một bài thuyết trình. Thứ ba là khám phá nhu cầu bằng lắng nghe và đặt câu hỏi. Và cuối cùng là duy trì kết nối qua điện thoại. Video này nói về chặng đầu tiên."
+   },
+   {
+    "trang": 3,
+    "loi_doc": "Ấn tượng ban đầu hình thành gần như tức thì. Vì vậy nó phải được chuẩn bị, không thể phó mặc cho may mắn. Các bạn nhớ quy tắc bốn nhân hai mươi, tức bốn cửa ải."
+   },
+   {
+    "trang": 3,
+    "loi_doc": "Hai mươi giây đầu tiên: đối phương đã hình thành đánh giá tổng thể về mình. Hai mươi bước chân: dáng đi, tư thế và sự tự tin của các bạn được đọc từ xa, trước khi các bạn kịp chào. Hai mươi centimet gương mặt: ánh mắt và nụ cười là kênh biểu cảm mạnh nhất. Và hai mươi từ đầu tiên: lời chào, lời giới thiệu phải đúng nghi thức và rõ ràng."
+   },
+   {
+    "trang": 3,
+    "loi_doc": "Các bạn nhớ lại nhân viên A ở Chương một: anh ấy trượt cả bốn cửa ải trước khi nói đến sản phẩm."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Tiếp theo là ba nghi thức xã giao các bạn dùng hằng ngày."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Một, bắt tay và chào hỏi. Người nhỏ tuổi, nhân viên chào trước. Khi giới thiệu, giới thiệu người ít quan trọng với người quan trọng hơn. Bắt tay hai đến ba giây và nhìn vào mắt. Người có vị thế cao hơn hoặc phụ nữ là người chủ động đưa tay trước."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Hai, danh thiếp. Trao và nhận bằng hai tay, mặt chữ hướng về phía người nhận. Nhận xong luôn đọc qua rồi mới cất, và tuyệt đối không nhét ngay vào túi quần."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Ba, không gian chung. Tôn trọng không gian mở, thang máy, phòng họp. Giữ trật tự, gõ cửa trước khi vào, và không nói to chuyện cá nhân."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Những nghi thức này nhỏ, nhưng người đối diện dùng chính chúng để đoán xem các bạn sẽ làm việc cẩn thận đến đâu."
+   },
+   {
+    "trang": 4,
+    "loi_doc": "Bây giờ các bạn đứng dậy và đóng vai theo cặp: chào hỏi, bắt tay, trao danh thiếp và tự giới thiệu trong hai mươi giây. Bạn cùng nhóm chấm theo bảng kiểm bốn cửa ải. Sau ba lượt, mỗi nhóm báo lại lỗi mà nhóm mình gặp nhiều nhất."
+   }
+  ]
  }
 }
