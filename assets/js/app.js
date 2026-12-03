@@ -1559,11 +1559,22 @@
     }
     var the = el('div', 'the');
     var loi = el('p', 'loi-gd');
+    // Mã phòng thi do giảng viên đọc tại lớp; không lưu xuống máy, mỗi lần bắt đầu gõ lại.
+    var o_phong = document.createElement('input');
+    o_phong.type = 'text'; o_phong.maxLength = 40; o_phong.autocomplete = 'off';
+    o_phong.setAttribute('autocapitalize', 'characters');
+    function o_ma_phong() {
+      var nh = el('label', 'o o-phong'); nh.appendChild(el('span', null, t('thi.maphong')));
+      o_phong.placeholder = t('thi.maphong.goiy');
+      nh.appendChild(o_phong); return nh;
+    }
     function nut_bat_dau(nhan) {
       var b = el('button', 'nut chinh', nhan); b.type = 'button';
       b.addEventListener('click', function () {
+        if (!o_phong.value.trim()) { loi.textContent = t('thi.loi.thieu_ma_phong'); o_phong.focus(); return; }
         b.disabled = true;
-        goi({ viec: 'bat_dau', email: luu.thi.email, mssv: luu.thi.mssv, quiz_id: MA_BAI }).then(function (x) {
+        goi({ viec: 'bat_dau', email: luu.thi.email, mssv: luu.thi.mssv, quiz_id: MA_BAI,
+              ma_phong: o_phong.value.trim() }).then(function (x) {
           if (!x.ok) { b.disabled = false; loi.textContent = loi_thi(x); return; }
           luu.thi = {
             email: luu.thi.email, mssv: luu.thi.mssv, token: x.token, seed: x.seed, han: x.han,
@@ -1579,6 +1590,7 @@
     var hang = el('div', 'nut-hang'); hang.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;margin-top:14px';
     if (r.dang_lam) {
       the.appendChild(el('p', null, t('thi.tt.danglam')));
+      var ph1 = el('div', 'phieu'); ph1.appendChild(o_ma_phong()); the.appendChild(ph1);
       hang.appendChild(nut_bat_dau(t('thi.tieptuc')));
     } else if (r.het_gio_chua_nop || r.da_lam >= r.toi_da) {
       the.appendChild(el('p', null, t('thi.tt.hetgio')));
@@ -1590,6 +1602,7 @@
       [t('thi.luat.1').replace('{n}', r.so_cau).replace('{p}', r.phut), t('thi.luat.2'),
        t('thi.luat.3'), t('thi.luat.4')].forEach(function (s) { ul.appendChild(el('li', null, s)); });
       the.appendChild(ul);
+      var ph2 = el('div', 'phieu'); ph2.appendChild(o_ma_phong()); the.appendChild(ph2);
       hang.appendChild(nut_bat_dau(t('thi.batdau')));
     }
     hang.appendChild(ve_n);
@@ -1776,17 +1789,24 @@
     the1.appendChild(el('h2', null, r.quiz.title));
     the1.appendChild(el('p', null, (r.dang_mo ? t('qt.dangmo') + ' ' + gio_vn(r.quiz.mo_den) : t('qt.dangdong')) +
       ' · ' + t('qt.danop') + ' ' + da_nop + '/' + r.sinh_vien.length +
-      ' · ' + t('qt.luotmo') + ' ' + r.so_luot_mo_tai_lieu));
+      ' · ' + t('qt.luotmo') + ' ' + r.so_luot_mo_tai_lieu +
+      (r.dang_mo && r.quiz.ma_phong ? ' · ' + t('qt.maphong') + ': ' + r.quiz.ma_phong : '')));
     var h1 = el('div', 'nut-hang'); h1.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center';
     var o_phut = document.createElement('input'); o_phut.type = 'number'; o_phut.min = 5; o_phut.max = 1440; o_phut.value = 60;
     o_phut.className = 'o-phut'; o_phut.setAttribute('aria-label', t('qt.phutmo'));
+    var o_mp = document.createElement('input'); o_mp.type = 'text'; o_mp.maxLength = 40; o_mp.autocomplete = 'off';
+    o_mp.className = 'o-phut o-mp'; o_mp.placeholder = t('qt.maphong'); o_mp.setAttribute('aria-label', t('qt.maphong'));
     var mo_b = el('button', 'nut chinh nho', t('qt.mobai')); mo_b.type = 'button';
-    mo_b.addEventListener('click', function () { lam('qt_mo', { phut_mo: +o_phut.value || 60 }); });
+    mo_b.addEventListener('click', function () {
+      if (o_mp.value.trim().length < 4) { loi.textContent = t('qt.loi.maphong'); o_mp.focus(); return; }
+      lam('qt_mo', { phut_mo: +o_phut.value || 60, ma_phong: o_mp.value.trim() });
+    });
     var dong_b = el('button', 'nut nho', t('qt.dongbai')); dong_b.type = 'button';
     dong_b.addEventListener('click', function () { lam('qt_dong'); });
     var tai_b = el('button', 'nut nho', t('qt.tailai')); tai_b.type = 'button';
     tai_b.addEventListener('click', function () { lam('qt_xem'); });
     h1.appendChild(mo_b); h1.appendChild(o_phut); h1.appendChild(el('span', null, t('qt.phut')));
+    h1.appendChild(o_mp);
     h1.appendChild(dong_b); h1.appendChild(tai_b);
     the1.appendChild(h1); the1.appendChild(loi);
     v.appendChild(the1);

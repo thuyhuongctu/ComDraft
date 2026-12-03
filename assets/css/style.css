@@ -1104,3 +1104,5 @@ html[data-theme="dark"] .hero-ban-do {
 .o-phut { width: 76px; padding: 8px 10px; border: 0; border-radius: 12px; font: inherit; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); }
 .o-ten .o-ds { width: 100%; margin-top: 10px; padding: 11px 13px; border: 0; border-radius: 14px; font: inherit; font-size: 13.5px; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); resize: vertical; }
 .phieu .loi-gd:empty { min-height: 0; }
+.o-phut.o-mp { width: 150px; }
+.phieu .o-phong { max-width: 320px; margin-top: 12px; }

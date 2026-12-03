@@ -178,6 +178,8 @@ def kiem_tren_trinh_duyet(pw):
             tra_ = {"ok": False, "ly_do": "khong_co_trong_lop"}
         elif v_ == "trang_thai":
             tra_ = dict(chung, ok=True, dang_lam=None, ket_qua=trang_thai_gia["luot"], het_gio_chua_nop=False)
+        elif v_ == "bat_dau" and b_.get("ma_phong", "").lower() != "sen-12":
+            tra_ = dict(chung, ok=False, ly_do="sai_ma_phong")
         elif v_ == "bat_dau":
             han = time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime(time.time() + 1800))
             tra_ = dict(chung, ok=True, token="t-1", seed=12345, han=han, tiep_tuc=False)
@@ -285,6 +287,11 @@ def kiem_tren_trinh_duyet(pw):
     p.locator('.menu button[data-trang="on"]').click(); p.wait_for_timeout(200)
     p.locator(".the-thi button").click(); p.wait_for_timeout(300)
     p.locator(".phieu button[type='submit']").click(); p.wait_for_timeout(400)
+    p.locator(".o-phong input").fill("sai-ma")
+    p.locator("#khung .nut.chinh").click(); p.wait_for_timeout(500)
+    ghi("Sai mã phòng thi thì không vào được bài",
+        p.locator(".bang-cau").count() == 0 and p.locator("#khung .loi-gd").inner_text() != "")
+    p.locator(".o-phong input").fill("SEN-12")
     p.locator("#khung .nut.chinh").click(); p.wait_for_timeout(500)
     ghi("Bài kiểm tra ra đủ 40 câu và có đồng hồ đếm lùi",
         p.locator(".bang-cau button").count() == 40
