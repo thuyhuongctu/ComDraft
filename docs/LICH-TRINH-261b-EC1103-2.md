@@ -67,8 +67,10 @@ Chương 4 là 4,5; Chương 5 là 4,5. Cộng 30 tiết, đúng tỉ lệ của
 - Ngày Thứ 7 từ 26/12 có cả lý thuyết buổi sáng và thực hành buổi chiều.
 - Slide Chương 1 – 5 trong ứng dụng chưa có video ôn tập khớp nội dung (xem `data/lectures.js`);
   video bài giảng theo từng mục đang được làm dần, xem `KE-HOACH-DAY-THEO-VIDEO-261b.md`.
-- Điểm trắc nghiệm chỉ nằm trên máy sinh viên, ứng dụng không gửi về giảng viên. Muốn kiểm việc
-  tự học thì cho sinh viên mở mục *Hồ sơ* tại lớp hoặc nộp giấy ghi nhận.
+- Điểm **ôn tập** chỉ nằm trên máy sinh viên, ứng dụng không gửi về giảng viên. Từ 03/12/2026 có
+  hai thứ gửi về: lượt mở slide, video (theo email ghi danh) và *Bài kiểm tra 1* trong mục Ôn tập
+  (40 câu Chương 1–3, 30 phút, một lượt). Giảng viên mở bài, xem điểm và tải CSV ở *Hồ sơ → Dành
+  cho giảng viên*.
 - Ngày 02/01 và 03/01/2027 sát Tết Dương lịch; nếu trường cho nghỉ bù thì các buổi ấy dời theo
   lịch dạy bù, thứ tự nội dung giữ nguyên.
 

@@ -23,6 +23,8 @@ import time
 GOC_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONG = 8899
 DIA_CHI = "http://127.0.0.1:%d/" % CONG
+# Máy chủ của học phần (Edge Function ec1103) — nơi DUY NHẤT ứng dụng được gửi dữ liệu ra ngoài.
+MAY_CHU = "https://zkjgtvmwgrejmwapirwe.supabase.co/functions/v1/ec1103"
 
 ket_qua = []
 
@@ -151,7 +153,42 @@ def kiem_tren_trinh_duyet(pw):
     p = c.new_page()
     p.on("pageerror", lambda e: loi_js.append(str(e)))
     p.on("console", lambda m: loi_js.append(m.text) if m.type == "error" else None)
-    p.on("request", lambda r: ra_ngoai.append(r.url) if "127.0.0.1" not in r.url else None)
+    p.on("request", lambda r: ra_ngoai.append(r.url)
+         if "127.0.0.1" not in r.url and not r.url.startswith(MAY_CHU) else None)
+    # Máy chủ của học phần được GIẢ LẬP trong lúc kiểm: không phép thử nào được ghi
+    # vào cơ sở dữ liệu thật (nhật ký, lượt làm bài của một «sinh viên» không có thật).
+    gui_len = []
+    trang_thai_gia = {"mo": False, "luot": None}
+
+    def may_chu_gia(route):
+        rq = route.request
+        if rq.method == "OPTIONS":
+            route.fulfill(status=200, headers={"Access-Control-Allow-Origin": "*",
+                                               "Access-Control-Allow-Headers": "content-type"}, body="ok")
+            return
+        b_ = json.loads(rq.post_data or "{}")
+        gui_len.append(b_)
+        chung = {"bay_gio": time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime()),
+                 "dang_mo": trang_thai_gia["mo"], "so_cau": 40, "phut": 30,
+                 "chuong": ["ch1", "ch2", "ch3"], "tieu_de": "KT1", "da_lam": 0, "toi_da": 1}
+        v_ = b_.get("viec")
+        if v_ == "tai_lieu":
+            tra_ = {"ok": True}
+        elif b_.get("mssv") != "23001234":
+            tra_ = {"ok": False, "ly_do": "khong_co_trong_lop"}
+        elif v_ == "trang_thai":
+            tra_ = dict(chung, ok=True, dang_lam=None, ket_qua=trang_thai_gia["luot"], het_gio_chua_nop=False)
+        elif v_ == "bat_dau":
+            han = time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime(time.time() + 1800))
+            tra_ = dict(chung, ok=True, token="t-1", seed=12345, han=han, tiep_tuc=False)
+        elif v_ == "nop":
+            trang_thai_gia["luot"] = {"diem": b_["diem"], "tong": b_["tong"], "nop_luc": chung["bay_gio"]}
+            tra_ = {"ok": True, "diem": b_["diem"], "tong": b_["tong"], "nop_tre": False}
+        else:
+            tra_ = {"ok": False, "ly_do": "tu_choi"}
+        route.fulfill(status=200, content_type="application/json",
+                      headers={"Access-Control-Allow-Origin": "*"}, body=json.dumps(tra_))
+    c.route(MAY_CHU + "**", may_chu_gia)
     p.on("download", lambda d: tai_ve.append(d.suggested_filename))
 
     p.goto(DIA_CHI, wait_until="networkidle")
@@ -202,20 +239,13 @@ def kiem_tren_trinh_duyet(pw):
     # riêng (th1-en, 5 trang — xem data/slides-ch.js) nên trình xem mở ra
     # đúng bản đó, không còn rơi về 11 trang tiếng Việt như trước khi có
     # bản tiếng Anh.
-    p.locator(".tai-nguyen button").nth(1).click(); p.wait_for_timeout(600)
-    ghi("Trình xem slide mở và đếm đúng trang",
-        p.locator(".xem .dem").inner_text().endswith("/5"),
-        p.locator(".xem .dem").inner_text())
-    ghi("Khách chưa ghi danh thì khoá nút tải",
-        p.locator(".xem .tai.khoa").count() == 1 and p.locator(".xem a.tai").count() == 0)
-    p.keyboard.press("ArrowRight"); p.wait_for_timeout(400)
-    ghi("Lật trang bằng phím mũi tên", "2/5" in p.locator(".xem .dem").inner_text())
-    p.keyboard.press("Escape"); p.wait_for_timeout(250)
-
-    # cổng ghi danh: chỉ nhận đúng DẠNG email trường (đuôi .edu/.ac), vẫn
-    # không xác minh thật — chỉ là cổng lịch sự chặt hơn email bất kỳ.
+    # Từ 03/12/2026 phải ghi danh mới mở được slide, video, và mỗi lượt mở được
+    # ghi nhận về máy chủ (xem CLAUDE.md mục 1). Trước đó khách xem tự do, chỉ nút
+    # tải mới bị khoá.
     p.locator(".tai-nguyen button").nth(1).click(); p.wait_for_timeout(500)
-    p.locator(".xem .tai.khoa").click(); p.wait_for_timeout(300)
+    ghi("Khách chưa ghi danh thì chưa mở được slide",
+        p.locator(".lop-ghi-danh").count() == 1 and p.locator(".xem .dem").count() == 0
+        and not gui_len)
     p.locator(".lop-ghi-danh input[type='text']").fill("Sinh Viên Test")
     p.locator(".lop-ghi-danh input[type='email']").fill("test@gmail.com")
     p.locator(".lop-ghi-danh .dong-y input").check()
@@ -223,10 +253,62 @@ def kiem_tren_trinh_duyet(pw):
     ghi("Ghi danh từ chối email không phải email trường",
         p.locator(".lop-ghi-danh").count() == 1 and p.locator(".xem a.tai").count() == 0)
     p.locator(".lop-ghi-danh input[type='email']").fill("test@truong.edu.vn")
-    p.locator(".lop-ghi-danh button[type='submit']").click(); p.wait_for_timeout(300)
-    ghi("Ghi danh bằng email trường thì mở khoá nút tải",
+    p.locator(".lop-ghi-danh button[type='submit']").click(); p.wait_for_timeout(600)
+    ghi("Ghi danh bằng email trường thì mở slide, có nút tải",
         p.locator(".lop-ghi-danh").count() == 0 and p.locator(".xem a.tai").count() == 1)
+    ghi("Trình xem slide mở và đếm đúng trang",
+        p.locator(".xem .dem").inner_text().endswith("/5"),
+        p.locator(".xem .dem").inner_text())
+    p.keyboard.press("ArrowRight"); p.wait_for_timeout(400)
+    ghi("Lật trang bằng phím mũi tên", "2/5" in p.locator(".xem .dem").inner_text())
     p.keyboard.press("Escape"); p.wait_for_timeout(250)
+    ghi("Lượt mở slide được ghi nhận đúng một lần, đúng nội dung",
+        len(gui_len) == 1 and gui_len[0].get("viec") == "tai_lieu"
+        and gui_len[0].get("email") == "test@truong.edu.vn"
+        and gui_len[0].get("tai_lieu") == "slide:th1-en"
+        and set(gui_len[0]) == {"viec", "email", "ten", "tai_lieu", "client_ts"},
+        str(gui_len[:1]))
+
+    # bài kiểm tra có điểm: sai mã số thì từ chối; chưa mở thì không vào được; mở rồi
+    # thì đủ 40 câu, tải lại trang vẫn đúng đề cũ và còn nguyên câu đã chọn; nộp ra điểm.
+    p.locator('.menu button[data-trang="on"]').click(); p.wait_for_timeout(300)
+    p.locator(".the-thi button").click(); p.wait_for_timeout(300)
+    p.locator(".phieu input[type='email']").fill("test@truong.edu.vn")
+    p.locator(".phieu input[type='text']").fill("00000000")
+    p.locator(".phieu button[type='submit']").click(); p.wait_for_timeout(400)
+    ghi("Bài kiểm tra từ chối người không có trong danh sách lớp",
+        p.locator(".bang-cau").count() == 0 and p.locator(".phieu .loi-gd").inner_text() != "")
+    p.locator(".phieu input[type='text']").fill("23001234")
+    p.locator(".phieu button[type='submit']").click(); p.wait_for_timeout(400)
+    ghi("Bài chưa mở thì không có nút bắt đầu", p.locator("#khung .nut.chinh").count() == 0)
+    trang_thai_gia["mo"] = True
+    p.locator('.menu button[data-trang="on"]').click(); p.wait_for_timeout(200)
+    p.locator(".the-thi button").click(); p.wait_for_timeout(300)
+    p.locator(".phieu button[type='submit']").click(); p.wait_for_timeout(400)
+    p.locator("#khung .nut.chinh").click(); p.wait_for_timeout(500)
+    ghi("Bài kiểm tra ra đủ 40 câu và có đồng hồ đếm lùi",
+        p.locator(".bang-cau button").count() == 40
+        and re.match(r"^(29|30):\d\d$", p.locator(".dong-ho-thi").inner_text()) is not None,
+        p.locator(".dong-ho-thi").inner_text())
+    cau_1 = p.locator("#khung .cau").inner_text()
+    p.locator(".dap-an button").nth(2).click(); p.wait_for_timeout(200)
+    p.reload(wait_until="networkidle"); p.wait_for_timeout(500)
+    p.locator('.menu button[data-trang="on"]').click(); p.wait_for_timeout(300)
+    p.locator(".the-thi button").click(); p.wait_for_timeout(400)
+    ghi("Tải lại trang giữa bài: đúng đề cũ, còn nguyên câu đã chọn",
+        p.locator("#khung .cau").inner_text() == cau_1
+        and p.locator('.dap-an button[data-tt="chon"]').count() == 1
+        and p.locator('.bang-cau button[data-tt="xong"]').count() == 1)
+    p.once("dialog", lambda d: d.accept())
+    p.get_by_role("button", name=re.compile("^(Nộp bài|Submit)$")).click(); p.wait_for_timeout(600)
+    nop = [x for x in gui_len if x.get("viec") == "nop"]
+    ghi("Nộp bài gửi điểm, bài làm và số lần rời màn hình",
+        len(nop) == 1 and nop[0]["tong"] == 40 and len(nop[0]["dap_an"]) == 40
+        and nop[0]["diem"] in (0, 1) and "roi_man_hinh" in nop[0] and nop[0]["token"] == "t-1"
+        and "/40" in p.locator(".diem-vong").inner_text(),
+        p.locator(".diem-vong").inner_text() if p.locator(".diem-vong").count() else "không có điểm")
+    p.locator('.menu button[data-trang="bai"]').click(); p.wait_for_timeout(300)
+    p.locator(".chuong").nth(4).click(); p.wait_for_timeout(300)
 
     # bài tập thể thức: chấm đúng
     p.get_by_role("button", name=re.compile("thành phần thể thức|formality components")).click(); p.wait_for_timeout(400)
@@ -296,7 +378,10 @@ def kiem_tren_trinh_duyet(pw):
     ghi("Màn hẹp hiện thanh điều hướng dưới",
         q.evaluate("getComputedStyle(document.querySelector('.thanh-duoi')).display") == "grid")
 
-    ghi("Không gửi yêu cầu nào ra ngoài trang", not ra_ngoai, str(ra_ngoai[:2]))
+    ghi("Chỉ gửi ra ngoài tới máy chủ của học phần", not ra_ngoai, str(ra_ngoai[:2]))
+    ghi("Chỉ gửi đúng hai loại dữ liệu: mở học liệu và bài kiểm tra",
+        all(x.get("viec") in ("tai_lieu", "trang_thai", "bat_dau", "nop") for x in gui_len),
+        str(sorted({str(x.get("viec")) for x in gui_len})))
     ghi("Không lỗi JavaScript", not loi_js, str(loi_js[:2]))
     b.close()
 
