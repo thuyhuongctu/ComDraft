@@ -20,11 +20,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  phat-hanh:
+  # Gom và tải gói lên ở một job, phát hành ở job sau. Trước 03/12/2026 cả hai nằm chung
+  # một job: bước deploy-pages chạy chỉ hai giây sau khi tải gói lên, lúc GitHub chưa kịp
+  # liệt kê gói, nên báo «No artifacts named "github-pages" were found» rồi hỏng. Lỗi lộ ra
+  # khi gói vượt 90 MB (thêm video bài giảng) và lặp lại ở cả hai lần gộp ngày 03/12. Chạy
+  # lại job hỏng thì lại tải thêm một gói trùng tên và báo «Multiple artifacts». Tách job
+  # thì có khoảng nghỉ giữa tải lên và phát hành, và chạy lại job phát hành không tải gói
+  # lần nữa.
+  gom:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.trien-khai.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -43,12 +47,19 @@ jobs:
           # Digital Asset Links cho app Android (TWA) io.github.thuyhuongctu.comdraft
           # ở gốc tên miền riêng comdraft.jemappellehuong.com.
           cp -r .well-known _site/
-          rm -f _site/videos/kich_ban_video.json
+          rm -f _site/videos/kich_ban_video.json _site/videos/kich_ban_bai_giang.json
           du -sh _site _site/videos _site/assets/slides
 
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
+  phat-hanh:
+    needs: gom
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.trien-khai.outputs.page_url }}
+    steps:
       - id: trien-khai
         uses: actions/deploy-pages@v4
