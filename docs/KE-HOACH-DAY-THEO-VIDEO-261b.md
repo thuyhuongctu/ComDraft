@@ -123,7 +123,7 @@ theo từng đoạn và dùng slide của chương ở bước Chốt.
 
 ### Buổi 7 — Thứ 7, 26/12: Chương 3 (3.4); tình huống tổng hợp
 
-- **Vòng 1 — Đa văn hóa.** *Xem:* video 3.4 (hoặc video ôn tập Chương 3, đoạn bốn khác biệt).
+- **Vòng 1 — Đa văn hóa.** *Xem:* video 3.4 (hoặc video ôn tập Chương 3, đoạn ba khác biệt).
   *Làm:* mỗi nhóm nhận một tình huống hiểu lầm với đối tác nước ngoài, xác định khác biệt nào gây
   ra và viết lại cách xử lý. *Thảo luận:* «thích ứng» khác «bắt chước» ở đâu?
 - **Vòng 2 — Tình huống tổng hợp Chương 3.** *Làm:* một ngày của nhân viên kinh doanh: sáng nhận
