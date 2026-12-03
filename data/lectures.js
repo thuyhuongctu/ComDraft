@@ -39,8 +39,15 @@ registerLectures([
       { vi: '1.2 Các phương tiện giao tiếp', en: '1.2 Means of communication',
         video: { tep: VIDEO + 'BAI%20GIANG%201.2%20-%20PHUONG%20TIEN%20GIAO%20TIEP.mp4', chiViPhuDe: true } },
       { vi: '1.3 Các hình thức giao tiếp', en: '1.3 Forms of communication',
-        video: { tep: VIDEO + 'BAI%20GIANG%201.3%20-%20HINH%20THUC%20GIAO%20TIEP.mp4', chiViPhuDe: true } }
-    ]
+        video: { tep: VIDEO + 'BAI%20GIANG%201.3%20-%20HINH%20THUC%20GIAO%20TIEP.mp4', chiViPhuDe: true } },
+      { vi: '1.4 Các yếu tố ảnh hưởng đến quá trình giao tiếp', en: '1.4 Factors that affect communication',
+        video: { tep: VIDEO + 'BAI%20GIANG%201.4%20-%20YEU%20TO%20ANH%20HUONG.mp4', chiViPhuDe: true } },
+      { vi: '1.5 Các nguyên tắc giao tiếp hiệu quả', en: '1.5 Principles of effective communication',
+        video: { tep: VIDEO + 'BAI%20GIANG%201.5%20-%20NGUYEN%20TAC%20GIAO%20TIEP.mp4', chiViPhuDe: true } }
+    ],
+    // Năm video trên nối liền thành một (scripts/noi_video_bai_giang.py), cho ai muốn xem một mạch.
+    // Mốc từng mục: 1.1 0:00 · 1.2 2:30 · 1.3 4:49 · 1.4 6:26 · 1.5 8:17.
+    tronChuong: { tep: VIDEO + 'BAI%20GIANG%20CHUONG%201%20-%20TRON%20CHUONG.mp4', chiViPhuDe: true }
   },
   {
     id: 'ch2', so: 2,
@@ -48,7 +55,11 @@ registerLectures([
     en: 'Professional communication skills',
     tomTatVi: 'Ấn tượng ban đầu và quy tắc 4×20, nghi thức xã giao, thuyết trình, lắng nghe và đặt câu hỏi, giao tiếp qua điện thoại.',
     tomTatEn: 'First impressions and the 4×20 rule, business etiquette, presenting, listening and questioning, telephone skills.',
-    slide: { bo: 'ch2' }
+    slide: { bo: 'ch2' },
+    baiGiang: [
+      { vi: '2.1 Kỹ năng tạo ấn tượng ban đầu và xã giao', en: '2.1 First impressions and business etiquette',
+        video: { tep: VIDEO + 'BAI%20GIANG%202.1%20-%20AN%20TUONG%20BAN%20DAU%20VA%20XA%20GIAO.mp4', chiViPhuDe: true } }
+    ]
   },
   {
     id: 'ch3', so: 3,
