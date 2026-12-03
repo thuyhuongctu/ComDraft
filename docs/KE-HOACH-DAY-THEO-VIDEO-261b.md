@@ -2,7 +2,7 @@
 
 Học phần *Kỹ năng giao tiếp và soạn thảo văn bản* (EC1103). Giảng viên: Đỗ Thùy Hương.
 Mười buổi, Thứ 7 và Chủ nhật, tiết 1 – 3 (07g00 – 09g20, 135 phút kể cả giải lao), phòng C0105.
-Lịch ngày và phân bổ chương: xem `LICH-TRINH-261b-EC1103-2.md`.
+Lịch ngày và phân bổ chương, kể cả năm buổi thực hành: xem `LICH-TRINH-261b-EC1103-2.md`.
 
 ## Cách tổ chức một buổi
 
@@ -25,13 +25,13 @@ Kho có tám video, tổng cộng khoảng 21 phút:
 | Video | Dài | Dùng ở buổi |
 |---|---|---|
 | Ôn tập Chương 1 | 3:01 | 1, 2 |
-| Ôn tập Chương 2 | 2:34 | 2, 3, 4 |
-| Ôn tập Chương 3 | 2:24 | 4, 5, 6 |
-| Ôn tập Chương 4 | 2:35 | 6, 7 |
-| Ôn tập Chương 5 | 2:56 | 7, 8, 9, 10 |
-| Hướng dẫn thực hành Bài 1 | 2:39 | 8 |
-| Hướng dẫn thực hành Bài 2 | 2:35 | 9 |
-| Hướng dẫn thực hành Bài 3 | 2:31 | 10 |
+| Ôn tập Chương 2 | 2:34 | 2, 3, 4, 5 |
+| Ôn tập Chương 3 | 2:24 | 5, 6, 7 |
+| Ôn tập Chương 4 | 2:35 | 8, 9 |
+| Ôn tập Chương 5 | 2:56 | 9, 10, TH1 |
+| Hướng dẫn thực hành Bài 1 | 2:39 | TH1 |
+| Hướng dẫn thực hành Bài 2 | 2:35 | TH2, TH3, TH4 |
+| Hướng dẫn thực hành Bài 3 | 2:31 | TH4, TH5 |
 
 Ba điều cần biết trước khi dựa vào chúng:
 
@@ -42,11 +42,11 @@ Ba điều cần biết trước khi dựa vào chúng:
   và mở được bằng máy giảng viên để chiếu. Nội dung vẫn đúng đề cương, chỉ khác hình với slide
   hiện tại.
 
-Muốn dạy trọn bằng video bài giảng thì cần thêm 19 video, mỗi mục đề cương một video
-6 – 8 phút (danh sách ở cuối trang). Trong lúc chưa có, kế hoạch dưới đây dùng video hiện có
+Muốn dạy trọn bằng video bài giảng thì cần thêm 20 video, mỗi mục đề cương một video
+2 – 4 phút (danh sách ở cuối trang). Trong lúc chưa có, kế hoạch dưới đây dùng video hiện có
 theo từng đoạn và dùng slide của chương ở bước Chốt.
 
-## Mười buổi
+## Mười buổi lý thuyết
 
 ### Buổi 1 — Thứ 7, 05/12: Giới thiệu học phần; Chương 1 (1.1 – 1.3)
 
@@ -86,101 +86,141 @@ theo từng đoạn và dùng slide của chương ở bước Chốt.
   mỗi nhóm.
 - **Chốt.** Slide Chương 2 (phần thuyết trình); 5 câu trắc nghiệm Chương 2.
 
-### Buổi 4 — Chủ nhật, 13/12: Chương 2 (2.3); Chương 3 (3.1)
+### Buổi 4 — Chủ nhật, 13/12: Chương 2 (2.2 tiếp; 2.3)
 
-- **Vòng 1 — Lắng nghe và đặt câu hỏi.** *Xem:* video Chương 2, đoạn năm mức độ lắng nghe.
-  *Làm:* bộ ba người nói – người nghe – người quan sát; người nghe chỉ được hỏi câu mở và nhắc
-  lại ý; đổi vai ba lượt. *Thảo luận:* lúc nào mình tụt xuống «nghe chọn lọc»?
-- **Vòng 2 — Điện thoại.** *Xem:* đoạn giao tiếp qua điện thoại. *Làm:* từng cặp ngồi quay lưng,
-  gọi hẹn lịch gặp khách theo bốn bước. *Thảo luận:* thiếu nét mặt thì bù bằng gì?
-- **Vòng 3 — Giao tiếp nội bộ.** *Xem:* video Chương 3, hai đoạn cấp trên và cấp dưới. *Làm:*
-  đóng vai nhận việc rồi viết tin nhắn xác nhận; đóng vai phê bình một nhân viên đi trễ theo
-  nguyên tắc «khen công khai, phê bình riêng tư». *Thảo luận:* câu nào nhắm vào hành vi, câu nào
-  nhắm vào con người?
-- **Chốt.** Slide Chương 2 (phần còn lại), Chương 3 (phần đầu); 5 câu trắc nghiệm.
+- **Vòng 1 — Thuyết trình, lượt hai.** *Làm:* các nhóm chưa trình bày ở buổi 3 thuyết trình 3 phút;
+  nhóm đã trình bày sửa bài theo góp ý và nói lại phần mở đầu. *Thảo luận:* so bản trước và bản
+  sau, điều gì làm bài nói rõ hơn?
+- **Vòng 2 — Lắng nghe và đặt câu hỏi.** *Xem:* video 2.3 (hoặc video ôn tập Chương 2, đoạn năm
+  mức độ lắng nghe). *Làm:* bộ ba người nói – người nghe – người quan sát; người nghe chỉ được hỏi
+  câu mở và nhắc lại ý; đổi vai ba lượt. *Thảo luận:* lúc nào mình tụt xuống «nghe chọn lọc»?
+- **Chốt.** Slide Chương 2 (phần lắng nghe); 5 câu trắc nghiệm Chương 2.
 
-### Buổi 5 — Thứ 7, 19/12: Chương 3 (3.2 – 3.3)
+### Buổi 5 — Thứ 7, 19/12: Chương 2 (2.4); Chương 3 (3.1)
 
-- **Vòng 1 — Khách hàng phàn nàn.** *Xem:* video Chương 3, đoạn quy trình LAST. *Làm:* mỗi nhóm
-  nhận một lời phàn nàn (giao hàng trễ, hàng lỗi, tính tiền sai), viết lời đáp theo bốn bước rồi
-  đóng vai. *Thảo luận:* xin lỗi khi lỗi chưa rõ thuộc về ai có phải là nhận lỗi không?
+- **Vòng 1 — Điện thoại.** *Xem:* video 2.4 (hoặc video ôn tập Chương 2, đoạn điện thoại).
+  *Làm:* từng cặp ngồi quay lưng, gọi hẹn lịch gặp khách theo bốn bước. *Thảo luận:* thiếu nét mặt
+  thì bù bằng gì?
+- **Vòng 2 — Giao tiếp nội bộ.** *Xem:* video 3.1 (hoặc video ôn tập Chương 3, hai đoạn cấp trên và
+  cấp dưới). *Làm:* đóng vai nhận việc rồi viết tin nhắn xác nhận; đóng vai phê bình một nhân viên
+  đi trễ theo nguyên tắc «khen công khai, phê bình riêng tư». *Thảo luận:* câu nào nhắm vào hành
+  vi, câu nào nhắm vào con người?
+- **Chốt.** Slide Chương 2 (phần điện thoại), Chương 3 (phần đầu); 5 câu trắc nghiệm.
+
+### Buổi 6 — Chủ nhật, 20/12: Chương 3 (3.2 – 3.3)
+
+- **Vòng 1 — Khách hàng phàn nàn.** *Xem:* video 3.2 (hoặc video ôn tập Chương 3, đoạn quy trình
+  LAST). *Làm:* mỗi nhóm nhận một lời phàn nàn (giao hàng trễ, hàng lỗi, tính tiền sai), viết lời
+  đáp theo bốn bước rồi đóng vai. *Thảo luận:* xin lỗi khi lỗi chưa rõ thuộc về ai có phải là nhận
+  lỗi không?
 - **Vòng 2 — Đối tác, cơ quan nhà nước, truyền thông.** *Làm:* cùng một tin «công ty hoãn khai
   trương chi nhánh», nhóm viết ba phiên bản cho đối tác, cho cơ quan quản lý và cho báo chí.
-  *Thảo luận:* phiên bản nào phải thận trọng nhất, vì sao? Phần này chưa có video riêng; giảng
-  viên dùng slide Chương 3.
-- **Vòng 3 — Bàn tiệc.** *Xem:* đoạn bàn tiệc. *Làm:* xếp chỗ một bàn tiệc mười người gồm chủ,
-  khách chính, phiên dịch; chỉ ra ba lỗi trong một tình huống cho sẵn. *Thảo luận:* từ chối rượu
-  bia sao cho không mất lòng?
+  *Thảo luận:* phiên bản nào phải thận trọng nhất, vì sao?
+- **Vòng 3 — Bàn tiệc.** *Xem:* video 3.3 (hoặc video ôn tập Chương 3, đoạn bàn tiệc). *Làm:* xếp
+  chỗ một bàn tiệc mười người gồm chủ, khách chính, phiên dịch; chỉ ra ba lỗi trong một tình
+  huống cho sẵn. *Thảo luận:* từ chối rượu bia sao cho không mất lòng?
 - **Chốt.** Slide Chương 3 (phần giữa); 5 câu trắc nghiệm Chương 3.
 
-### Buổi 6 — Chủ nhật, 20/12: Chương 3 (3.4); Chương 4 (4.1 – 4.2)
+### Buổi 7 — Thứ 7, 26/12: Chương 3 (3.4); tình huống tổng hợp
 
-- **Vòng 1 — Đa văn hóa.** *Xem:* video Chương 3, đoạn bốn khác biệt. *Làm:* mỗi nhóm nhận một
-  tình huống hiểu lầm với đối tác nước ngoài, xác định khác biệt nào gây ra và viết lại cách xử
-  lý. *Thảo luận:* «thích ứng» khác «bắt chước» ở đâu?
-- **Vòng 2 — Bản chất và ba kiểu đàm phán.** *Xem:* video Chương 4, đoạn khái niệm và ba kiểu.
-  *Làm:* hai nhóm cùng mặc cả một món hàng, một bên được dặn đàm phán kiểu cứng, một bên kiểu
-  nguyên tắc; ghi kết quả và cảm nhận. *Thảo luận:* thắng lần này có giữ được khách lần sau?
-- **Vòng 3 — Tiến trình và chuẩn bị.** *Xem:* đoạn năm giai đoạn, mục tiêu ba mức, BATNA.
-  *Làm:* giao thương vụ **mua 20 máy tính** (ba nhóm bán, ba nhóm mua); mỗi nhóm viết mục tiêu
-  ba mức và BATNA của mình, giữ kín. *Thảo luận:* BATNA yếu thì chuẩn bị thêm gì?
-- **Chốt.** Slide Chương 3 (phần còn lại), Chương 4 (phần đầu); 5 câu trắc nghiệm.
+- **Vòng 1 — Đa văn hóa.** *Xem:* video 3.4 (hoặc video ôn tập Chương 3, đoạn bốn khác biệt).
+  *Làm:* mỗi nhóm nhận một tình huống hiểu lầm với đối tác nước ngoài, xác định khác biệt nào gây
+  ra và viết lại cách xử lý. *Thảo luận:* «thích ứng» khác «bắt chước» ở đâu?
+- **Vòng 2 — Tình huống tổng hợp Chương 3.** *Làm:* một ngày của nhân viên kinh doanh: sáng nhận
+  việc từ sếp, trưa tiếp khách nước ngoài trên bàn tiệc, chiều xử lý một khách phàn nàn; nhóm
+  viết kịch bản ứng xử cho cả ba cảnh. *Thảo luận:* cảnh nào nhóm khác xử lý hay hơn, vì sao?
+- **Chốt.** Slide Chương 3 (phần còn lại). Gợi ý đặt bài kiểm tra trắc nghiệm của điểm quá trình ở
+  cuối buổi này.
 
-### Buổi 7 — Thứ 7, 26/12: Chương 4 (4.3); Chương 5 (5.1)
+### Buổi 8 — Chủ nhật, 27/12: Chương 4 (4.1 – 4.2)
 
-- **Vòng 1 — Kỹ năng và chiêu trò.** *Xem:* video Chương 4, đoạn các chiêu trò thường gặp.
-  *Làm:* đàm phán thương vụ 20 máy tính theo cặp nhóm trong 20 phút; mỗi bên phải ghi biên bản
-  thỏa thuận một trang. *Thảo luận:* bên kia đã dùng chiêu nào, mình đáp lại ra sao?
-- **Vòng 2 — Từ thỏa thuận đến văn bản.** *Xem:* video Chương 5, đoạn khái niệm văn bản.
-  *Làm:* từ biên bản vừa ghi, nhóm liệt kê những văn bản thương vụ này cần và xếp chúng vào
-  loại nào. *Thảo luận:* thỏa thuận miệng thiếu văn bản thì rủi ro ở đâu?
+- **Vòng 1 — Bản chất và ba kiểu đàm phán.** *Xem:* video 4.1 (hoặc video ôn tập Chương 4, đoạn
+  khái niệm và ba kiểu). *Làm:* hai nhóm cùng mặc cả một món hàng, một bên được dặn đàm phán kiểu
+  cứng, một bên kiểu nguyên tắc; ghi kết quả và cảm nhận. *Thảo luận:* thắng lần này có giữ được
+  khách lần sau?
+- **Vòng 2 — Tiến trình và chuẩn bị.** *Xem:* video 4.2 (hoặc đoạn năm giai đoạn, mục tiêu ba mức,
+  BATNA). *Làm:* giao thương vụ **mua 20 máy tính** (ba nhóm bán, ba nhóm mua); mỗi nhóm viết mục
+  tiêu ba mức và BATNA của mình, giữ kín. *Thảo luận:* BATNA yếu thì chuẩn bị thêm gì?
+- **Chốt.** Slide Chương 4 (phần đầu); 5 câu trắc nghiệm Chương 4.
+
+### Buổi 9 — Thứ 7, 02/01: Chương 4 (4.3); Chương 5 (5.1)
+
+- **Vòng 1 — Kỹ năng và chiêu trò.** *Xem:* video 4.3 (hoặc video ôn tập Chương 4, đoạn các chiêu
+  trò thường gặp). *Làm:* đàm phán thương vụ 20 máy tính theo cặp nhóm trong 20 phút; mỗi bên ghi
+  biên bản thỏa thuận một trang. *Thảo luận:* bên kia đã dùng chiêu nào, mình đáp lại ra sao?
+- **Vòng 2 — Từ thỏa thuận đến văn bản.** *Xem:* video 5.1 (hoặc video ôn tập Chương 5, đoạn khái
+  niệm văn bản). *Làm:* từ biên bản vừa ghi, nhóm liệt kê những văn bản thương vụ này cần và xếp
+  chúng vào loại nào. *Thảo luận:* thỏa thuận miệng thiếu văn bản thì rủi ro ở đâu?
 - **Chốt.** Slide Chương 4 (phần còn lại), Chương 5 (phần đầu); trắc nghiệm Chương 4.
 
-### Buổi 8 — Chủ nhật, 27/12: Chương 5 (5.2); thực hành Bài 1
+### Buổi 10 — Chủ nhật, 03/01: Chương 5 (5.2 – 5.4); ôn tập
 
-- **Vòng 1 — Yêu cầu nội dung và chín thành phần thể thức.** *Xem:* video Chương 5, đoạn bốn
-  yêu cầu nội dung, sơ đồ chín thành phần và các thông số trình bày. *Làm:* phiếu «tìm lỗi»: một
-  thông báo trình bày sai, nhóm khoanh lỗi và ghi quy định đúng. *Thảo luận:* lỗi nào làm văn
-  bản mất giá trị, lỗi nào chỉ kém đẹp?
-- **Vòng 2 — Thực hành Bài 1.** *Xem:* video hướng dẫn Bài 1. *Làm:* trên máy, từng người trình
-  bày phần thể thức của Thông báo lịch nghỉ Tết của Công ty TNHH An Phát; chấm chéo theo bảng
-  kiểm tám điểm. *Thảo luận:* ba lỗi cả lớp mắc nhiều nhất.
-- **Chốt.** Slide Bài 1; nộp bài thực hành 1.
-
-### Buổi 9 — Thứ 7, 02/01: Chương 5 (5.3); thực hành Bài 2
-
-- **Vòng 1 — Đặc trưng năm văn bản hành chính.** *Xem:* video Chương 5, đoạn văn bản hành chính.
-  *Làm:* ghép năm mẫu văn bản đã che tên loại với đúng tên: quyết định, tờ trình, công văn, biên
-  bản, báo cáo. *Thảo luận:* nhận ra công văn nhờ dấu hiệu nào?
-- **Vòng 2 — Thực hành Bài 2.** *Xem:* video hướng dẫn Bài 2. *Làm:* tình huống Phòng Kế toán
-  Công ty An Phát cần thêm mười máy tính; mỗi người bốc thăm soạn hai trong năm văn bản.
-  *Thảo luận:* đọc chéo, kiểm phần căn cứ và phần kết.
-- **Chốt.** Slide Bài 2; nộp bài thực hành 2; 5 câu trắc nghiệm Chương 5.
-
-### Buổi 10 — Chủ nhật, 03/01: Chương 5 (5.4); thực hành Bài 3; ôn tập
-
-- **Vòng 1 — Văn bản thương mại.** *Xem:* video Chương 5, đoạn văn bản thương mại. *Làm:* soát
-  một bản báo giá thiếu thông tin, bổ sung cho đủ. *Thảo luận:* báo giá không ghi thời hạn hiệu
-  lực thì ai chịu thiệt?
-- **Vòng 2 — Thực hành Bài 3.** *Xem:* video hướng dẫn Bài 3. *Làm:* từ thương vụ 20 máy tính
-  đã đàm phán ở buổi 7, cặp nhóm mua – bán hoàn thiện bộ hồ sơ: thư chào hàng, báo giá, dự thảo
-  hợp đồng, biên bản nghiệm thu và thanh lý. *Thảo luận:* đổi hồ sơ giữa các cặp nhóm, tìm điều
-  khoản còn hở.
+- **Vòng 1 — Yêu cầu nội dung và thể thức.** *Xem:* video 5.2 (hoặc video ôn tập Chương 5, đoạn bốn
+  yêu cầu nội dung và sơ đồ chín thành phần). *Làm:* phiếu «tìm lỗi»: một thông báo trình bày
+  sai, nhóm khoanh lỗi và ghi quy định đúng. *Thảo luận:* lỗi nào làm văn bản mất giá trị, lỗi nào
+  chỉ kém đẹp?
+- **Vòng 2 — Văn bản hành chính và thương mại.** *Xem:* video 5.3 và 5.4 (hoặc hai đoạn tương ứng
+  của video ôn tập Chương 5). *Làm:* ghép năm mẫu văn bản hành chính đã che tên loại với đúng tên;
+  soát một bản báo giá thiếu thông tin và bổ sung cho đủ. *Thảo luận:* nhận ra công văn nhờ dấu
+  hiệu nào? Báo giá không ghi thời hạn hiệu lực thì ai chịu thiệt?
 - **Vòng 3 — Ôn tập.** Mỗi nhóm nêu ba điều cần nhớ của một chương; cả lớp làm 20 câu trộn từ
-  ngân hàng 200 câu.
+  ngân hàng 200 câu. Gợi ý đặt bài kiểm tra tự luận của điểm quá trình ở buổi này.
+
+## Năm buổi thực hành
+
+Lớp 261b_EC1103_(BT)_5, Thứ 7, ca 3 – 4 (12g30 – 17g30, 6 tiết), phòng A0105 – Mô phỏng Kinh tế.
+Mỗi buổi đi theo năm bước của video hướng dẫn: giảng viên làm mẫu, sinh viên thao tác theo, tự làm
+bài được giao, chấm chéo theo cặp, nộp và chỉnh sửa.
+
+### TH1 — 26/12: Bài 1, Thể thức văn bản
+
+- *Xem:* video hướng dẫn Bài 1; slide Chương 5 (trang chín thành phần thể thức).
+- *Làm:* thiết lập trang A4 và lề; trình bày phần đầu, phần giữa và phần cuối văn bản; mỗi người
+  hoàn chỉnh phần thể thức của Thông báo lịch nghỉ Tết của Công ty TNHH An Phát.
+- *Thảo luận:* chấm chéo theo bảng kiểm tám điểm; ba lỗi cả lớp mắc nhiều nhất.
+
+### TH2 — 02/01: Bài 2, Quyết định và Tờ trình
+
+- *Xem:* video hướng dẫn Bài 2, đoạn quyết định và tờ trình.
+- *Làm:* từ tình huống Phòng Kế toán Công ty An Phát cần thêm mười máy tính, soạn tờ trình xin
+  trang bị rồi soạn quyết định phê duyệt.
+- *Thảo luận:* đọc chéo phần căn cứ của quyết định và phần kiến nghị của tờ trình.
+
+### TH3 — 09/01: Bài 2, Công văn và Biên bản
+
+- *Xem:* video hướng dẫn Bài 2, đoạn công văn và biên bản.
+- *Làm:* soạn công văn đề nghị nhà cung cấp gửi báo giá; ghi biên bản cuộc họp xét chọn nhà cung
+  cấp do một nhóm đóng vai.
+- *Thảo luận:* công văn khác các văn bản có tên loại ở chỗ nào? Biên bản thiếu chữ ký thì sao?
+
+### TH4 — 16/01: Bài 2, Báo cáo; Bài 3, Thư tín thương mại
+
+- *Xem:* video hướng dẫn Bài 2 (đoạn báo cáo) và Bài 3 (đoạn thư tín).
+- *Làm:* soạn báo cáo kết quả trang bị máy tính; bên bán của thương vụ 20 máy tính soạn thư chào
+  hàng, bên mua soạn thư hỏi hàng.
+- *Thảo luận:* thư đã đạt năm chữ C (rõ, gọn, đúng, đủ, lịch sự) chưa?
+
+### TH5 — 23/01: Bài 3, Báo giá, Hợp đồng, Nghiệm thu và thanh lý
+
+- *Xem:* video hướng dẫn Bài 3, đoạn báo giá, hợp đồng và hai biên bản.
+- *Làm:* cặp nhóm mua – bán hoàn thiện bộ hồ sơ thương vụ 20 máy tính: báo giá, dự thảo hợp đồng,
+  biên bản nghiệm thu và thanh lý.
+- *Thảo luận:* đổi hồ sơ giữa các cặp nhóm, tìm điều khoản còn hở. Gợi ý đặt bài kiểm tra thực
+  hành của điểm quá trình ở buổi này.
 
 ## Video bài giảng cần làm thêm
 
-Mỗi mục một video 6 – 8 phút, kết bằng đúng nhiệm vụ của vòng tương ứng ở trên.
+Mỗi mục một video 2 – 4 phút, kết bằng đúng nhiệm vụ của vòng tương ứng ở trên. Giảng viên tự
+thu giọng; video ghép từ giọng thu và ảnh slide của chương.
 
 | Chương | Video cần có |
 |---|---|
 | 1 | 1.1 Khái niệm và tầm quan trọng · 1.2 Phương tiện giao tiếp · 1.3 Hình thức giao tiếp · 1.4 Yếu tố ảnh hưởng · 1.5 Nguyên tắc giao tiếp hiệu quả |
-| 2 | 2.1 Ấn tượng ban đầu và xã giao · 2.2 Thuyết trình · 2.3 Lắng nghe và đặt câu hỏi |
+| 2 | 2.1 Ấn tượng ban đầu và xã giao · 2.2 Thuyết trình · 2.3 Lắng nghe và đặt câu hỏi · 2.4 Giao tiếp qua điện thoại |
 | 3 | 3.1 Giao tiếp nội bộ · 3.2 Khách hàng, đối tác, cơ quan nhà nước, truyền thông · 3.3 Bàn tiệc · 3.4 Đa văn hóa |
 | 4 | 4.1 Khái niệm, đặc điểm, các kiểu đàm phán · 4.2 Tiến trình đàm phán · 4.3 Kỹ năng đàm phán |
 | 5 | 5.1 Khái niệm và phân loại văn bản · 5.2 Yêu cầu nội dung và thể thức · 5.3 Văn bản hành chính · 5.4 Văn bản thương mại |
 
-Hai buổi đầu (05 – 06/12) cần sáu video: 1.1 – 1.5 và 2.1.
+Hai buổi đầu (05 – 06/12) cần sáu video: 1.1 – 1.5 và 2.1; lời đọc ở `KICH-BAN-THU-AM-BUOI-1-2.md`.
 
 © Đỗ Thùy Hương, 2026 · ORCID 0000-0002-7711-2487 · DOI 10.5281/zenodo.22003676
