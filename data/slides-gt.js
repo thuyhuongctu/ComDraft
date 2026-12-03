@@ -6,8 +6,7 @@
    được — xem assets/js/app.js.
    Trang 15 bản tiếng Việt (assets/slides/gt/015.jpg) đã sửa tay ngày 03/12/2026 theo yêu cầu
    của cô: nhân vật mặc vest cầm sổ tay bên chồng hợp đồng được thay bằng tạo hình Hương áo dài
-   lấy từ kho BizOn (assets/hc/cast/huong-aodai-bang-cut.webp, lật ngang cho tay hướng về khung
-   ứng dụng). Chồng hợp đồng bị xoá theo vì tay nhân vật cũ tì lên nó, không tách được. Dựng lại
+   của chính ComDraft (assets/icons/co-huong-ipad.png, lật ngang để cô nhìn về khung ứng dụng). Chồng hợp đồng bị xoá theo vì tay nhân vật cũ tì lên nó, không tách được. Dựng lại
    bộ ảnh này từ PDF gốc thì trang 15 sẽ quay về nhân vật cũ, phải thay lại. Bản tiếng Anh
    (gt-en) kết bằng một trang khác, không có nhân vật, nên không đụng tới.
    © Đỗ Thùy Hương, 2026. */
