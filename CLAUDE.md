@@ -87,7 +87,9 @@ rất dễ bị hiểu là giấy của nhà trường.
 - Cổng ghi danh chỉ khoá cái nút tải, và từ khi thêm điều kiện email đuôi
   `.edu`/`.ac` (`email_hop_le` trong `assets/js/app.js`) cũng chỉ xét ĐÚNG
   DẠNG chữ, không xác minh ai đó có thật là sinh viên hay không — ai gõ một
-  địa chỉ `...@gì-đó.edu.vn` giả vẫn qua được. Repo đang công khai nên tệp
+  địa chỉ `...@gì-đó.edu.vn` giả vẫn qua được. Ngoại lệ duy nhất là hai email quản
+  trị (`EMAIL_QUAN_TRI`, trùng bảng `ec1103_admins`), để giảng viên dùng địa chỉ cá nhân
+  vẫn mở được học liệu; đổi quản trị viên thì sửa cả hai nơi. Repo đang công khai nên tệp
   trong `assets/slides/` và `videos/` ai biết đường dẫn vẫn lấy được. Đây là
   phép lịch sự, không phải hàng rào. Muốn khoá thật thì phải để repo riêng tư
   hoặc đưa tệp sang chỗ có xác thực — nói rõ điều đó, đừng để cô yên tâm nhầm.
