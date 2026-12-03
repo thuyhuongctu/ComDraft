@@ -419,6 +419,16 @@ def kiem_tren_trinh_duyet(pw):
     r.locator(".lop-ghi-danh button[type='submit']").click(); r.wait_for_timeout(600)
     ghi("Email quản trị ghi danh được dù không có đuôi trường",
         r.locator(".lop-ghi-danh").count() == 0 and r.locator(".xem .dem").count() == 1)
+    # Video bài giảng mở ra với phụ đề TẮT sẵn (slide trong hình đã có chữ), nhưng rãnh phụ đề
+    # vẫn còn để người xem tự bật. Giữ yêu cầu tải video treo lại, kẻo trình duyệt thử không
+    # giải mã được H.264 sẽ thay khung video bằng thông báo lỗi trước khi kịp đo.
+    cq.route("**/*.mp4", lambda route: None)
+    r.keyboard.press("Escape"); r.wait_for_timeout(200)
+    r.locator('.menu button[data-trang="vd"]').click(); r.wait_for_timeout(300)
+    r.locator(".the-video").first.click(); r.wait_for_timeout(400)
+    pd = r.evaluate("(() => { const v = document.querySelector('.xem video');"
+                    " return v ? [...v.textTracks].map(x => x.mode) : null; })()")
+    ghi("Video bài giảng tắt sẵn phụ đề, vẫn còn rãnh để tự bật", pd == ["disabled"], str(pd))
 
     ghi("Chỉ gửi ra ngoài tới máy chủ của học phần", not ra_ngoai, str(ra_ngoai[:2]))
     ghi("Chỉ gửi đúng hai loại dữ liệu: mở học liệu và bài kiểm tra",

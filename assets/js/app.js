@@ -944,7 +944,10 @@
     // VI/EN nằm ở cột trái, bị khung xem (z-index 40, phủ kín màn hình) che
     // mất nên không đổi được trong lúc đang xem — không cần nghe sự kiện
     // đổi ngôn ngữ ở đây.
-    if (chi_vi) pd_vi.track.mode = 'showing';
+    // Video bài giảng: slide trong hình đã có chữ, phụ đề bật sẵn đè lên chữ ấy (giảng viên
+    // xem trên điện thoại và yêu cầu bỏ, 03/12/2026). Tắt sẵn, nhưng vẫn giữ rãnh phụ đề để
+    // ai nghe không rõ tự bật trong trình phát.
+    if (chi_vi) pd_vi.track.mode = 'disabled';
     else {
       (ngu() === 'en' ? pd_en : pd_vi).track.mode = 'showing';
       (ngu() === 'en' ? pd_vi : pd_en).track.mode = 'hidden';
