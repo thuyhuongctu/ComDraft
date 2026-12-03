@@ -1841,12 +1841,21 @@
     var h2 = el('div', 'nut-hang'); h2.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;margin-top:12px';
     var csv1 = el('button', 'nut nho', t('qt.csv.diem')); csv1.type = 'button';
     csv1.addEventListener('click', function () {
-      var hang = [['mssv', 'ho_ten', 'email', 'lop', 'diem', 'tong', 'thang_10', 'bat_dau', 'nop_luc', 'nop_tre', 'roi_man_hinh']];
+      // Cột và cách ghi theo đúng tệp kết quả của EnQuiz (Bài, Họ tên, MSSV, Điểm, Tổng câu,
+      // % đúng, Thời điểm nộp, Rời màn hình) để hai học phần mở ra cùng một dạng bảng; thêm
+      // các cột EnQuiz không có ở phía sau. Khác EnQuiz một chỗ có chủ ý: xếp theo mã số sinh
+      // viên như phiếu điểm của trường và giữ cả bạn chưa làm, để chép điểm không lệch dòng.
+      function gio_day(iso) { return iso ? new Date(iso).toLocaleString('vi-VN') : ''; }
+      var hang = [['Bài', 'Họ tên', 'MSSV', 'Điểm', 'Tổng câu', '% đúng', 'Thời điểm nộp', 'Rời màn hình',
+                   'Thang 10', 'Email', 'Lớp', 'Bắt đầu', 'Nộp trễ', 'Tình trạng']];
       r.sinh_vien.forEach(function (s) {
         var l = theo[s.email] || {}, co = !!l.submitted_at;
-        hang.push([s.student_no, s.full_name, s.email, s.class_code, co ? l.score : '', co ? l.total : '',
+        hang.push([r.quiz.title, s.full_name || s.email, s.student_no, co ? l.score : '', co ? l.total : '',
+          co && l.total ? Math.round(l.score / l.total * 100) + '%' : '', gio_day(l.submitted_at),
+          l.started_at ? l.integrity_violations : '',
           co && l.total ? (Math.round(l.score / l.total * 100) / 10).toFixed(1) : '',
-          l.started_at || '', l.submitted_at || '', co ? (l.nop_tre ? 1 : 0) : '', l.started_at ? l.integrity_violations : '']);
+          s.email, s.class_code, gio_day(l.started_at), co ? (l.nop_tre ? 'có' : 'không') : '',
+          co ? 'đã nộp' : (l.started_at ? 'đang làm hoặc hết giờ chưa nộp' : 'chưa làm')]);
       });
       tai_csv('ec1103-' + MA_BAI + '-diem.csv', hang);
     });
