@@ -222,5 +222,6 @@ thu giọng; video ghép từ giọng thu và ảnh slide của chương.
 | 5 | 5.1 Khái niệm và phân loại văn bản · 5.2 Yêu cầu nội dung và thể thức · 5.3 Văn bản hành chính · 5.4 Văn bản thương mại |
 
 Hai buổi đầu (05 – 06/12) cần sáu video: 1.1 – 1.5 và 2.1; lời đọc ở `KICH-BAN-THU-AM-BUOI-1-2.md`.
+Mười bốn video còn lại (2.2 – 5.4, buổi 3 – 10): lời đọc nháp ở `KICH-BAN-THU-AM-CHUONG-2-5.md`.
 
 © Đỗ Thùy Hương, 2026 · ORCID 0000-0002-7711-2487 · DOI 10.5281/zenodo.22003676
