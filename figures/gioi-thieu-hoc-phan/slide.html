@@ -1,0 +1,62 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<link rel="stylesheet" href="node_modules/@fontsource/baloo-2/latin-700.css"><link rel="stylesheet" href="node_modules/@fontsource/baloo-2/latin-ext-700.css"><link rel="stylesheet" href="node_modules/@fontsource/baloo-2/vietnamese-700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/baloo-2/latin-800.css"><link rel="stylesheet" href="node_modules/@fontsource/baloo-2/latin-ext-800.css"><link rel="stylesheet" href="node_modules/@fontsource/baloo-2/vietnamese-800.css">
+<link rel="stylesheet" href="node_modules/@fontsource/nunito/latin-700.css"><link rel="stylesheet" href="node_modules/@fontsource/nunito/latin-ext-700.css"><link rel="stylesheet" href="node_modules/@fontsource/nunito/vietnamese-700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/nunito/latin-800.css"><link rel="stylesheet" href="node_modules/@fontsource/nunito/latin-ext-800.css"><link rel="stylesheet" href="node_modules/@fontsource/nunito/vietnamese-800.css">
+<style>
+*{box-sizing:border-box;margin:0}body{width:1280px;height:720px;font-family:"Nunito",sans-serif;font-weight:700;color:#4A342D}
+.s{width:1280px;height:720px;position:relative;display:none;overflow:hidden}
+.s.hien{display:block}
+/* nền hai mảng đất sét như các slide khác của bộ giới thiệu */
+.nen{position:absolute;inset:0}.nen i{position:absolute;inset:0}
+.hat{position:absolute;inset:0;opacity:.34;mix-blend-mode:multiply;pointer-events:none}
+.san{position:absolute;left:0;right:0;bottom:0;height:150px}
+/* khối đất sét: bo tròn lớn, sáng ở mép trên-trái, tối ở mép dưới-phải, bóng đổ mềm */
+.dat{border-radius:34px;position:absolute;
+ box-shadow:inset 7px 8px 12px rgba(255,255,255,.55),inset -8px -10px 16px rgba(90,40,25,.20),0 16px 0 -4px rgba(90,40,25,.14),0 26px 34px rgba(90,40,25,.25)}
+.tieude{font-family:"Baloo 2";font-weight:800;font-size:50px;line-height:1.05;color:#FFF6EC;letter-spacing:.3px;padding:14px 38px 10px;border-radius:30px;background:#E2775E;white-space:nowrap}
+.nhan{font-family:"Baloo 2";font-weight:700;font-size:25px;color:#fff;padding:7px 26px 4px;border-radius:26px;background:#7FB0CF;white-space:nowrap}
+.the{padding:22px 26px 20px}.the h2{font-family:"Baloo 2";font-weight:800;font-size:29px;line-height:1.1;margin-bottom:6px}
+.the p,.the li{font-size:20.5px;line-height:1.3}.the ul{list-style:none}.the li{padding-left:26px;position:relative;margin:3px 0}
+.the li:before{content:"";position:absolute;left:2px;top:9px;width:13px;height:13px;border-radius:50%;background:currentColor;opacity:.55;box-shadow:inset 2px 2px 2px rgba(255,255,255,.6)}
+.so{font-family:"Baloo 2";font-weight:800;font-size:92px;line-height:.9;letter-spacing:-1px;text-shadow:0 5px 0 rgba(90,40,25,.18),3px 3px 0 rgba(255,255,255,.25)}
+.cam{background:#E8856A;color:#fff}.xanh{background:#8FBBD6;color:#fff}.kem{background:#FFF3E2;color:#5A3A30}.vang{background:#F6DC9C;color:#5A3A30}.hong{background:#F3A39A;color:#fff}.nau{background:#6A4A40;color:#FFF3E2}
+.cam h2,.xanh h2,.hong h2,.nau h2{color:#fff}.kem h2,.vang h2{color:#C4573E}
+.nv{position:absolute;filter:drop-shadow(0 18px 14px rgba(70,40,30,.28))}
+.bong{position:absolute;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(60,40,40,.38),rgba(60,40,40,0))}
+.chan{position:absolute;left:44px;bottom:18px;font-size:17px;color:#6B5049;opacity:.9}
+.vien{position:absolute;border-radius:50%;box-shadow:inset 5px 6px 9px rgba(255,255,255,.6),inset -6px -8px 12px rgba(90,40,25,.22),0 10px 14px rgba(90,40,25,.22)}
+</style>
+<svg width="0" height="0" style="position:absolute"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .42  0 0 0 0 .36  0 0 0 .5 0"/></filter></svg>
+
+<div class="s" id="s1"><div class="nen"><i style="background:linear-gradient(105deg,#F9E3B5 0 56%,#F4B7A8 56%)"></i></div><svg class="hat" width="1280" height="720"><rect width="1280" height="720" filter="url(#n)"/></svg>
+ <div class="dat tieude" style="left:44px;top:34px">Kỹ năng giao tiếp &amp; soạn thảo văn bản</div>
+ <div class="dat nhan" style="left:48px;top:128px">Mã học phần EC1103 · 3 tín chỉ</div>
+ <div class="dat the cam" style="left:44px;top:200px;width:270px;height:252px"><div class="so">2</div><h2>tín chỉ lý thuyết</h2><p>Năm chương: xem video, làm nhiệm vụ, thảo luận</p></div>
+ <div class="dat the xanh" style="left:336px;top:200px;width:270px;height:252px"><div class="so">1</div><h2>tín chỉ thực hành</h2><p>Ba bài soạn thảo văn bản, làm tại lớp</p></div>
+ <div class="dat the kem" style="left:628px;top:200px;width:330px;height:252px"><h2>Mục tiêu</h2><p>Giao tiếp và soạn thảo văn bản đúng chuẩn trong tổ chức, doanh nghiệp; chọn đúng hình thức cho từng ngữ cảnh, kể cả môi trường số.</p></div>
+ <div class="dat the nau" style="left:44px;top:486px;width:914px;height:112px;display:flex;align-items:center;gap:22px;padding:16px 30px"><div class="vien" style="position:static;width:72px;height:72px;background:#E8856A;flex:none"></div><div><p style="font-size:20px;opacity:.85">Giảng viên giảng dạy</p><h2 style="font-size:40px;margin:0">Đỗ Thùy Hương</h2></div></div>
+ <div class="vien" style="left:980px;top:66px;width:54px;height:54px;background:#8FBBD6"></div><div class="vien" style="left:1196px;top:150px;width:34px;height:34px;background:#FFF3E2"></div>
+ <div class="bong" style="left:1000px;top:662px;width:230px"></div><img class="nv" src="co-huong-dung.png" style="left:1030px;top:96px;height:590px">
+ <div class="chan">EC1103 · Giới thiệu học phần · 1/3</div></div>
+
+<div class="s" id="s2"><div class="nen"><i style="background:linear-gradient(105deg,#CDE6F3 0 44%,#F9E3B5 44%)"></i></div><svg class="hat" width="1280" height="720"><rect width="1280" height="720" filter="url(#n)"/></svg>
+ <div class="dat tieude" style="left:44px;top:34px">Học gì, học thế nào?</div>
+ <div class="dat nhan" style="left:48px;top:128px;background:#E2775E">Năm chương lý thuyết · Ba bài thực hành</div>
+ <div class="dat the kem" style="left:44px;top:194px;width:384px;height:352px"><h2>Lý thuyết · 5 chương</h2><ul><li>Tổng quan về giao tiếp trong kinh doanh</li><li>Các kỹ năng giao tiếp chuyên nghiệp</li><li>Giao tiếp trong tình huống đặc thù</li><li>Đàm phán trong kinh doanh</li><li>Soạn thảo và trình bày văn bản</li></ul></div>
+ <div class="dat the vang" style="left:452px;top:194px;width:316px;height:352px"><h2>Thực hành · 3 bài</h2><ul><li>Thể thức văn bản</li><li>Văn bản hành chính</li><li>Văn bản thương mại</li></ul><h2 style="margin-top:8px">Tài liệu</h2><p style="font-size:19px;line-height:1.25">Giáo trình Giao tiếp kinh doanh (Hà Nam Khánh Giao, 2023) · Nghị định 30/2020/NĐ-CP</p></div>
+ <div class="dat the xanh" style="left:792px;top:194px;width:270px;height:352px"><h2>Nhiệm vụ của sinh viên</h2><ul><li>Dự lớp tối thiểu 80% số tiết</li><li>Hoàn thành 100% bài tập được giao</li><li>Đọc tài liệu được giới thiệu</li></ul></div>
+ <div class="dat the hong" style="left:44px;top:576px;width:1018px;height:84px;padding:14px 30px;display:flex;align-items:center;gap:26px;font-family:'Baloo 2';font-weight:800;font-size:30px"><span>Mỗi buổi:</span><span>① Xem video</span><span>➜</span><span>② Làm nhiệm vụ</span><span>➜</span><span>③ Thảo luận</span></div>
+ <div class="bong" style="left:1050px;top:662px;width:220px"></div><img class="nv" src="co-huong-ipad.png" style="left:1076px;top:150px;height:540px">
+ <div class="chan" style="bottom:8px">EC1103 · Giới thiệu học phần · 2/3</div></div>
+
+<div class="s" id="s3"><div class="nen"><i style="background:linear-gradient(105deg,#F4B7A8 0 50%,#CDE6F3 50%)"></i></div><svg class="hat" width="1280" height="720"><rect width="1280" height="720" filter="url(#n)"/></svg>
+ <div class="dat tieude" style="left:44px;top:34px">Đánh giá &amp; hình thức thi</div>
+ <div class="dat nhan" style="left:48px;top:128px">Ba cột điểm · thang điểm theo quy định hiện hành</div>
+ <div class="dat the kem" style="left:44px;top:200px;width:270px;height:268px"><div class="so" style="color:#E2775E">10%</div><h2>Chuyên cần</h2><p>Đi học đầy đủ, đúng giờ; làm bài tập; tham gia hoạt động trên lớp</p></div>
+ <div class="dat the xanh" style="left:338px;top:200px;width:300px;height:268px"><div class="so">40%</div><h2>Quá trình</h2><ul><li>Một bài trắc nghiệm</li><li>Một bài tự luận</li><li>Một bài thực hành</li></ul></div>
+ <div class="dat the cam" style="left:662px;top:200px;width:300px;height:268px"><div class="so">50%</div><h2 style="font-size:26px">Thi kết thúc học phần</h2><p>Hình thức thi:</p><p style="font-family:'Baloo 2';font-weight:800;font-size:38px;line-height:1.1">Thực hành</p></div>
+ <div class="dat the nau" style="left:44px;top:500px;width:690px;height:168px;padding:30px 30px"><h2 style="font-size:32px">Thi cuối kỳ là thi thực hành</h2><p style="font-size:23px">Hãy làm thật kỹ ba bài thực hành soạn thảo văn bản ngay từ đầu.</p></div>
+ <div class="dat kem" style="left:758px;top:486px;width:204px;height:196px;padding:12px 0 0;text-align:center"><img src="qr.png" style="width:152px;height:152px;border-radius:10px;image-rendering:pixelated;display:block;margin:0 auto 3px"><p style="font-size:16.5px;line-height:1.1;color:#C4573E;font-weight:800">Quét để mở ComDraft</p></div>
+ <div class="bong" style="left:1010px;top:662px;width:240px"></div><img class="nv" src="co-huong-di.png" style="left:1000px;top:96px;height:596px">
+ <div class="chan" style="bottom:8px">EC1103 · Giới thiệu học phần · 3/3</div></div>
