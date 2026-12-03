@@ -33,30 +33,35 @@ vài ví dụ đời thường ngắn được thêm cho dễ nghe, không thêm
 | 19 | 5.3 Soạn thảo văn bản hành chính thông dụng | Chương 5, trang 8 – 10 | `bg-5-3.m4a` | Buổi 10, vòng 2 |
 | 20 | 5.4 Soạn thảo văn bản thương mại | Chương 5, trang 11 – 14 | `bg-5-4.m4a` | Buổi 10, vòng 2 |
 
-## Chỗ cần giảng viên quyết trước khi thu
+## Đã sửa ngày 03/12/2026
 
-1. **Chương 4, trang 6 (ZOPA): con số trên slide tự mâu thuẫn.** Bên mua tối đa 240 triệu, bên bán
-   tối thiểu 200 triệu, nhưng ô ZOPA ghi «220tr – 240tr»; theo hai giới hạn ấy vùng thỏa thuận là
-   200 – 240. Lời đọc video 15 đang chép đúng cả ba con số trên slide.
-2. **Chương 5, trang 12: ô cạnh «Biên bản nghiệm thu» ghi nhầm** nội dung của «Biên bản thanh lý»
-   và sai chính tả («Chyấm dứt»). Lời đọc video 20 nói theo nghĩa đúng: nghiệm thu thuộc giai đoạn
-   thực thi, thanh lý là kết thúc.
-3. **Chương 2, trang 13 khác kế hoạch buổi 5.** Slide giao bài «nhiệm vụ kép» (25 phút chuẩn bị,
-   3 phút trình diễn, hai nhóm); kế hoạch ghi từng cặp ngồi quay lưng gọi hẹn lịch. Video 9 tả
-   slide ở trang 13 và giao nhiệm vụ theo kế hoạch, nên người xem nghe hai hoạt động.
-4. **Video 9 gánh sáu trang** (10 – 15, gồm bốn trang tổng kết chương) nên phần điện thoại nói gọn.
+Bốn ảnh slide tiếng Việt và hai tài liệu đã được sửa cho khớp nhau:
+
+- **Chương 4, trang 6 (ZOPA):** ô ZOPA ghi «220tr – 240tr» trong khi bên mua tối đa 240 triệu, bên
+  bán tối thiểu 200 triệu. Đã sửa ảnh thành «200tr – 240tr»; lời đọc video 15 nói theo con số ấy.
+- **Chương 5, trang 12:** ô cạnh «Biên bản nghiệm thu» chép nhầm nội dung của «Biên bản thanh lý»
+  và sai chính tả («Chyấm dứt»). Đã xoá chữ trong ô ấy; ô «Giai đoạn: Thực thi» là của biên bản
+  nghiệm thu, đúng như lời đọc video 20.
+- **Chương 2, trang 13** («đã đã») và **Chương 5, trang 5** («của của»): đã xoá chữ lặp trên ảnh.
+- **Video 9:** trang 13 là bài thực chiến tổng kết chương; đoạn «Nhiệm vụ» nói rõ bài theo cặp
+  (kế hoạch buổi 5) là phần khởi động trước bài ấy, để người xem không nghe thành hai bài lẫn nhau.
+- **Kế hoạch buổi 7:** «đoạn bốn khác biệt» sửa thành «ba khác biệt», theo slide Chương 3 trang 10.
+
+Bản tiếng Anh của các chương dựng từ tài liệu riêng nên không đổi.
+
+## Chỗ còn cần giảng viên quyết trước khi thu
+
+1. **Video 9 gánh sáu trang** (10 – 15, gồm bốn trang tổng kết chương) nên phần điện thoại nói gọn.
    Có thể tách trang 12 – 15 thành một video tổng kết riêng.
-5. **Chương 3, mục 3.4:** kế hoạch gọi «bốn khác biệt», slide trang 10 chỉ có ba (cách diễn đạt, ra
-   quyết định, thời gian). Lời đọc nói ba, theo slide.
-6. **Chương 3, mục 3.3:** slide trang 8 không có quy tắc xếp chỗ cho khách chính và phiên dịch, mà
+2. **Chương 3, mục 3.3:** slide trang 8 không có quy tắc xếp chỗ cho khách chính và phiên dịch, mà
    nhiệm vụ buổi 6 là xếp chỗ mười người. Lời đọc không tự thêm quy tắc; cần bổ sung khi chốt.
-7. **Chương 3, mục 3.2:** slide không có nội dung riêng cho «đối tác»; lời đọc chỉ có một câu nối.
-8. **Chương 3, trang 13 và 15 không nằm trong video nào** (bài tập hai thẻ tình huống; chuẩn bị
+3. **Chương 3, mục 3.2:** slide không có nội dung riêng cho «đối tác»; lời đọc chỉ có một câu nối.
+4. **Chương 3, trang 13 và 15 không nằm trong video nào** (bài tập hai thẻ tình huống; chuẩn bị
    Chương 4), vì trùng với đoạn «Nhiệm vụ». Trang 13 hợp với buổi 7, vòng 2.
-9. **Chương 5, trang 14** nhắc «phòng A0105»; lời đọc video 20 đọc đúng như slide. Nếu lớp 261b học
+5. **Chương 5, trang 14** nhắc «phòng A0105»; lời đọc video 20 đọc đúng như slide. Nếu lớp 261b học
    phòng khác thì bỏ câu ấy.
-10. Lỗi chữ nhỏ trên slide, lời đọc đã bỏ qua: Chương 2 trang 13 («đã đã»), Chương 5 trang 5
-    («của của»); Chương 2 trang 15 dòng tài liệu tham khảo bị cắt mất năm.
+6. **Chương 2, trang 15:** dòng tài liệu tham khảo ở chân trang bị cắt mất năm xuất bản; cần tệp
+   gốc của slide mới sửa được.
 
 ---
 
@@ -194,7 +199,7 @@ giao tiếp từ xa chuẩn mực giữ vững sự chuyên nghiệp lâu dài.
 
 **[chuyển trang, Trang 13: Thực chiến: nhiệm vụ kép]**
 
-Bài thực chiến của chương có hai nhóm. Nhóm thuyết trình trình bày chủ đề đã chuẩn bị trước,
+Đây là bài thực chiến tổng kết của chương, làm theo hai nhóm. Nhóm thuyết trình trình bày chủ đề đã chuẩn bị trước,
 được đánh giá về cấu trúc mở, thân, kết và ngôn ngữ cơ thể. Nhóm điện thoại đóng vai nhân viên
 và khách hàng: gọi lạnh hẹn gặp giới thiệu sản phẩm, hoặc xử lý giao hàng trễ, chấm theo bảng
 kiểm bốn bước gọi điện. Đồng hồ ghi hai mươi lăm phút chuẩn bị và ba phút trình diễn. Sau đó mỗi
@@ -212,7 +217,8 @@ trình bày bất kỳ giải pháp nào.
 Trang này có bốn câu hỏi tự luận để các bạn ôn. Để chuẩn bị Chương ba, mỗi bạn sưu tầm một tình
 huống khó xử có thật tại nơi làm việc, nhớ ẩn danh.
 
-**Nhiệm vụ.** Bây giờ các bạn làm theo cặp, ngồi quay lưng vào nhau. Một bạn gọi hẹn lịch gặp
+**Nhiệm vụ.** Trước khi vào bài thực chiến ấy, bây giờ các bạn khởi động theo cặp, ngồi quay lưng
+vào nhau. Một bạn gọi hẹn lịch gặp
 khách theo đúng bốn bước, bạn kia đóng vai khách. Xong thì đổi vai.
 
 ---
@@ -503,7 +509,7 @@ Thứ ba là ZOPA, vùng thỏa thuận khả dĩ. Đó là khoảng mà hai bê
 
 Trong ví dụ trên hình, bên mua có ngân sách tối đa hai trăm bốn mươi triệu. Bên bán có giá tối
 thiểu hai trăm triệu. Vùng bên mua chấp nhận được và vùng bên bán chấp nhận được chồng lên nhau
-ở giữa. Trên hình, ô ZOPA ghi từ hai trăm hai mươi đến hai trăm bốn mươi triệu.
+ở giữa. Khoảng chồng lên nhau ấy chính là ZOPA: từ hai trăm đến hai trăm bốn mươi triệu.
 
 Có hai điều cần nhớ. Một, không có ZOPA thì không có thỏa thuận, trừ khi hai bên đổi số lượng
 hoặc tiến độ. Hai, ZOPA hẹp hay rộng phụ thuộc vào giới hạn thật của hai bên, không phụ thuộc
