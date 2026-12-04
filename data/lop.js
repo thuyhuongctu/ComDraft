@@ -21,13 +21,14 @@
    người đúng chỗ thì GV vẫn phải tự quan sát trên lớp rồi sửa tuyChinh ở
    đây, giống cách data/lectures.js vẫn làm.
 
-   kiemTra: true đánh dấu buổi có kiểm tra quá trình (xem đề cương chi tiết,
-   mục A2 — 40%, và gợi ý ngày ở tài liệu lịch trình giảng dạy), để app làm
-   nổi bật buổi đó trong khối "Lịch dạy". Thi cuối kỳ (kết thúc học phần,
-   A3 — 50%) theo đề cương là hình thức Thực hành nhưng KHÔNG có ngày cụ
-   thể trong tài liệu nguồn — lịch thi do trường công bố sau, không rơi vào
-   buổi nào trong 10 buổi lý thuyết hay 5 buổi thực hành ở dưới; xem khoá
-   i18n tkb.kthp.luuy. */
+   kiemTra: { so, hinhThucVi, hinhThucEn } đánh dấu buổi có một trong ba bài
+   kiểm tra quá trình (đề cương chi tiết, mục A2 — 40% chung cho cả ba bài;
+   ngày/buổi theo gợi ý ở tài liệu lịch trình giảng dạy): so 1 = trắc
+   nghiệm (buổi 7, lớp lý thuyết), so 2 = tự luận (buổi 10, lớp lý thuyết),
+   so 3 = thực hành (buổi TH5, lớp thực hành). Bài thứ tư — thi cuối kỳ,
+   kết thúc học phần, mục A3, 50%, hình thức Thực hành — KHÔNG có ngày cụ
+   thể trong tài liệu nguồn nên không gắn vào buổi nào; hiện thành một thẻ
+   riêng trong khối "Lịch dạy" (xem khoi_tkb() trong app.js). */
 registerLop({
   ly_thuyet: {
     ma: '261b_EC1103_2_tructiep',
@@ -39,7 +40,15 @@ registerLop({
     gioVi: 'Thứ 7 và Chủ nhật, tiết 1–3 (07g00–09g20)',
     gioEn: 'Saturday and Sunday, periods 1–3 (07:00–09:20)',
     siSo: 30,
-    choNgoi: { moiBan: 2, soDay: 3, banMoiDay: 10 },
+    choNgoi: {
+      moiBan: 2, soDay: 3, banMoiDay: 10,
+      // Vị trí từng dãy so với bàn GV, cô cho biết trực tiếp — không phải suy luận.
+      tenDay: [
+        { vi: 'Đối diện bàn GV', en: "Facing the lecturer's desk" },
+        { vi: 'Giữa lớp', en: 'Middle of the room' },
+        { vi: 'Gần cửa vào', en: 'Near the door' }
+      ]
+    },
     diem: [
       { ma: 'cc', vi: 'Chuyên cần', en: 'Attendance', tyLe: 10 },
       { ma: 'qt', vi: 'Quá trình - trắc nghiệm, tự luận, thực hành (3 bài)', en: 'Process - MCQ, essay, practical (3 tests)', tyLe: 40 },
@@ -64,7 +73,8 @@ registerLop({
       { so: 6, ngay: '2026-12-20', chuong: ['ch3'],
         viNoiDung: 'Chương 3 (tt): khách hàng, đối tác, cơ quan nhà nước và truyền thông (3.2); bàn tiệc (3.3)',
         enNoiDung: 'Chapter 3 (cont.): customers, partners, state agencies and press (3.2); banquet etiquette (3.3)' },
-      { so: 7, ngay: '2026-12-26', chuong: ['ch3'], kiemTra: true,
+      { so: 7, ngay: '2026-12-26', chuong: ['ch3'],
+        kiemTra: { so: 1, hinhThucVi: 'Trắc nghiệm', hinhThucEn: 'MCQ' },
         viNoiDung: 'Chương 3 (tt): môi trường đa văn hóa (3.4); tình huống tổng hợp. Kiểm tra quá trình 1 - trắc nghiệm',
         enNoiDung: 'Chapter 3 (cont.): cross-cultural environments (3.4); case review. Process test 1 - MCQ' },
       { so: 8, ngay: '2026-12-27', chuong: ['ch4'],
@@ -73,7 +83,8 @@ registerLop({
       { so: 9, ngay: '2027-01-02', chuong: ['ch4', 'ch5'],
         viNoiDung: 'Chương 4 (tt): kỹ năng đàm phán (4.3), đàm phán thương vụ 20 máy tính; Chương 5: phân loại văn bản (5.1)',
         enNoiDung: 'Chapter 4 (cont.): negotiation skills (4.3), the 20-computer deal; Chapter 5: document classification (5.1)' },
-      { so: 10, ngay: '2027-01-03', chuong: ['ch5'], kiemTra: true,
+      { so: 10, ngay: '2027-01-03', chuong: ['ch5'],
+        kiemTra: { so: 2, hinhThucVi: 'Tự luận', hinhThucEn: 'Essay' },
         viNoiDung: 'Chương 5 (tt): nội dung và thể thức văn bản (5.2); văn bản hành chính (5.3); văn bản thương mại (5.4). Ôn tập. Kiểm tra quá trình 2 - tự luận',
         enNoiDung: 'Chapter 5 (cont.): content and formality (5.2); administrative documents (5.3); commercial documents (5.4). Review. Process test 2 - essay' }
     ]
@@ -85,7 +96,14 @@ registerLop({
     gioVi: 'Thứ 7, ca 3–4 (12g30–17g30)',
     gioEn: 'Saturday, sessions 3–4 (12:30–17:30)',
     siSo: 34,
-    choNgoi: { moiBan: 2, soDay: 3, banMoiDay: 10 },
+    choNgoi: {
+      moiBan: 2, soDay: 3, banMoiDay: 10,
+      tenDay: [
+        { vi: 'Đối diện bàn GV', en: "Facing the lecturer's desk" },
+        { vi: 'Giữa lớp', en: 'Middle of the room' },
+        { vi: 'Gần cửa vào', en: 'Near the door' }
+      ]
+    },
     diem: [
       { ma: 'kthp', vi: 'Kết thúc học phần - một bài thi thực hành', en: 'Final exam - one practical test', tyLe: 50 }
     ],
@@ -103,6 +121,7 @@ registerLop({
         viNoiDung: 'Bài 2 (tt) - Báo cáo; Bài 3 - Văn bản thương mại: thư tín thương mại',
         enNoiDung: 'Lab 2 (cont.) - Report; Lab 3 - Commercial documents: business correspondence' },
       { so: 'TH5', ngay: '2027-01-23', chuong: ['ch5'], bai: 'th3',
+        kiemTra: { so: 3, hinhThucVi: 'Thực hành', hinhThucEn: 'Practical' },
         viNoiDung: 'Bài 3 (tt) - Báo giá; hợp đồng, biên bản nghiệm thu và thanh lý',
         enNoiDung: 'Lab 3 (cont.) - Quotation; contract, acceptance and liquidation minutes' }
     ]

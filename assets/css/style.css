@@ -747,6 +747,7 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
   background: var(--mat); color: var(--chu-nhat); box-shadow: var(--clay-lom);
 }
 .lop-ao .cho.toi { background: var(--chinh); color: var(--tren-chinh); box-shadow: var(--clay-nho); }
+.lop-ao .cho.trong { background: transparent; box-shadow: none; border: 1.5px dashed var(--vien); }
 
 .huy-hieu { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
 .huy-hieu .hh {
