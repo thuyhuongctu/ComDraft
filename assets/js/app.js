@@ -7,10 +7,12 @@
 
   var KHO = [];        // ngân hàng câu hỏi theo chương
   var BAI = [];        // danh mục bài giảng
+  var LOP = null;      // lịch dạy và cách tính điểm hai lớp 261b (data/lop.js)
   var SO_SLIDE = {};   // số trang của mỗi bộ slide đã xuất thành ảnh
   var SO_SLIDE_EN = {}; // bộ nào đã có bản tiếng Anh (xem scripts/dich_slide_en.py)
   window.registerBank = function (b) { KHO.push(b); };
   window.registerLectures = function (ds) { BAI = ds; };
+  window.registerLop = function (d) { LOP = d; };
   // Gộp thay vì ghi đè: data/slides.js (do xuat_slide.py sinh, tám bộ theo
   // chương) và data/slides-gt.js (tự tay đăng ký bộ giới thiệu học phần) đều
   // gọi hàm này — ghi đè sẽ làm bộ gọi sau xoá mất bộ gọi trước.
@@ -684,11 +686,153 @@
     if (giu_cho) window.scrollTo(0, cuon);
   }
 
+  // ---------------------------------------------------------------- lớp 261b
+  // Lịch dạy thật của hai lớp 261b (data/lop.js) — chỉ hiện trong đúng thời
+  // gian dạy đợt này, tự ẩn sau buổi cuối cùng để không làm phiền các khoá
+  // sau. "Buổi cuối cùng" tính trên CẢ HAI lớp vì hai lớp lệch lịch nhau.
+  function lop_con_hieu() {
+    if (!LOP) return false;
+    var cuoi = 0;
+    ['ly_thuyet', 'thuc_hanh'].forEach(function (k) {
+      var l = LOP[k];
+      if (!l) return;
+      l.buoi.forEach(function (b) {
+        var gio = new Date(b.ngay + 'T23:59:59').getTime();
+        if (gio > cuoi) cuoi = gio;
+      });
+    });
+    return !!cuoi && Date.now() <= cuoi;
+  }
+
+  function dinh_dang_ngay(iso) {
+    var d = new Date(iso + 'T00:00:00');
+    var thu_vi = ['CN', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'][d.getDay()];
+    var thu_en = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()];
+    var dd = ('0' + d.getDate()).slice(-2), mm = ('0' + (d.getMonth() + 1)).slice(-2);
+    return (ngu() === 'en' ? thu_en : thu_vi) + ', ' + dd + '/' + mm + '/' + d.getFullYear();
+  }
+
+  function ten_lop(ma) { return t(ma === 'ly_thuyet' ? 'tkb.lop.lythuyet' : 'tkb.lop.thuchanh'); }
+
+  // Buổi nào (của lớp nào) có dạy chương này — dùng ở trang chi tiết chương.
+  function tkb_cho_chuong(id) {
+    var ra = [];
+    if (!LOP) return ra;
+    ['ly_thuyet', 'thuc_hanh'].forEach(function (k) {
+      var l = LOP[k];
+      if (!l) return;
+      l.buoi.forEach(function (b) { if ((b.chuong || []).indexOf(id) >= 0) ra.push({ lop: k, b: b }); });
+    });
+    return ra;
+  }
+
+  // Khối lịch dạy + cách tính điểm, hiện trên trang "Bài giảng" khi còn
+  // trong thời gian dạy đợt 261b này (xem lop_con_hieu).
+  function khoi_tkb() {
+    if (!lop_con_hieu()) return null;
+    var d = el('div', 'the tkb');
+    d.appendChild(el('h3', null, t('tkb.tieude')));
+    d.appendChild(el('p', 'rieng', t('tkb.mo')));
+    ['ly_thuyet', 'thuc_hanh'].forEach(function (k) {
+      var l = LOP[k];
+      if (!l) return;
+      var khoi = el('div', 'tkb-lop');
+      khoi.appendChild(el('b', null, ten_lop(k) + ' · ' + l.ma));
+      khoi.appendChild(el('small', null, l.phong + ' · ' + (ngu() === 'en' ? l.gioEn : l.gioVi)));
+      var ds = el('div', 'tkb-ds');
+      l.buoi.forEach(function (b) {
+        var m = el('div', 'tkb-buoi');
+        m.appendChild(el('b', null, t('tkb.buoi') + ' ' + b.so + ' — ' + dinh_dang_ngay(b.ngay)));
+        m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
+        ds.appendChild(m);
+      });
+      khoi.appendChild(ds);
+      var diem = el('div', 'tkb-diem');
+      diem.appendChild(el('b', null, t('tkb.diem')));
+      l.diem.forEach(function (x) {
+        var p = el('p', null);
+        p.appendChild(document.createTextNode((ngu() === 'en' ? x.en : x.vi) + ' — ' + x.tyLe + '%'));
+        diem.appendChild(p);
+      });
+      khoi.appendChild(diem);
+      d.appendChild(khoi);
+    });
+    var mo = el('button', 'nut chinh', '🪑 ' + t('lop.ao.mo')); mo.type = 'button';
+    mo.style.marginTop = '14px';
+    mo.addEventListener('click', xem_lop_ao);
+    d.appendChild(mo);
+    return d;
+  }
+
+  // Lớp học ảo: lưới chỗ ngồi theo đúng sơ đồ cô nhập (mặc định xếp tuần tự
+  // theo TT nếu một buổi chưa có tuyChinh). Sinh viên tự chọn TT của mình ở
+  // Hồ sơ để làm nổi bật đúng ô — chỉ trên máy của chính họ, xem data/lop.js.
+  function xem_lop_ao() {
+    if (!LOP) return;
+    var k = khung_xem(t('lop.ao.mo'), null);
+    // Nội dung là chữ/lưới ngắn, không phải ảnh hay video cần canh giữa cả
+    // khung — đổi sang .than-rong để cuộn bình thường, không thì màn hẹp sẽ
+    // thấy một khoảng trắng rất to phía trên do .than canh giữa theo chiều
+    // cao cả khung (bằng chiều cao màn hình trên điện thoại).
+    k.than.className = 'than than-rong';
+    var b = el('div', 'lop-ao');
+    b.appendChild(el('p', 'rieng', t('lop.ao.mo.phu')));
+
+    var tab = el('div', 'chon');
+    var noi = el('div');
+    var hien = 'ly_thuyet';
+
+    function ve() {
+      Array.prototype.forEach.call(tab.children, function (x) {
+        x.setAttribute('aria-pressed', x.dataset.lop === hien ? 'true' : 'false');
+      });
+      noi.innerHTML = '';
+      var l = LOP[hien];
+      if (!l) return;
+      var cua_toi = luu.stt && luu.stt[hien];
+      var luoi = el('div', 'lop-ao-luoi');
+      var moi_ban = (l.choNgoi && l.choNgoi.moiBan) || 2;
+      var tong_ban = Math.ceil(l.siSo / moi_ban);
+      for (var ban = 0; ban < tong_ban; ban++) {
+        var d = el('div', 'ban');
+        d.appendChild(el('span', 'ban-nhan', t('lop.ao.ban') + ' ' + (ban + 1)));
+        var day = el('div', 'cho-day');
+        for (var c = 0; c < moi_ban; c++) {
+          var stt = ban * moi_ban + c + 1;
+          if (stt > l.siSo) break;
+          var o = el('span', 'cho', String(stt));
+          if (cua_toi === stt) { o.classList.add('toi'); o.title = t('lop.ao.toi'); }
+          day.appendChild(o);
+        }
+        d.appendChild(day);
+        luoi.appendChild(d);
+      }
+      noi.appendChild(luoi);
+      // Chưa có sơ đồ thật của cô (xem ghi chú choNgoi trong data/lop.js) nên
+      // luôn xếp tuần tự theo TT — nhắc rõ để sinh viên không tưởng đây là
+      // chỗ ngồi thật trên lớp.
+      noi.appendChild(el('p', 'rieng', t('lop.ao.chuaxep')));
+    }
+    ['ly_thuyet', 'thuc_hanh'].forEach(function (k2) {
+      if (!LOP[k2]) return;
+      var btn = el('button', null, ten_lop(k2)); btn.type = 'button';
+      btn.dataset.lop = k2;
+      btn.addEventListener('click', function () { hien = k2; ve(); });
+      tab.appendChild(btn);
+    });
+    b.appendChild(tab);
+    b.appendChild(noi);
+    ve();
+    k.than.appendChild(b);
+  }
+
   // ---------------------------------------------------------------- bài giảng
   function ve_bai() {
     var v = $('#khung'); v.innerHTML = '';
     v.appendChild(mu(t('bai.tieude'), t('bai.mo'), { khung: './assets/icons/lop-hoc.jpg' }));
     v.appendChild(khoi_gioi_thieu_hp());
+    var k_tkb = khoi_tkb();
+    if (k_tkb) v.appendChild(k_tkb);
     var luoi = el('div', 'luoi');
     BAI.forEach(function (b) { luoi.appendChild(the_chuong(b, function () { ve_chi_tiet(b); })); });
     v.appendChild(luoi);
@@ -719,6 +863,21 @@
     v.appendChild(mu((ngu() === 'en' ? 'Chapter ' : 'Chương ') + b.so + ': ' + (ngu() === 'en' ? b.en : b.vi),
                      ngu() === 'en' ? b.tomTatEn : b.tomTatVi,
                      { khung: bia }));
+
+    if (lop_con_hieu()) {
+      var ds_tkb = tkb_cho_chuong(b.id);
+      if (ds_tkb.length) {
+        var k_tkb = el('div', 'the tkb-chuong');
+        k_tkb.appendChild(el('b', null, t('tkb.tieude')));
+        ds_tkb.forEach(function (x) {
+          var m = el('p', null);
+          m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
+                        x.b.so + ' — ' + dinh_dang_ngay(x.b.ngay)));
+          k_tkb.appendChild(m);
+        });
+        v.appendChild(k_tkb);
+      }
+    }
 
     var the = el('div', 'the');
     var ds = el('div', 'tai-nguyen');
@@ -2028,6 +2187,36 @@
     the_ten.appendChild(o);
     the_ten.appendChild(el('p', 'rieng', t('hs.rieng')));
     v.appendChild(the_ten);
+
+    // TT (số thứ tự) của riêng người học trong từng lớp 261b, chỉ để làm nổi
+    // bật đúng ô của mình khi mở Lớp học ảo — xem ghi chú ở data/lop.js.
+    if (LOP) {
+      var the_stt = el('div', 'the o-ten');
+      the_stt.appendChild(el('label', null, t('hs.stt.nhan')));
+      luu.stt = luu.stt || {};
+      ['ly_thuyet', 'thuc_hanh'].forEach(function (k) {
+        var l = LOP[k];
+        if (!l) return;
+        var hang = el('div', 'stt-hang');
+        hang.appendChild(el('span', null, ten_lop(k)));
+        var sel = el('select');
+        var trong = el('option', null, t('hs.stt.chuachon')); trong.value = '';
+        sel.appendChild(trong);
+        for (var i = 1; i <= l.siSo; i++) {
+          var op = el('option', null, String(i)); op.value = String(i);
+          sel.appendChild(op);
+        }
+        sel.value = luu.stt[k] || '';
+        sel.addEventListener('change', function (k2, sel2) { return function () {
+          if (sel2.value) luu.stt[k2] = +sel2.value; else delete luu.stt[k2];
+          ghi_luu();
+        }; }(k, sel));
+        hang.appendChild(sel);
+        the_stt.appendChild(hang);
+      });
+      the_stt.appendChild(el('p', 'rieng', t('hs.stt.rieng')));
+      v.appendChild(the_stt);
+    }
 
     // --- ghi danh
     var the_gd = el('div', 'the o-ten');

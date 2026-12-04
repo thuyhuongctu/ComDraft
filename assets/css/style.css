@@ -699,6 +699,41 @@ html[data-theme="dark"] .xem { background: rgba(0, 0, 0, .72); }
 }
 .o-ten input:focus { box-shadow: var(--clay-lom), 0 0 0 2px var(--coral-nhat); }
 p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height: 1.5; }
+.stt-hang { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+.stt-hang select {
+  font-family: var(--body); font-size: 14px; color: var(--chu); background: var(--mat-2);
+  border: none; border-radius: var(--bo-nho); box-shadow: var(--clay-lom); padding: 8px 10px;
+}
+
+/* ------------------------------------------------------------- lịch lớp 261b */
+.tkb h3 { font-family: var(--head); font-size: 17px; color: var(--coral-dam); }
+.tkb-lop { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--vien); }
+.tkb-lop > b { font-size: 14.5px; color: var(--chinh); }
+.tkb-lop > small { display: block; color: var(--chu-mo); font-size: 12px; margin-top: 2px; }
+.tkb-ds { display: grid; gap: 8px; margin-top: 10px; }
+.tkb-buoi { background: var(--mat-2); border-radius: var(--bo-nho); padding: 9px 12px; }
+.tkb-buoi b { font-size: 13px; color: var(--chu-nhat); }
+.tkb-buoi p { font-size: 13px; margin-top: 3px; }
+.tkb-diem { margin-top: 10px; }
+.tkb-diem > b { font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--chu-mo); }
+.tkb-diem p { font-size: 13.5px; margin-top: 4px; }
+.tkb-chuong > b { font-size: 13px; color: var(--chinh); display: block; margin-bottom: 6px; }
+.tkb-chuong p { font-size: 13.5px; color: var(--chu-nhat); margin-top: 3px; }
+
+/* ------------------------------------------------------------- lớp học ảo */
+.lop-ao-luoi { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.lop-ao .ban {
+  background: var(--mat-2); border-radius: var(--bo-nho); box-shadow: var(--clay-nho);
+  padding: 8px 10px; text-align: center;
+}
+.lop-ao .ban-nhan { display: block; font-size: 10.5px; color: var(--chu-mo); margin-bottom: 5px; }
+.lop-ao .cho-day { display: flex; gap: 5px; }
+.lop-ao .cho {
+  display: flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 50%; font-size: 12.5px; font-weight: 600;
+  background: var(--mat); color: var(--chu-nhat); box-shadow: var(--clay-lom);
+}
+.lop-ao .cho.toi { background: var(--chinh); color: var(--tren-chinh); box-shadow: var(--clay-nho); }
 
 .huy-hieu { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
 .huy-hieu .hh {
