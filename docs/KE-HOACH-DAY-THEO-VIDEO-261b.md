@@ -232,25 +232,29 @@ thanh, (3) dựng video bằng `scripts/dung_video_bai_giang.py`, nối lại vi
 
 ## Lịch hoàn thiện 14 video còn lại
 
-Chia bốn đợt theo đúng ngày dạy thật (`data/lop.js`), mỗi đợt có vài ngày đệm trước buổi cần dùng
-để kịp dựng, kiểm tra và đưa lên ứng dụng. Thu xong đợt nào gửi đợt đó, không cần đợi đủ cả bốn.
+Mốc cho từng video là **đúng một ngày trước buổi cần dùng nó** (theo ngày dạy thật ở `data/lop.js`),
+không chừa thêm ngày đệm nào khác. Buổi nào dùng từ hai video trở lên thì các video đó chung một mốc
+— là ngày trước buổi ấy.
 
-| Đợt | Video (mục đề cương) | Dùng ở | Cần thu xong trước |
-|---|---|---|---|
-| 1 | 7 (2.2), 8 (2.3) | Buổi 3 (12/12), buổi 4 (13/12) | **09/12/2026** |
-| 2 | 9 (2.4), 10 (3.1), 11 (3.2), 12 (3.3) | Buổi 5 (19/12), buổi 6 (20/12) | **16/12/2026** |
-| 3 | 13 (3.4), 14 (4.1), 15 (4.2) | Buổi 7 (26/12), buổi 8 (27/12) | **23/12/2026** |
-| 4 | 16 (4.3), 17 (5.1), 18 (5.2), 19 (5.3), 20 (5.4) | Buổi 9 (02/01), buổi 10 (03/01) | **30/12/2026** |
+| Video (mục đề cương) | Dùng ở | Cần thu xong trước |
+|---|---|---|
+| 7 (2.2) | Buổi 3 (Thứ 7, 12/12) | **11/12/2026** |
+| 8 (2.3) | Buổi 4 (CN, 13/12) | **12/12/2026** |
+| 9 (2.4), 10 (3.1) | Buổi 5 (Thứ 7, 19/12) | **18/12/2026** |
+| 11 (3.2), 12 (3.3) | Buổi 6 (CN, 20/12) | **19/12/2026** |
+| 13 (3.4) | Buổi 7 (Thứ 7, 26/12) | **25/12/2026** |
+| 14 (4.1), 15 (4.2) | Buổi 8 (CN, 27/12) | **26/12/2026** |
+| 16 (4.3), 17 (5.1) | Buổi 9 (Thứ 7, 02/01) | **01/01/2027** |
+| 18 (5.2), 19 (5.3), 20 (5.4) | Buổi 10 (CN, 03/01) | **02/01/2027** |
 
-Ba điểm cần lưu ý khi theo lịch này:
+Hai điểm cần lưu ý khi theo lịch này:
 
-- Đợt 2 có bốn video — nặng nhất — vì buổi 5 và 6 liền kề nhau (19 – 20/12) và mỗi buổi dùng hai
-  video. Có thể thu video 9 – 10 trước (buổi 5) rồi thu 11 – 12 sau nếu không kịp thu cả bốn cùng lúc.
+- Mốc trên là ngày **thu xong**, không phải ngày lên ứng dụng — sau khi có tệp âm thanh còn phải
+  dựng video (`scripts/dung_video_bai_giang.py`), nối lại video trọn chương
+  (`scripts/noi_video_bai_giang.py`), kiểm tra (`python3.13 tests/kiem_tra.py`) rồi mới đưa lên
+  ứng dụng; việc này cần làm ngay trong hôm thu hoặc sáng hôm sau, trước giờ lên lớp.
 - Trước khi thu video 9, 11, 12, 20, xem mục "Chỗ còn cần giảng viên quyết trước khi thu" trong
   `KICH-BAN-THU-AM-CHUONG-2-5.md` (sáu điểm, ví dụ: tách video 9 thành hai, bổ sung quy tắc xếp chỗ
   cho mục 3.3) — quyết trước khi thu để khỏi phải thu lại.
-- Mốc "cần thu xong trước" là ngày *thu*, không phải ngày *lên ứng dụng* — dựng, kiểm tra
-  (`python3.13 tests/kiem_tra.py`), đo thời lượng bằng `ffmpeg -i`, cắt ảnh bìa và đưa lên ứng dụng
-  còn mất thêm một, hai ngày sau khi có tệp âm thanh.
 
 © Đỗ Thùy Hương, 2026 · ORCID 0000-0002-7711-2487 · DOI 10.5281/zenodo.22003676
