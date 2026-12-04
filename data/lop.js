@@ -1,0 +1,94 @@
+/* Lịch dạy và cách tính điểm hai lớp học phần EC1103, lớp 261b, học kỳ 1b
+   năm học 2026-2027 — TỰ TAY GHI từ đề cương chi tiết (bản chỉnh sửa lần 2)
+   và lịch trình giảng dạy cô Hương cung cấp, không qua trình sinh nào.
+
+   KHÔNG đưa tên sinh viên thật vào tệp này — đây là chỗ công khai trên
+   GitHub, bỏ tên vào đây là công bố danh tính sinh viên cho cả internet
+   xem được, trái hẳn cam kết "không thu thập dữ liệu sinh viên" ở đầu
+   CLAUDE.md. Sĩ số và số thứ tự (TT) lấy từ phiếu điểm chính thức
+   (BM-ĐT-26-00) của từng lớp, chỉ giữ lại con số.
+
+   Sơ đồ chỗ ngồi (choNgoi) chỉ là lưới mặc định đơn giản (2 chỗ một bàn,
+   xếp tuần tự theo TT) vì chưa có sơ đồ phòng thật — cô Hương có phòng thật
+   rồi thì sửa lại moiBan/soBan ở đây, hoặc điền tuyChinh cho từng buổi (mảng
+   TT theo đúng thứ tự muốn xếp vào từng bàn) nếu một buổi xếp khác buổi
+   thường. Sinh viên chỉ tự chọn "tôi là TT số mấy" trong Hồ sơ để làm nổi
+   bật đúng ô của mình — lựa chọn ấy chỉ nằm trên máy của chính họ, không
+   gửi đi đâu nên không thể dùng để GV biết ai chọn số nào trên các máy
+   khác; muốn xếp đúng người đúng chỗ thì GV vẫn phải tự quan sát trên lớp
+   rồi sửa tuyChinh ở đây, giống cách data/lectures.js vẫn làm. */
+registerLop({
+  ly_thuyet: {
+    ma: '261b_EC1103_2_tructiep',
+    phong: 'C0105',
+    gioVi: 'Thứ 7 và Chủ nhật, tiết 1–3 (07g00–09g20)',
+    gioEn: 'Saturday and Sunday, periods 1–3 (07:00–09:20)',
+    siSo: 30,
+    choNgoi: { moiBan: 2 },
+    diem: [
+      { ma: 'cc', vi: 'Chuyên cần', en: 'Attendance', tyLe: 10 },
+      { ma: 'qt', vi: 'Quá trình — trắc nghiệm, tự luận, thực hành (3 bài)', en: 'Process — MCQ, essay, practical (3 tests)', tyLe: 40 },
+      { ma: 'kthp', vi: 'Kết thúc học phần — hình thức thực hành', en: 'Final exam — practical format', tyLe: 50 }
+    ],
+    buoi: [
+      { so: 1, ngay: '2026-12-05', chuong: ['ch1'],
+        viNoiDung: 'Giới thiệu học phần; Chương 1: khái niệm, phương tiện và hình thức giao tiếp (1.1–1.3)',
+        enNoiDung: 'Course introduction; Chapter 1: concepts, channels and forms of communication (1.1–1.3)' },
+      { so: 2, ngay: '2026-12-06', chuong: ['ch1', 'ch2'],
+        viNoiDung: 'Chương 1 (tt): yếu tố ảnh hưởng, nguyên tắc giao tiếp (1.4–1.5); Chương 2: ấn tượng ban đầu và xã giao (2.1)',
+        enNoiDung: 'Chapter 1 (cont.): influencing factors, communication principles (1.4–1.5); Chapter 2: first impressions and etiquette (2.1)' },
+      { so: 3, ngay: '2026-12-12', chuong: ['ch2'],
+        viNoiDung: 'Chương 2 (tt): kỹ năng thuyết trình (2.2), các nhóm thuyết trình 3 phút',
+        enNoiDung: 'Chapter 2 (cont.): presentation skills (2.2), 3-minute group presentations' },
+      { so: 4, ngay: '2026-12-13', chuong: ['ch2'],
+        viNoiDung: 'Chương 2 (tt): thuyết trình (các nhóm còn lại); lắng nghe và đặt câu hỏi (2.3)',
+        enNoiDung: 'Chapter 2 (cont.): remaining presentations; listening and questioning (2.3)' },
+      { so: 5, ngay: '2026-12-19', chuong: ['ch2', 'ch3'],
+        viNoiDung: 'Chương 2 (tt): giao tiếp qua điện thoại (2.4); Chương 3: giao tiếp nội bộ tổ chức (3.1)',
+        enNoiDung: 'Chapter 2 (cont.): telephone skills (2.4); Chapter 3: internal communication (3.1)' },
+      { so: 6, ngay: '2026-12-20', chuong: ['ch3'],
+        viNoiDung: 'Chương 3 (tt): khách hàng, đối tác, cơ quan nhà nước và truyền thông (3.2); bàn tiệc (3.3)',
+        enNoiDung: 'Chapter 3 (cont.): customers, partners, state agencies and press (3.2); banquet etiquette (3.3)' },
+      { so: 7, ngay: '2026-12-26', chuong: ['ch3'],
+        viNoiDung: 'Chương 3 (tt): môi trường đa văn hóa (3.4); tình huống tổng hợp. Kiểm tra quá trình 1 — trắc nghiệm',
+        enNoiDung: 'Chapter 3 (cont.): cross-cultural environments (3.4); case review. Process test 1 — MCQ' },
+      { so: 8, ngay: '2026-12-27', chuong: ['ch4'],
+        viNoiDung: 'Chương 4: khái niệm, đặc điểm, các kiểu đàm phán (4.1); tiến trình đàm phán (4.2)',
+        enNoiDung: 'Chapter 4: concepts, traits, negotiation styles (4.1); negotiation process (4.2)' },
+      { so: 9, ngay: '2027-01-02', chuong: ['ch4', 'ch5'],
+        viNoiDung: 'Chương 4 (tt): kỹ năng đàm phán (4.3), đàm phán thương vụ 20 máy tính; Chương 5: phân loại văn bản (5.1)',
+        enNoiDung: 'Chapter 4 (cont.): negotiation skills (4.3), the 20-computer deal; Chapter 5: document classification (5.1)' },
+      { so: 10, ngay: '2027-01-03', chuong: ['ch5'],
+        viNoiDung: 'Chương 5 (tt): nội dung và thể thức văn bản (5.2); văn bản hành chính (5.3); văn bản thương mại (5.4). Ôn tập. Kiểm tra quá trình 2 — tự luận',
+        enNoiDung: 'Chapter 5 (cont.): content and formality (5.2); administrative documents (5.3); commercial documents (5.4). Review. Process test 2 — essay' }
+    ]
+  },
+  thuc_hanh: {
+    ma: '261b_EC1103_(BT)_5_tructiep',
+    phong: 'A0105 — Mô phỏng Kinh tế',
+    gioVi: 'Thứ 7, ca 3–4 (12g30–17g30)',
+    gioEn: 'Saturday, sessions 3–4 (12:30–17:30)',
+    siSo: 34,
+    choNgoi: { moiBan: 2 },
+    diem: [
+      { ma: 'kthp', vi: 'Kết thúc học phần — một bài thi thực hành', en: 'Final exam — one practical test', tyLe: 50 }
+    ],
+    buoi: [
+      { so: 'TH1', ngay: '2026-12-26', chuong: ['ch5'], bai: 'th1',
+        viNoiDung: 'Bài 1 — Thể thức văn bản: các yếu tố thể thức, thực hành trình bày',
+        enNoiDung: 'Lab 1 — Document formality: formality elements, hands-on layout' },
+      { so: 'TH2', ngay: '2027-01-02', chuong: ['ch5'], bai: 'th2',
+        viNoiDung: 'Bài 2 — Văn bản hành chính: soạn thảo Quyết định, Tờ trình',
+        enNoiDung: 'Lab 2 — Administrative documents: drafting a Decision and a Proposal' },
+      { so: 'TH3', ngay: '2027-01-09', chuong: ['ch5'], bai: 'th2',
+        viNoiDung: 'Bài 2 (tt) — Văn bản hành chính: soạn thảo công văn, biên bản',
+        enNoiDung: 'Lab 2 (cont.) — Administrative documents: drafting an official letter and minutes' },
+      { so: 'TH4', ngay: '2027-01-16', chuong: ['ch5'], bai: 'th3',
+        viNoiDung: 'Bài 2 (tt) — Báo cáo; Bài 3 — Văn bản thương mại: thư tín thương mại',
+        enNoiDung: 'Lab 2 (cont.) — Report; Lab 3 — Commercial documents: business correspondence' },
+      { so: 'TH5', ngay: '2027-01-23', chuong: ['ch5'], bai: 'th3',
+        viNoiDung: 'Bài 3 (tt) — Báo giá; hợp đồng, biên bản nghiệm thu và thanh lý',
+        enNoiDung: 'Lab 3 (cont.) — Quotation; contract, acceptance and liquidation minutes' }
+    ]
+  }
+});

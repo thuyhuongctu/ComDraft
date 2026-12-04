@@ -211,6 +211,7 @@ thử được ở máy có trình duyệt thường. Báo "đã chạy thử" c
 | `assets/js/tour.js` | Tour "Hương AI"; bật cờ `CO_THU_AM` khi đã có bản thu |
 | `assets/css/style.css` | Giao diện đất sét, biến màu, chế độ sáng tối |
 | `data/lectures.js` | Danh mục học liệu từng chương |
+| `data/lop.js` | Lịch dạy (TKB) và cách tính điểm hai lớp 261b, cùng sĩ số dùng để dựng lưới chỗ ngồi "Lớp học ảo" — **tự tay ghi** từ đề cương và lịch trình giảng dạy cô Hương cung cấp, không qua trình sinh. KHÔNG chứa tên sinh viên thật (chỉ số thứ tự) vì repo công khai trên GitHub — xem ghi chú đầu tệp. TKB tự ẩn khỏi ứng dụng sau buổi cuối cùng (23/01/2027) |
 | `data/ch1..5.js` | Ngân hàng 200 câu trắc nghiệm |
 | `data/slides.js` | Số trang mỗi bộ slide — **do máy sinh**, chỉ ba bài thực hành (`th1`-`th3`) |
 | `data/slides-gt.js` | Số trang bộ slide "Giới thiệu chung học phần" — **tự tay ghi**, không qua `xuat_slide.py` vì không có nguồn `.pptx` (dựng từ ảnh PDF ngoài); gọi `registerSlides`/`registerSlidesEn` gộp thêm vào, không phải bộ nào trong ba bài trên |
