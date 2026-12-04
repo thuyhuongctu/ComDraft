@@ -21,7 +21,7 @@ registerLop({
   ly_thuyet: {
     ma: '261b_EC1103_2_tructiep',
     // Mã ngắn để sinh viên nhận ra đúng lớp của mình nhanh hơn mã chính thức
-    // (dài, nhiều dấu gạch dưới) — giảng viên đọc mã này tại lớp, giống cách
+    // (dài, nhiều dấu gạch dưới) - giảng viên đọc mã này tại lớp, giống cách
     // EnQuiz dùng một mã lớp ngắn. Không gửi đi đâu, chỉ hiển thị trong app.
     maNgan: 'LT-261B',
     phong: 'C0105',
@@ -31,8 +31,8 @@ registerLop({
     choNgoi: { moiBan: 2 },
     diem: [
       { ma: 'cc', vi: 'Chuyên cần', en: 'Attendance', tyLe: 10 },
-      { ma: 'qt', vi: 'Quá trình — trắc nghiệm, tự luận, thực hành (3 bài)', en: 'Process — MCQ, essay, practical (3 tests)', tyLe: 40 },
-      { ma: 'kthp', vi: 'Kết thúc học phần — hình thức thực hành', en: 'Final exam — practical format', tyLe: 50 }
+      { ma: 'qt', vi: 'Quá trình - trắc nghiệm, tự luận, thực hành (3 bài)', en: 'Process - MCQ, essay, practical (3 tests)', tyLe: 40 },
+      { ma: 'kthp', vi: 'Kết thúc học phần - hình thức thực hành', en: 'Final exam - practical format', tyLe: 50 }
     ],
     buoi: [
       { so: 1, ngay: '2026-12-05', chuong: ['ch1'],
@@ -54,8 +54,8 @@ registerLop({
         viNoiDung: 'Chương 3 (tt): khách hàng, đối tác, cơ quan nhà nước và truyền thông (3.2); bàn tiệc (3.3)',
         enNoiDung: 'Chapter 3 (cont.): customers, partners, state agencies and press (3.2); banquet etiquette (3.3)' },
       { so: 7, ngay: '2026-12-26', chuong: ['ch3'],
-        viNoiDung: 'Chương 3 (tt): môi trường đa văn hóa (3.4); tình huống tổng hợp. Kiểm tra quá trình 1 — trắc nghiệm',
-        enNoiDung: 'Chapter 3 (cont.): cross-cultural environments (3.4); case review. Process test 1 — MCQ' },
+        viNoiDung: 'Chương 3 (tt): môi trường đa văn hóa (3.4); tình huống tổng hợp. Kiểm tra quá trình 1 - trắc nghiệm',
+        enNoiDung: 'Chapter 3 (cont.): cross-cultural environments (3.4); case review. Process test 1 - MCQ' },
       { so: 8, ngay: '2026-12-27', chuong: ['ch4'],
         viNoiDung: 'Chương 4: khái niệm, đặc điểm, các kiểu đàm phán (4.1); tiến trình đàm phán (4.2)',
         enNoiDung: 'Chapter 4: concepts, traits, negotiation styles (4.1); negotiation process (4.2)' },
@@ -63,37 +63,37 @@ registerLop({
         viNoiDung: 'Chương 4 (tt): kỹ năng đàm phán (4.3), đàm phán thương vụ 20 máy tính; Chương 5: phân loại văn bản (5.1)',
         enNoiDung: 'Chapter 4 (cont.): negotiation skills (4.3), the 20-computer deal; Chapter 5: document classification (5.1)' },
       { so: 10, ngay: '2027-01-03', chuong: ['ch5'],
-        viNoiDung: 'Chương 5 (tt): nội dung và thể thức văn bản (5.2); văn bản hành chính (5.3); văn bản thương mại (5.4). Ôn tập. Kiểm tra quá trình 2 — tự luận',
-        enNoiDung: 'Chapter 5 (cont.): content and formality (5.2); administrative documents (5.3); commercial documents (5.4). Review. Process test 2 — essay' }
+        viNoiDung: 'Chương 5 (tt): nội dung và thể thức văn bản (5.2); văn bản hành chính (5.3); văn bản thương mại (5.4). Ôn tập. Kiểm tra quá trình 2 - tự luận',
+        enNoiDung: 'Chapter 5 (cont.): content and formality (5.2); administrative documents (5.3); commercial documents (5.4). Review. Process test 2 - essay' }
     ]
   },
   thuc_hanh: {
     ma: '261b_EC1103_(BT)_5_tructiep',
     maNgan: 'TH-261B',
-    phong: 'A0105 — Mô phỏng Kinh tế',
+    phong: 'A0105 - Mô phỏng Kinh tế',
     gioVi: 'Thứ 7, ca 3–4 (12g30–17g30)',
     gioEn: 'Saturday, sessions 3–4 (12:30–17:30)',
     siSo: 34,
     choNgoi: { moiBan: 2 },
     diem: [
-      { ma: 'kthp', vi: 'Kết thúc học phần — một bài thi thực hành', en: 'Final exam — one practical test', tyLe: 50 }
+      { ma: 'kthp', vi: 'Kết thúc học phần - một bài thi thực hành', en: 'Final exam - one practical test', tyLe: 50 }
     ],
     buoi: [
       { so: 'TH1', ngay: '2026-12-26', chuong: ['ch5'], bai: 'th1',
-        viNoiDung: 'Bài 1 — Thể thức văn bản: các yếu tố thể thức, thực hành trình bày',
-        enNoiDung: 'Lab 1 — Document formality: formality elements, hands-on layout' },
+        viNoiDung: 'Bài 1 - Thể thức văn bản: các yếu tố thể thức, thực hành trình bày',
+        enNoiDung: 'Lab 1 - Document formality: formality elements, hands-on layout' },
       { so: 'TH2', ngay: '2027-01-02', chuong: ['ch5'], bai: 'th2',
-        viNoiDung: 'Bài 2 — Văn bản hành chính: soạn thảo Quyết định, Tờ trình',
-        enNoiDung: 'Lab 2 — Administrative documents: drafting a Decision and a Proposal' },
+        viNoiDung: 'Bài 2 - Văn bản hành chính: soạn thảo Quyết định, Tờ trình',
+        enNoiDung: 'Lab 2 - Administrative documents: drafting a Decision and a Proposal' },
       { so: 'TH3', ngay: '2027-01-09', chuong: ['ch5'], bai: 'th2',
-        viNoiDung: 'Bài 2 (tt) — Văn bản hành chính: soạn thảo công văn, biên bản',
-        enNoiDung: 'Lab 2 (cont.) — Administrative documents: drafting an official letter and minutes' },
+        viNoiDung: 'Bài 2 (tt) - Văn bản hành chính: soạn thảo công văn, biên bản',
+        enNoiDung: 'Lab 2 (cont.) - Administrative documents: drafting an official letter and minutes' },
       { so: 'TH4', ngay: '2027-01-16', chuong: ['ch5'], bai: 'th3',
-        viNoiDung: 'Bài 2 (tt) — Báo cáo; Bài 3 — Văn bản thương mại: thư tín thương mại',
-        enNoiDung: 'Lab 2 (cont.) — Report; Lab 3 — Commercial documents: business correspondence' },
+        viNoiDung: 'Bài 2 (tt) - Báo cáo; Bài 3 - Văn bản thương mại: thư tín thương mại',
+        enNoiDung: 'Lab 2 (cont.) - Report; Lab 3 - Commercial documents: business correspondence' },
       { so: 'TH5', ngay: '2027-01-23', chuong: ['ch5'], bai: 'th3',
-        viNoiDung: 'Bài 3 (tt) — Báo giá; hợp đồng, biên bản nghiệm thu và thanh lý',
-        enNoiDung: 'Lab 3 (cont.) — Quotation; contract, acceptance and liquidation minutes' }
+        viNoiDung: 'Bài 3 (tt) - Báo giá; hợp đồng, biên bản nghiệm thu và thanh lý',
+        enNoiDung: 'Lab 3 (cont.) - Quotation; contract, acceptance and liquidation minutes' }
     ]
   }
 });

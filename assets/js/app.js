@@ -742,7 +742,7 @@
       var ds = el('div', 'tkb-ds');
       l.buoi.forEach(function (b) {
         var m = el('div', 'tkb-buoi');
-        m.appendChild(el('b', null, t('tkb.buoi') + ' ' + b.so + ' — ' + dinh_dang_ngay(b.ngay)));
+        m.appendChild(el('b', null, t('tkb.buoi') + ' ' + b.so + ' - ' + dinh_dang_ngay(b.ngay)));
         m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
         ds.appendChild(m);
       });
@@ -751,7 +751,7 @@
       diem.appendChild(el('b', null, t('tkb.diem')));
       l.diem.forEach(function (x) {
         var p = el('p', null);
-        p.appendChild(document.createTextNode((ngu() === 'en' ? x.en : x.vi) + ' — ' + x.tyLe + '%'));
+        p.appendChild(document.createTextNode((ngu() === 'en' ? x.en : x.vi) + ' - ' + x.tyLe + '%'));
         diem.appendChild(p);
       });
       khoi.appendChild(diem);
@@ -872,7 +872,7 @@
         ds_tkb.forEach(function (x) {
           var m = el('p', null);
           m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
-                        x.b.so + ' — ' + dinh_dang_ngay(x.b.ngay)));
+                        x.b.so + ' - ' + dinh_dang_ngay(x.b.ngay)));
           k_tkb.appendChild(m);
         });
         v.appendChild(k_tkb);
