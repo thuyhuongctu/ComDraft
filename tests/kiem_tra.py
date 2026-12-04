@@ -390,8 +390,8 @@ def kiem_tren_trinh_duyet(pw):
     q.locator('.thanh-duoi button[data-trang="vd"]').click(); q.wait_for_timeout(400)
     so_the = q.locator(".the-video").count()
     co_bia = q.evaluate("[...document.querySelectorAll('.the-video img')].every(i => i.getAttribute('src'))")
-    ghi("Màn Video có đủ 10 thẻ video bài giảng, thẻ nào cũng có ảnh bìa và thời lượng",
-        so_the == 10 and co_bia and q.locator(".the-video .dai").count() == 10, "%d thẻ" % so_the)
+    ghi("Màn Video có đủ 12 thẻ video bài giảng, thẻ nào cũng có ảnh bìa và thời lượng",
+        so_the == 12 and co_bia and q.locator(".the-video .dai").count() == 12, "%d thẻ" % so_the)
     ghi("Chương chưa có video thì ghi rõ là chưa có", q.locator(".vd-chua").count() == 3)
     ghi("Màn Video ở 390 px không tràn ngang",
         not q.evaluate("document.documentElement.scrollWidth > window.innerWidth"))

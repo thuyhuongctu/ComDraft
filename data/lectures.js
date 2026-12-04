@@ -66,9 +66,13 @@ registerLectures([
       { vi: '2.2 Kỹ năng thuyết trình', en: '2.2 Presentation skills',
         video: { tep: VIDEO + 'BAI%20GIANG%202.2%20-%20KY%20NANG%20THUYET%20TRINH.mp4', chiViPhuDe: true, giay: 165, bia: BIA_VIDEO + 'bg-2-2.jpg' } },
       { vi: '2.3 Kỹ năng lắng nghe và đặt câu hỏi', en: '2.3 Listening and questioning skills',
-        video: { tep: VIDEO + 'BAI%20GIANG%202.3%20-%20KY%20NANG%20LANG%20NGHE%20VA%20DAT%20CAU%20HOI.mp4', chiViPhuDe: true, giay: 139, bia: BIA_VIDEO + 'bg-2-3.jpg' } }
-    ]
-    // Chưa thêm tronChuong: còn thiếu 2.4, xem docs/KE-HOACH-DAY-THEO-VIDEO-261b.md.
+        video: { tep: VIDEO + 'BAI%20GIANG%202.3%20-%20KY%20NANG%20LANG%20NGHE%20VA%20DAT%20CAU%20HOI.mp4', chiViPhuDe: true, giay: 139, bia: BIA_VIDEO + 'bg-2-3.jpg' } },
+      { vi: '2.4 Kỹ năng giao tiếp qua điện thoại', en: '2.4 Telephone communication skills',
+        video: { tep: VIDEO + 'BAI%20GIANG%202.4%20-%20KY%20NANG%20GIAO%20TIEP%20QUA%20DIEN%20THOAI.mp4', chiViPhuDe: true, giay: 171, bia: BIA_VIDEO + 'bg-2-4.jpg' } }
+    ],
+    // Bốn video trên nối liền thành một (scripts/noi_video_bai_giang.py), cho ai muốn xem một mạch.
+    // Mốc từng mục: 2.1 0:00 · 2.2 2:09 · 2.3 4:54 · 2.4 7:13.
+    tronChuong: { tep: VIDEO + 'BAI%20GIANG%20CHUONG%202%20-%20TRON%20CHUONG.mp4', chiViPhuDe: true, giay: 605, bia: BIA_VIDEO + 'bg-ch2-tron.jpg' }
   },
   {
     id: 'ch3', so: 3,
