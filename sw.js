@@ -1,7 +1,7 @@
 /* ComDraft — service worker cho phép ôn tập khi không có mạng.
    Đổi PHIEN_BAN mỗi lần phát hành để trình duyệt tải lại tài nguyên mới.
    © Đỗ Thùy Hương, 2026. */
-const PHIEN_BAN = 'comdraft-v80';
+const PHIEN_BAN = 'comdraft-v81';
 
 const VO = [
   './',
@@ -48,7 +48,15 @@ const VO = [
   './data/ch2.js',
   './data/ch3.js',
   './data/ch4.js',
-  './data/ch5.js'
+  './data/ch5.js',
+  // Tài liệu giảng dạy (xem_tai_lieu_gv() trong app.js, chỉ hiện sau khi
+  // đăng nhập quản trị) — cache để giảng viên đọc được cả khi mất mạng.
+  './docs/GIAO-AN-THEO-TIET-261b.md',
+  './docs/KE-HOACH-DAY-THEO-VIDEO-261b.md',
+  './docs/LICH-TRINH-261b-EC1103-2.md',
+  './docs/KICH-BAN-THU-AM-BUOI-1-2.md',
+  './docs/KICH-BAN-THU-AM-CHUONG-2-5.md',
+  './docs/HUONG-DAN-ZENODO.md'
 ];
 
 self.addEventListener('install', (e) => {

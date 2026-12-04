@@ -2056,6 +2056,89 @@
     return goi(than);
   }
 
+  // Tài liệu giảng dạy (kế hoạch dạy, giáo án, kịch bản thu âm) — chỉ đọc,
+  // lấy thẳng từ docs/ trong kho (một nguồn duy nhất, không chép lại nội
+  // dung vào tệp JS nào để khỏi lệch nhau khi sửa). Chỉ tiếng Việt. Chỉ
+  // hiện sau khi đăng nhập quản trị ở ve_quan_tri(), không phải màn riêng.
+  var TAI_LIEU_GV = [
+    { tep: 'GIAO-AN-THEO-TIET-261b.md', ten: 'Giáo án theo tiết — mười buổi lý thuyết' },
+    { tep: 'KE-HOACH-DAY-THEO-VIDEO-261b.md', ten: 'Kế hoạch dạy theo video' },
+    { tep: 'LICH-TRINH-261b-EC1103-2.md', ten: 'Lịch trình giảng dạy 261b' },
+    { tep: 'KICH-BAN-THU-AM-BUOI-1-2.md', ten: 'Kịch bản thu âm — buổi 1, 2' },
+    { tep: 'KICH-BAN-THU-AM-CHUONG-2-5.md', ten: 'Kịch bản thu âm — Chương 2 đến 5' },
+    { tep: 'HUONG-DAN-ZENODO.md', ten: 'Hướng dẫn đưa ComDraft lên Zenodo' }
+  ];
+
+  // Bộ chuyển Markdown sang HTML rất gọn — chỉ đủ cho đúng cú pháp các tệp
+  // trong docs/ (tiêu đề #/##/###, bảng, gạch ngang ---, danh sách -, đậm
+  // **, nghiêng *, mã `, liên kết [,]()); không phải trình dịch Markdown
+  // đầy đủ. Nội dung lấy từ tệp trong kho (đáng tin), không phải SV gõ vào,
+  // nên dùng innerHTML ở nơi gọi là an toàn.
+  function md_sang_html(md) {
+    function thoat(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function inline(s) {
+      s = thoat(s);
+      s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+      s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+      s = s.replace(/\*([^*]+)\*/g, '<i>$1</i>');
+      s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      return s;
+    }
+    var dong = md.replace(/\r\n/g, '\n').split('\n');
+    var ra = [], i = 0;
+    while (i < dong.length) {
+      var d = dong[i];
+      var mDe = d.match(/^(#{1,3})\s+(.*)$/);
+      if (mDe) { var c = mDe[1].length + 1; ra.push('<h' + c + '>' + inline(mDe[2]) + '</h' + c + '>'); i++; continue; }
+      if (/^-{3,}\s*$/.test(d)) { ra.push('<hr>'); i++; continue; }
+      if (/^\s*\|/.test(d)) {
+        var hb = [];
+        while (i < dong.length && /^\s*\|/.test(dong[i])) { hb.push(dong[i]); i++; }
+        var ob = '<table class="md-bang"><tbody>';
+        hb.forEach(function (h, idx) {
+          if (idx === 1 && /^[\s|:-]+$/.test(h)) return;
+          var o = h.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map(function (x) { return x.trim(); });
+          var the_ = idx === 0 ? 'th' : 'td';
+          ob += '<tr>' + o.map(function (x) { return '<' + the_ + '>' + inline(x) + '</' + the_ + '>'; }).join('') + '</tr>';
+        });
+        ra.push(ob + '</tbody></table>');
+        continue;
+      }
+      if (/^[-*]\s/.test(d)) {
+        var muc = [];
+        while (i < dong.length && /^[-*]\s/.test(dong[i])) { muc.push('<li>' + inline(dong[i].replace(/^[-*]\s+/, '')) + '</li>'); i++; }
+        ra.push('<ul>' + muc.join('') + '</ul>');
+        continue;
+      }
+      if (d.trim() === '') { i++; continue; }
+      var doan = [d]; i++;
+      while (i < dong.length && dong[i].trim() !== '' && !/^(#{1,3})\s/.test(dong[i]) &&
+             !/^\s*\|/.test(dong[i]) && !/^[-*]\s/.test(dong[i]) && !/^-{3,}\s*$/.test(dong[i])) {
+        doan.push(dong[i]); i++;
+      }
+      ra.push('<p>' + inline(doan.join(' ')) + '</p>');
+    }
+    return ra.join('');
+  }
+
+  // Mở một tệp trong docs/ ngay trong khung xem — lấy nội dung bằng fetch vì
+  // app không gói sẵn nội dung các tệp này (một nguồn duy nhất là docs/).
+  function xem_tai_lieu_gv(tep, ten) {
+    var k = khung_xem(ten, null);
+    k.than.className = 'than than-rong';
+    var o = el('div', 'md-doc');
+    o.appendChild(el('p', 'rieng', t('qt.tailieu.dangtai')));
+    k.than.appendChild(o);
+    fetch('./docs/' + tep).then(function (res) {
+      if (!res.ok) throw new Error('http ' + res.status);
+      return res.text();
+    }).then(function (vb) {
+      o.innerHTML = md_sang_html(vb);
+    }).catch(function () {
+      o.innerHTML = ''; o.appendChild(el('p', 'rieng', t('qt.tailieu.loi')));
+    });
+  }
+
   function ve_quan_tri(r, bao) {
     phien = null; dang_thi = false;
     var v = $('#khung'); v.innerHTML = '';
@@ -2199,6 +2282,19 @@
     the3.appendChild(o_lop); the3.appendChild(o_ds);
     var h3 = el('div', 'nut-hang'); h3.appendChild(nhap_b); the3.appendChild(h3);
     v.appendChild(the3);
+
+    var the4 = el('div', 'the'); the4.style.marginTop = '14px';
+    the4.appendChild(el('h2', null, t('qt.tailieu.tieude')));
+    the4.appendChild(el('p', 'rieng', t('qt.tailieu.mo')));
+    var ds4 = el('div', 'ds-tailieu');
+    TAI_LIEU_GV.forEach(function (x) {
+      var b = el('button', 'nut nho', x.ten); b.type = 'button';
+      b.addEventListener('click', function () { xem_tai_lieu_gv(x.tep, x.ten); });
+      ds4.appendChild(b);
+    });
+    the4.appendChild(ds4);
+    v.appendChild(the4);
+
     them_chan(v);
   }
 
