@@ -743,7 +743,10 @@
       l.buoi.forEach(function (b) {
         var m = el('div', b.kiemTra ? 'tkb-buoi co-kt' : 'tkb-buoi');
         var tieu = el('b', null, t('tkb.buoi') + ' ' + b.so + ' - ' + dinh_dang_ngay(b.ngay));
-        if (b.kiemTra) tieu.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra')));
+        if (b.kiemTra) {
+          var hinh = ngu() === 'en' ? b.kiemTra.hinhThucEn : b.kiemTra.hinhThucVi;
+          tieu.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: b.kiemTra.so, hinh: hinh })));
+        }
         m.appendChild(tieu);
         m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
         ds.appendChild(m);
@@ -759,10 +762,16 @@
       khoi.appendChild(diem);
       d.appendChild(khoi);
     });
-    // Thi cuối kỳ dùng chung một bài (hình thức Thực hành, 50%) cho cả hai
-    // lớp nhưng đề cương không cho ngày cụ thể — nói rõ để sinh viên không
-    // tưởng nhầm nó rơi vào một trong các buổi liệt kê ở trên.
-    d.appendChild(el('p', 'rieng', t('tkb.kthp.luuy')));
+    // Bài kiểm tra 4/4 (thi cuối kỳ, kết thúc học phần) dùng chung cho cả hai
+    // lớp nhưng đề cương không cho ngày cụ thể — hiện thành thẻ riêng, cùng
+    // kiểu với ba bài kia, để sinh viên thấy đủ bốn bài chứ không chỉ ba
+    // buổi có ngày; không tưởng nhầm nó rơi vào buổi nào liệt kê ở trên.
+    var the4 = el('div', 'tkb-buoi co-kt');
+    var tieu4 = el('b', null, t('tkb.kthp.tieu'));
+    tieu4.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: 4, hinh: ngu() === 'en' ? 'Final exam' : 'Thi cuối kỳ' })));
+    the4.appendChild(tieu4);
+    the4.appendChild(el('p', null, t('tkb.kthp.luuy')));
+    d.appendChild(the4);
     var mo = el('button', 'nut chinh', '🪑 ' + t('lop.ao.mo')); mo.type = 'button';
     mo.style.marginTop = '14px';
     mo.addEventListener('click', xem_lop_ao);
@@ -806,9 +815,12 @@
       // bớt dãy/bàn đi).
       var khung = el('div', 'lop-ao-day');
       var stt = 1;
+      var ten_day = (l.choNgoi && l.choNgoi.tenDay) || [];
       for (var d = 0; d < so_day; d++) {
         var cot = el('div', 'lop-ao-cot');
-        cot.appendChild(el('b', 'day-nhan', t('lop.ao.day') + ' ' + (d + 1)));
+        var nhan_day = t('lop.ao.day') + ' ' + (d + 1);
+        if (ten_day[d]) nhan_day += ' - ' + (ngu() === 'en' ? ten_day[d].en : ten_day[d].vi);
+        cot.appendChild(el('b', 'day-nhan', nhan_day));
         for (var ban = 0; ban < ban_moi_day; ban++) {
           var o_ban = el('div', 'ban');
           o_ban.appendChild(el('span', 'ban-nhan', t('lop.ao.ban') + ' ' + (d * ban_moi_day + ban + 1)));
@@ -891,7 +903,10 @@
           var m = el('p', null);
           m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
                         x.b.so + ' - ' + dinh_dang_ngay(x.b.ngay)));
-          if (x.b.kiemTra) m.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra')));
+          if (x.b.kiemTra) {
+            var hinh2 = ngu() === 'en' ? x.b.kiemTra.hinhThucEn : x.b.kiemTra.hinhThucVi;
+            m.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: x.b.kiemTra.so, hinh: hinh2 })));
+          }
           k_tkb.appendChild(m);
         });
         v.appendChild(k_tkb);
