@@ -737,8 +737,8 @@
       var l = LOP[k];
       if (!l) return;
       var khoi = el('div', 'tkb-lop');
-      khoi.appendChild(el('b', null, ten_lop(k) + ' · ' + l.ma));
-      khoi.appendChild(el('small', null, l.phong + ' · ' + (ngu() === 'en' ? l.gioEn : l.gioVi)));
+      khoi.appendChild(el('b', null, ten_lop(k) + ' · ' + t('tkb.malop') + ' ' + l.maNgan));
+      khoi.appendChild(el('small', null, l.ma + ' · ' + l.phong + ' · ' + (ngu() === 'en' ? l.gioEn : l.gioVi)));
       var ds = el('div', 'tkb-ds');
       l.buoi.forEach(function (b) {
         var m = el('div', 'tkb-buoi');
@@ -815,7 +815,7 @@
     }
     ['ly_thuyet', 'thuc_hanh'].forEach(function (k2) {
       if (!LOP[k2]) return;
-      var btn = el('button', null, ten_lop(k2)); btn.type = 'button';
+      var btn = el('button', null, ten_lop(k2) + ' · ' + LOP[k2].maNgan); btn.type = 'button';
       btn.dataset.lop = k2;
       btn.addEventListener('click', function () { hien = k2; ve(); });
       tab.appendChild(btn);
@@ -2198,7 +2198,7 @@
         var l = LOP[k];
         if (!l) return;
         var hang = el('div', 'stt-hang');
-        hang.appendChild(el('span', null, ten_lop(k)));
+        hang.appendChild(el('span', null, ten_lop(k) + ' · ' + l.maNgan));
         var sel = el('select');
         var trong = el('option', null, t('hs.stt.chuachon')); trong.value = '';
         sel.appendChild(trong);

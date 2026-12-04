@@ -20,6 +20,10 @@
 registerLop({
   ly_thuyet: {
     ma: '261b_EC1103_2_tructiep',
+    // Mã ngắn để sinh viên nhận ra đúng lớp của mình nhanh hơn mã chính thức
+    // (dài, nhiều dấu gạch dưới) — giảng viên đọc mã này tại lớp, giống cách
+    // EnQuiz dùng một mã lớp ngắn. Không gửi đi đâu, chỉ hiển thị trong app.
+    maNgan: 'LT-261B',
     phong: 'C0105',
     gioVi: 'Thứ 7 và Chủ nhật, tiết 1–3 (07g00–09g20)',
     gioEn: 'Saturday and Sunday, periods 1–3 (07:00–09:20)',
@@ -65,6 +69,7 @@ registerLop({
   },
   thuc_hanh: {
     ma: '261b_EC1103_(BT)_5_tructiep',
+    maNgan: 'TH-261B',
     phong: 'A0105 — Mô phỏng Kinh tế',
     gioVi: 'Thứ 7, ca 3–4 (12g30–17g30)',
     gioEn: 'Saturday, sessions 3–4 (12:30–17:30)',
