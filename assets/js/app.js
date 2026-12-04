@@ -801,18 +801,22 @@
       // Hương cho — đầy dãy 1 mới sang dãy 2, không phải ai ngồi đúng bàn nào.
       var so_day = (l.choNgoi && l.choNgoi.soDay) || 1;
       var ban_moi_day = (l.choNgoi && l.choNgoi.banMoiDay) || Math.ceil(l.siSo / moi_ban);
+      // Luôn vẽ đủ soDay dãy, mỗi dãy đủ banMoiDay bàn — đúng khung phòng thật,
+      // kể cả khi lớp chưa đông tới mức lấp hết (chỗ thừa vẽ trống, không ẩn
+      // bớt dãy/bàn đi).
       var khung = el('div', 'lop-ao-day');
       var stt = 1;
-      for (var d = 0; d < so_day && stt <= l.siSo; d++) {
+      for (var d = 0; d < so_day; d++) {
         var cot = el('div', 'lop-ao-cot');
         cot.appendChild(el('b', 'day-nhan', t('lop.ao.day') + ' ' + (d + 1)));
-        for (var ban = 0; ban < ban_moi_day && stt <= l.siSo; ban++) {
+        for (var ban = 0; ban < ban_moi_day; ban++) {
           var o_ban = el('div', 'ban');
           o_ban.appendChild(el('span', 'ban-nhan', t('lop.ao.ban') + ' ' + (d * ban_moi_day + ban + 1)));
           var hang = el('div', 'cho-day');
-          for (var c = 0; c < moi_ban && stt <= l.siSo; c++) {
-            var o = el('span', 'cho', String(stt));
-            if (cua_toi === stt) { o.classList.add('toi'); o.title = t('lop.ao.toi'); }
+          for (var c = 0; c < moi_ban; c++) {
+            var con_cho = stt <= l.siSo;
+            var o = el('span', con_cho ? 'cho' : 'cho trong', con_cho ? String(stt) : '');
+            if (con_cho && cua_toi === stt) { o.classList.add('toi'); o.title = t('lop.ao.toi'); }
             hang.appendChild(o);
             stt++;
           }
