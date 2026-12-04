@@ -8,15 +8,26 @@
    CLAUDE.md. Sĩ số và số thứ tự (TT) lấy từ phiếu điểm chính thức
    (BM-ĐT-26-00) của từng lớp, chỉ giữ lại con số.
 
-   Sơ đồ chỗ ngồi (choNgoi) chỉ là lưới mặc định đơn giản (2 chỗ một bàn,
-   xếp tuần tự theo TT) vì chưa có sơ đồ phòng thật — cô Hương có phòng thật
-   rồi thì sửa lại moiBan/soBan ở đây, hoặc điền tuyChinh cho từng buổi (mảng
-   TT theo đúng thứ tự muốn xếp vào từng bàn) nếu một buổi xếp khác buổi
-   thường. Sinh viên chỉ tự chọn "tôi là TT số mấy" trong Hồ sơ để làm nổi
-   bật đúng ô của mình — lựa chọn ấy chỉ nằm trên máy của chính họ, không
-   gửi đi đâu nên không thể dùng để GV biết ai chọn số nào trên các máy
-   khác; muốn xếp đúng người đúng chỗ thì GV vẫn phải tự quan sát trên lớp
-   rồi sửa tuyChinh ở đây, giống cách data/lectures.js vẫn làm. */
+   Sơ đồ chỗ ngồi (choNgoi): cô Hương cho biết phòng thật có 3 dãy bàn, mỗi
+   dãy tối đa 10 bàn (soDay: 3, banMoiDay: 10), mỗi bàn 2 chỗ (moiBan: 2) —
+   vẫn chỉ là khung chung của phòng, không phải ai ngồi đúng bàn nào, nên
+   vẫn xếp tuần tự theo TT: đầy dãy 1 rồi mới sang dãy 2, dãy 3. Lớp đông
+   hơn 3×10×2 = 60 chỗ thì phải tăng banMoiDay hoặc soDay. Muốn xếp khác
+   (một buổi đổi chỗ) thì điền tuyChinh cho buổi đó (mảng TT theo đúng thứ
+   tự muốn xếp vào từng bàn, xem xem_lop_ao() trong app.js). Sinh viên chỉ
+   tự chọn "tôi là TT số mấy" trong Hồ sơ để làm nổi bật đúng ô của mình —
+   lựa chọn ấy chỉ nằm trên máy của chính họ, không gửi đi đâu nên không
+   thể dùng để GV biết ai chọn số nào trên các máy khác; muốn xếp đúng
+   người đúng chỗ thì GV vẫn phải tự quan sát trên lớp rồi sửa tuyChinh ở
+   đây, giống cách data/lectures.js vẫn làm.
+
+   kiemTra: true đánh dấu buổi có kiểm tra quá trình (xem đề cương chi tiết,
+   mục A2 — 40%, và gợi ý ngày ở tài liệu lịch trình giảng dạy), để app làm
+   nổi bật buổi đó trong khối "Lịch dạy". Thi cuối kỳ (kết thúc học phần,
+   A3 — 50%) theo đề cương là hình thức Thực hành nhưng KHÔNG có ngày cụ
+   thể trong tài liệu nguồn — lịch thi do trường công bố sau, không rơi vào
+   buổi nào trong 10 buổi lý thuyết hay 5 buổi thực hành ở dưới; xem khoá
+   i18n tkb.kthp.luuy. */
 registerLop({
   ly_thuyet: {
     ma: '261b_EC1103_2_tructiep',
@@ -28,7 +39,7 @@ registerLop({
     gioVi: 'Thứ 7 và Chủ nhật, tiết 1–3 (07g00–09g20)',
     gioEn: 'Saturday and Sunday, periods 1–3 (07:00–09:20)',
     siSo: 30,
-    choNgoi: { moiBan: 2 },
+    choNgoi: { moiBan: 2, soDay: 3, banMoiDay: 10 },
     diem: [
       { ma: 'cc', vi: 'Chuyên cần', en: 'Attendance', tyLe: 10 },
       { ma: 'qt', vi: 'Quá trình - trắc nghiệm, tự luận, thực hành (3 bài)', en: 'Process - MCQ, essay, practical (3 tests)', tyLe: 40 },
@@ -53,7 +64,7 @@ registerLop({
       { so: 6, ngay: '2026-12-20', chuong: ['ch3'],
         viNoiDung: 'Chương 3 (tt): khách hàng, đối tác, cơ quan nhà nước và truyền thông (3.2); bàn tiệc (3.3)',
         enNoiDung: 'Chapter 3 (cont.): customers, partners, state agencies and press (3.2); banquet etiquette (3.3)' },
-      { so: 7, ngay: '2026-12-26', chuong: ['ch3'],
+      { so: 7, ngay: '2026-12-26', chuong: ['ch3'], kiemTra: true,
         viNoiDung: 'Chương 3 (tt): môi trường đa văn hóa (3.4); tình huống tổng hợp. Kiểm tra quá trình 1 - trắc nghiệm',
         enNoiDung: 'Chapter 3 (cont.): cross-cultural environments (3.4); case review. Process test 1 - MCQ' },
       { so: 8, ngay: '2026-12-27', chuong: ['ch4'],
@@ -62,7 +73,7 @@ registerLop({
       { so: 9, ngay: '2027-01-02', chuong: ['ch4', 'ch5'],
         viNoiDung: 'Chương 4 (tt): kỹ năng đàm phán (4.3), đàm phán thương vụ 20 máy tính; Chương 5: phân loại văn bản (5.1)',
         enNoiDung: 'Chapter 4 (cont.): negotiation skills (4.3), the 20-computer deal; Chapter 5: document classification (5.1)' },
-      { so: 10, ngay: '2027-01-03', chuong: ['ch5'],
+      { so: 10, ngay: '2027-01-03', chuong: ['ch5'], kiemTra: true,
         viNoiDung: 'Chương 5 (tt): nội dung và thể thức văn bản (5.2); văn bản hành chính (5.3); văn bản thương mại (5.4). Ôn tập. Kiểm tra quá trình 2 - tự luận',
         enNoiDung: 'Chapter 5 (cont.): content and formality (5.2); administrative documents (5.3); commercial documents (5.4). Review. Process test 2 - essay' }
     ]
@@ -74,7 +85,7 @@ registerLop({
     gioVi: 'Thứ 7, ca 3–4 (12g30–17g30)',
     gioEn: 'Saturday, sessions 3–4 (12:30–17:30)',
     siSo: 34,
-    choNgoi: { moiBan: 2 },
+    choNgoi: { moiBan: 2, soDay: 3, banMoiDay: 10 },
     diem: [
       { ma: 'kthp', vi: 'Kết thúc học phần - một bài thi thực hành', en: 'Final exam - one practical test', tyLe: 50 }
     ],

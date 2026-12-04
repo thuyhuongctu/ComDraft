@@ -714,6 +714,12 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
 .tkb-buoi { background: var(--mat-2); border-radius: var(--bo-nho); padding: 9px 12px; }
 .tkb-buoi b { font-size: 13px; color: var(--chu-nhat); }
 .tkb-buoi p { font-size: 13px; margin-top: 3px; }
+.tkb-buoi.co-kt { box-shadow: 0 0 0 1.5px var(--vang) inset; }
+.nhan-kt {
+  display: inline-block; margin-left: 7px; padding: 2px 7px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .3px;
+  background: var(--vang-nen); color: var(--vang); vertical-align: middle;
+}
 .tkb-diem { margin-top: 10px; }
 .tkb-diem > b { font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--chu-mo); }
 .tkb-diem p { font-size: 13.5px; margin-top: 4px; }
@@ -721,7 +727,14 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
 .tkb-chuong p { font-size: 13.5px; color: var(--chu-nhat); margin-top: 3px; }
 
 /* ------------------------------------------------------------- lớp học ảo */
-.lop-ao-luoi { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+/* 3 dãy nằm cạnh nhau (đúng khung phòng thật cô cho: dãy đi từ trước ra sau
+   phòng), mỗi dãy xếp bàn dọc xuống — cuộn ngang nếu màn quá hẹp cho 3 dãy. */
+.lop-ao-day { display: flex; gap: 14px; margin-top: 14px; overflow-x: auto; padding-bottom: 4px; }
+.lop-ao-cot { display: flex; flex-direction: column; gap: 10px; flex: 1 1 0; min-width: 92px; }
+.lop-ao-cot > b.day-nhan {
+  display: block; text-align: center; font-size: 11.5px; color: var(--chu-mo);
+  text-transform: uppercase; letter-spacing: .3px;
+}
 .lop-ao .ban {
   background: var(--mat-2); border-radius: var(--bo-nho); box-shadow: var(--clay-nho);
   padding: 8px 10px; text-align: center;

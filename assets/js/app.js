@@ -741,8 +741,10 @@
       khoi.appendChild(el('small', null, l.ma + ' · ' + l.phong + ' · ' + (ngu() === 'en' ? l.gioEn : l.gioVi)));
       var ds = el('div', 'tkb-ds');
       l.buoi.forEach(function (b) {
-        var m = el('div', 'tkb-buoi');
-        m.appendChild(el('b', null, t('tkb.buoi') + ' ' + b.so + ' - ' + dinh_dang_ngay(b.ngay)));
+        var m = el('div', b.kiemTra ? 'tkb-buoi co-kt' : 'tkb-buoi');
+        var tieu = el('b', null, t('tkb.buoi') + ' ' + b.so + ' - ' + dinh_dang_ngay(b.ngay));
+        if (b.kiemTra) tieu.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra')));
+        m.appendChild(tieu);
         m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
         ds.appendChild(m);
       });
@@ -757,6 +759,10 @@
       khoi.appendChild(diem);
       d.appendChild(khoi);
     });
+    // Thi cuối kỳ dùng chung một bài (hình thức Thực hành, 50%) cho cả hai
+    // lớp nhưng đề cương không cho ngày cụ thể — nói rõ để sinh viên không
+    // tưởng nhầm nó rơi vào một trong các buổi liệt kê ở trên.
+    d.appendChild(el('p', 'rieng', t('tkb.kthp.luuy')));
     var mo = el('button', 'nut chinh', '🪑 ' + t('lop.ao.mo')); mo.type = 'button';
     mo.style.marginTop = '14px';
     mo.addEventListener('click', xem_lop_ao);
@@ -790,27 +796,35 @@
       var l = LOP[hien];
       if (!l) return;
       var cua_toi = luu.stt && luu.stt[hien];
-      var luoi = el('div', 'lop-ao-luoi');
       var moi_ban = (l.choNgoi && l.choNgoi.moiBan) || 2;
-      var tong_ban = Math.ceil(l.siSo / moi_ban);
-      for (var ban = 0; ban < tong_ban; ban++) {
-        var d = el('div', 'ban');
-        d.appendChild(el('span', 'ban-nhan', t('lop.ao.ban') + ' ' + (ban + 1)));
-        var day = el('div', 'cho-day');
-        for (var c = 0; c < moi_ban; c++) {
-          var stt = ban * moi_ban + c + 1;
-          if (stt > l.siSo) break;
-          var o = el('span', 'cho', String(stt));
-          if (cua_toi === stt) { o.classList.add('toi'); o.title = t('lop.ao.toi'); }
-          day.appendChild(o);
+      // soDay/banMoiDay là khung phòng thật (3 dãy, tối đa 10 bàn/dãy) cô
+      // Hương cho — đầy dãy 1 mới sang dãy 2, không phải ai ngồi đúng bàn nào.
+      var so_day = (l.choNgoi && l.choNgoi.soDay) || 1;
+      var ban_moi_day = (l.choNgoi && l.choNgoi.banMoiDay) || Math.ceil(l.siSo / moi_ban);
+      var khung = el('div', 'lop-ao-day');
+      var stt = 1;
+      for (var d = 0; d < so_day && stt <= l.siSo; d++) {
+        var cot = el('div', 'lop-ao-cot');
+        cot.appendChild(el('b', 'day-nhan', t('lop.ao.day') + ' ' + (d + 1)));
+        for (var ban = 0; ban < ban_moi_day && stt <= l.siSo; ban++) {
+          var o_ban = el('div', 'ban');
+          o_ban.appendChild(el('span', 'ban-nhan', t('lop.ao.ban') + ' ' + (d * ban_moi_day + ban + 1)));
+          var hang = el('div', 'cho-day');
+          for (var c = 0; c < moi_ban && stt <= l.siSo; c++) {
+            var o = el('span', 'cho', String(stt));
+            if (cua_toi === stt) { o.classList.add('toi'); o.title = t('lop.ao.toi'); }
+            hang.appendChild(o);
+            stt++;
+          }
+          o_ban.appendChild(hang);
+          cot.appendChild(o_ban);
         }
-        d.appendChild(day);
-        luoi.appendChild(d);
+        khung.appendChild(cot);
       }
-      noi.appendChild(luoi);
-      // Chưa có sơ đồ thật của cô (xem ghi chú choNgoi trong data/lop.js) nên
-      // luôn xếp tuần tự theo TT — nhắc rõ để sinh viên không tưởng đây là
-      // chỗ ngồi thật trên lớp.
+      noi.appendChild(khung);
+      // Chưa có sơ đồ thật của cô cho TỪNG buổi (xem ghi chú choNgoi trong
+      // data/lop.js) nên luôn xếp tuần tự theo TT trong khung 3 dãy — nhắc rõ
+      // để sinh viên không tưởng đây là đúng bàn mình ngồi trên lớp.
       noi.appendChild(el('p', 'rieng', t('lop.ao.chuaxep')));
     }
     ['ly_thuyet', 'thuc_hanh'].forEach(function (k2) {
@@ -873,6 +887,7 @@
           var m = el('p', null);
           m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
                         x.b.so + ' - ' + dinh_dang_ngay(x.b.ngay)));
+          if (x.b.kiemTra) m.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra')));
           k_tkb.appendChild(m);
         });
         v.appendChild(k_tkb);
