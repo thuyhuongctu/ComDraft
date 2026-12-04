@@ -1150,6 +1150,23 @@ html[data-theme="dark"] .hero-ban-do {
 .bang-qt th, .bang-qt td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--mat-2); vertical-align: top; white-space: nowrap; }
 .bang-qt th { color: var(--chu-mo); font-weight: 600; }
 .bang-qt td small { display: block; color: var(--chu-mo); font-size: 12px; }
+
+/* --------------------------------------------------------- tài liệu giảng dạy (quản trị) */
+.ds-tailieu { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.md-doc { font-size: 14px; line-height: 1.6; color: var(--chu-nhat); }
+.md-doc h2 { font-family: var(--head); font-size: 19px; color: var(--coral-dam); margin: 18px 0 8px; }
+.md-doc h2:first-child { margin-top: 0; }
+.md-doc h3 { font-family: var(--head); font-size: 16px; color: var(--chinh); margin: 14px 0 6px; }
+.md-doc h4 { font-size: 14px; font-weight: 700; margin: 10px 0 4px; }
+.md-doc p { margin: 8px 0; }
+.md-doc ul { margin: 8px 0; padding-left: 20px; }
+.md-doc li { margin-bottom: 4px; }
+.md-doc hr { border: none; border-top: 1px solid var(--vien); margin: 16px 0; }
+.md-doc code { background: var(--mat-2); border-radius: 5px; padding: 1px 5px; font-size: 12.5px; }
+.md-doc a { color: var(--chinh); }
+.md-doc .md-bang { width: 100%; border-collapse: collapse; font-size: 13px; margin: 10px 0; }
+.md-doc .md-bang th, .md-doc .md-bang td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--mat-2); vertical-align: top; }
+.md-doc .md-bang th { color: var(--chu-mo); font-weight: 600; background: var(--mat-2); }
 .o-phut { width: 76px; padding: 8px 10px; border: 0; border-radius: 12px; font: inherit; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); }
 .o-ten .o-ds { width: 100%; margin-top: 10px; padding: 11px 13px; border: 0; border-radius: 14px; font: inherit; font-size: 13.5px; background: var(--mat-2); color: var(--chu); box-shadow: var(--clay-lom); resize: vertical; }
 .phieu .loi-gd:empty { min-height: 0; }
