@@ -714,6 +714,19 @@
 
   function ten_lop(ma) { return t(ma === 'ly_thuyet' ? 'tkb.lop.lythuyet' : 'tkb.lop.thuchanh'); }
 
+  // Nhãn "Bài kiểm tra x/4" của một buổi — kt.thuocLop cho biết bài này THẬT
+  // RA tính điểm cho lớp nào (vd. bài 3/4 làm ở buổi TH5 nhưng tính điểm lớp
+  // lý thuyết). Khi lớp đang liệt kê buổi (lop_dang_xem) khác lớp sở hữu
+  // điểm, phải ghi rõ "(tính điểm lớp ...)" ngay trên nhãn — không thì sinh
+  // viên lớp đang xem dễ hiểu lầm đây là bài kiểm tra của chính lớp mình.
+  function nhan_kiem_tra(kt, lop_dang_xem) {
+    var hinh = ngu() === 'en' ? kt.hinhThucEn : kt.hinhThucVi;
+    if (kt.thuocLop && kt.thuocLop !== lop_dang_xem) {
+      return t('tkb.kiemtra.nhan.lop', { so: kt.so, hinh: hinh, lop: ten_lop(kt.thuocLop) });
+    }
+    return t('tkb.kiemtra.nhan', { so: kt.so, hinh: hinh });
+  }
+
   // Buổi nào (của lớp nào) có dạy chương này — dùng ở trang chi tiết chương.
   function tkb_cho_chuong(id) {
     var ra = [];
@@ -783,10 +796,7 @@
       l.buoi.forEach(function (b) {
         var m = el('div', b.kiemTra ? 'tkb-buoi co-kt' : 'tkb-buoi');
         var tieu = el('b', null, t('tkb.buoi') + ' ' + b.so + ' - ' + dinh_dang_ngay(b.ngay));
-        if (b.kiemTra) {
-          var hinh = ngu() === 'en' ? b.kiemTra.hinhThucEn : b.kiemTra.hinhThucVi;
-          tieu.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: b.kiemTra.so, hinh: hinh })));
-        }
+        if (b.kiemTra) tieu.appendChild(el('span', 'nhan-kt', nhan_kiem_tra(b.kiemTra, k)));
         m.appendChild(tieu);
         m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
         var lk = ve_hoc_lieu_buoi(b);
@@ -794,6 +804,22 @@
         ds.appendChild(m);
       });
       khoi.appendChild(ds);
+      // Bài kết thúc học phần CỦA RIÊNG LỚP NÀY — đề cương không cho ngày cụ
+      // thể nên hiện thành thẻ riêng, không rơi vào buổi nào liệt kê ở trên.
+      // Lớp lý thuyết có đủ 4 bài kiểm tra (3 bài quá trình ở trên + bài này
+      // = 4/4, mục A2–A3 đề cương) nên vẫn đánh số 4/4; lớp thực hành CHỈ có
+      // một bài thi riêng (mục kthp bên dưới, không liên quan ba bài quá
+      // trình của lớp lý thuyết — kể cả bài 3/4 làm ở buổi TH5 của chính lớp
+      // này) nên KHÔNG đánh số x/4, tránh hiểu lầm lớp thực hành cũng có bốn
+      // bài — xem ghi chú đầu data/lop.js.
+      var theKet = el('div', 'tkb-buoi co-kt');
+      var tieuKet = el('b', null, t('tkb.kthp.tieu'));
+      tieuKet.appendChild(el('span', 'nhan-kt', k === 'ly_thuyet'
+        ? t('tkb.kiemtra.nhan', { so: 4, hinh: ngu() === 'en' ? 'Final exam' : 'Thi cuối kỳ' })
+        : t('tkb.kthpth.nhan')));
+      theKet.appendChild(tieuKet);
+      theKet.appendChild(el('p', null, t('tkb.kthp.luuy')));
+      khoi.appendChild(theKet);
       var diem = el('div', 'tkb-diem');
       diem.appendChild(el('b', null, t('tkb.diem')));
       l.diem.forEach(function (x) {
@@ -804,16 +830,6 @@
       khoi.appendChild(diem);
       d.appendChild(khoi);
     });
-    // Bài kiểm tra 4/4 (thi cuối kỳ, kết thúc học phần) dùng chung cho cả hai
-    // lớp nhưng đề cương không cho ngày cụ thể — hiện thành thẻ riêng, cùng
-    // kiểu với ba bài kia, để sinh viên thấy đủ bốn bài chứ không chỉ ba
-    // buổi có ngày; không tưởng nhầm nó rơi vào buổi nào liệt kê ở trên.
-    var the4 = el('div', 'tkb-buoi co-kt');
-    var tieu4 = el('b', null, t('tkb.kthp.tieu'));
-    tieu4.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: 4, hinh: ngu() === 'en' ? 'Final exam' : 'Thi cuối kỳ' })));
-    the4.appendChild(tieu4);
-    the4.appendChild(el('p', null, t('tkb.kthp.luuy')));
-    d.appendChild(the4);
     var mo = el('button', 'nut chinh', '🪑 ' + t('lop.ao.mo')); mo.type = 'button';
     mo.style.marginTop = '14px';
     mo.addEventListener('click', xem_lop_ao);
@@ -946,10 +962,7 @@
           var m = el('p', null);
           m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
                         x.b.so + ' - ' + dinh_dang_ngay(x.b.ngay)));
-          if (x.b.kiemTra) {
-            var hinh2 = ngu() === 'en' ? x.b.kiemTra.hinhThucEn : x.b.kiemTra.hinhThucVi;
-            m.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: x.b.kiemTra.so, hinh: hinh2 })));
-          }
+          if (x.b.kiemTra) m.appendChild(el('span', 'nhan-kt', nhan_kiem_tra(x.b.kiemTra, x.lop)));
           hop.appendChild(m);
           var lk2 = ve_hoc_lieu_buoi(x.b);
           if (lk2) hop.appendChild(lk2);

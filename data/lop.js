@@ -21,14 +21,26 @@
    người đúng chỗ thì GV vẫn phải tự quan sát trên lớp rồi sửa tuyChinh ở
    đây, giống cách data/lectures.js vẫn làm.
 
-   kiemTra: { so, hinhThucVi, hinhThucEn } đánh dấu buổi có một trong ba bài
-   kiểm tra quá trình (đề cương chi tiết, mục A2 — 40% chung cho cả ba bài;
-   ngày/buổi theo gợi ý ở tài liệu lịch trình giảng dạy): so 1 = trắc
-   nghiệm (buổi 7, lớp lý thuyết), so 2 = tự luận (buổi 10, lớp lý thuyết),
-   so 3 = thực hành (buổi TH5, lớp thực hành). Bài thứ tư — thi cuối kỳ,
-   kết thúc học phần, mục A3, 50%, hình thức Thực hành — KHÔNG có ngày cụ
-   thể trong tài liệu nguồn nên không gắn vào buổi nào; hiện thành một thẻ
-   riêng trong khối "Lịch dạy" (xem khoi_tkb() trong app.js).
+   kiemTra: { so, hinhThucVi, hinhThucEn, thuocLop } đánh dấu buổi có một
+   trong ba bài kiểm tra quá trình CỦA LỚP LÝ THUYẾT (đề cương chi tiết, mục
+   A2 — 40% chung cho cả ba bài; ngày/buổi theo gợi ý ở tài liệu lịch trình
+   giảng dạy): so 1 = trắc nghiệm (buổi 7), so 2 = tự luận (buổi 10), so 3 =
+   thực hành (buổi TH5). Bài thứ tư — thi cuối kỳ, kết thúc học phần, mục
+   A3, 50%, hình thức Thực hành — KHÔNG có ngày cụ thể trong tài liệu nguồn
+   nên không gắn vào buổi nào; hiện thành một thẻ riêng trong khối lớp lý
+   thuyết (xem khoi_tkb() trong app.js).
+
+   Cả bốn bài trên (1–4) đều TÍNH ĐIỂM CHO LỚP LÝ THUYẾT, dù bài so 3 làm
+   vào buổi TH5 — một buổi của LỚP THỰC HÀNH — theo đúng gợi ý tài liệu lịch
+   trình (thực hành đi trước lý thuyết Chương 5 nên mượn buổi thực hành để
+   tổ chức bài thi hình thức thực hành). Vì buổi mang bài ấy không phải lớp
+   sở hữu điểm, buổi TH5 phải ghi thêm thuocLop: 'ly_thuyet' để app chú rõ
+   "(tính điểm lớp lý thuyết)" trên nhãn — không thì sinh viên lớp thực hành
+   dễ hiểu lầm đây là bài thứ 3 trong 4 bài CỦA LỚP MÌNH. Lớp thực hành thật
+   ra chỉ có MỘT bài thi riêng (mục kthp 50% ở diem bên dưới, "một bài thi
+   thực hành", không đánh số 1-4 vì không liên quan tới ba bài quá trình
+   của lớp lý thuyết) — cũng không có ngày cụ thể, hiện thành thẻ riêng
+   trong khối lớp thực hành (t('tkb.kthpth.nhan'), không dùng nhãn x/4).
 
    trangDau: { chN: trang } — trang slide bắt đầu của từng chương trong buổi
    ấy (lấy từ cột "Học liệu ComDraft" trong tài liệu lịch trình giảng dạy và
@@ -127,7 +139,9 @@ registerLop({
         viNoiDung: 'Bài 2 (tt) - Báo cáo; Bài 3 - Văn bản thương mại: thư tín thương mại',
         enNoiDung: 'Lab 2 (cont.) - Report; Lab 3 - Commercial documents: business correspondence' },
       { so: 'TH5', ngay: '2027-01-23', chuong: ['ch5'], bai: 'th3',
-        kiemTra: { so: 3, hinhThucVi: 'Thực hành', hinhThucEn: 'Practical' },
+        // thuocLop: bài này tính điểm cho lớp LÝ THUYẾT (3/4 bài quá trình),
+        // không phải bài thi riêng của lớp thực hành — xem ghi chú đầu tệp.
+        kiemTra: { so: 3, hinhThucVi: 'Thực hành', hinhThucEn: 'Practical', thuocLop: 'ly_thuyet' },
         viNoiDung: 'Bài 3 (tt) - Báo giá; hợp đồng, biên bản nghiệm thu và thanh lý',
         enNoiDung: 'Lab 3 (cont.) - Quotation; contract, acceptance and liquidation minutes' }
     ]
