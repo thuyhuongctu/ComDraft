@@ -726,6 +726,46 @@
     return ra;
   }
 
+  // Liên kết thẳng tới slide/video của một buổi — dựa vào chuong/trangDau/
+  // gioiThieu/bai trong data/lop.js, để sinh viên bấm từ TKB là mở đúng chỗ
+  // thay vì phải tự dò trong danh mục bài giảng theo chương.
+  function hoc_lieu_buoi(b) {
+    var ds = [];
+    if (b.gioiThieu) ds.push({ loai: 'slide', bo: 'gt', trang: 1, nhan: t('tkb.hoclieu.gioithieu') });
+    (b.chuong || []).forEach(function (cid) {
+      var trang = (b.trangDau && b.trangDau[cid]) || 1;
+      var ten_chuong = (ngu() === 'en' ? 'Chapter ' : 'Chương ') + cid.replace('ch', '');
+      ds.push({ loai: 'slide', bo: cid, trang: trang, nhan: t('tkb.hoclieu.slide') + ' ' + ten_chuong });
+    });
+    if (b.bai) {
+      var ch5 = BAI.filter(function (x) { return x.id === 'ch5'; })[0];
+      var th = ch5 && ch5.thucHanh && ch5.thucHanh[{ th1: 0, th2: 1, th3: 2 }[b.bai]];
+      if (th) {
+        var ten_bai = ngu() === 'en' ? th.en : th.vi;
+        ds.push({ loai: 'slide', bo: b.bai, trang: 1, taiVe: th.slide && th.slide.taiVe, nhan: t('tkb.hoclieu.slide') + ' ' + ten_bai });
+        if (th.video) ds.push({ loai: 'video', tep: th.video.tep, taiVe: th.video.taiVe, nhan: t('tkb.hoclieu.video') + ' ' + ten_bai });
+      }
+    }
+    return ds;
+  }
+
+  // Vẽ hàng nút học liệu (slide/video) của một buổi — dùng chung cho khối
+  // "Lịch dạy" và khối tóm tắt ở trang chi tiết chương.
+  function ve_hoc_lieu_buoi(b) {
+    var ds = hoc_lieu_buoi(b);
+    if (!ds.length) return null;
+    var hang = el('div', 'tkb-hoclieu');
+    ds.forEach(function (x) {
+      var nut = el('button', 'nut-hoclieu', x.nhan); nut.type = 'button';
+      nut.addEventListener('click', function () {
+        if (x.loai === 'slide') xem_slide(x.nhan, x.bo, x.taiVe || null, x.trang);
+        else xem_video(x.nhan, x.tep, x.taiVe || null);
+      });
+      hang.appendChild(nut);
+    });
+    return hang;
+  }
+
   // Khối lịch dạy + cách tính điểm, hiện trên trang "Bài giảng" khi còn
   // trong thời gian dạy đợt 261b này (xem lop_con_hieu).
   function khoi_tkb() {
@@ -749,6 +789,8 @@
         }
         m.appendChild(tieu);
         m.appendChild(el('p', null, ngu() === 'en' ? b.enNoiDung : b.viNoiDung));
+        var lk = ve_hoc_lieu_buoi(b);
+        if (lk) m.appendChild(lk);
         ds.appendChild(m);
       });
       khoi.appendChild(ds);
@@ -900,6 +942,7 @@
         var k_tkb = el('div', 'the tkb-chuong');
         k_tkb.appendChild(el('b', null, t('tkb.tieude')));
         ds_tkb.forEach(function (x) {
+          var hop = el('div');
           var m = el('p', null);
           m.appendChild(document.createTextNode(ten_lop(x.lop) + ' · ' + t('tkb.buoi') + ' ' +
                         x.b.so + ' - ' + dinh_dang_ngay(x.b.ngay)));
@@ -907,7 +950,10 @@
             var hinh2 = ngu() === 'en' ? x.b.kiemTra.hinhThucEn : x.b.kiemTra.hinhThucVi;
             m.appendChild(el('span', 'nhan-kt', t('tkb.kiemtra.nhan', { so: x.b.kiemTra.so, hinh: hinh2 })));
           }
-          k_tkb.appendChild(m);
+          hop.appendChild(m);
+          var lk2 = ve_hoc_lieu_buoi(x.b);
+          if (lk2) hop.appendChild(lk2);
+          k_tkb.appendChild(hop);
         });
         v.appendChild(k_tkb);
       }
@@ -1032,10 +1078,10 @@
     return { hop: hop, than: than, day: day };
   }
 
-  function xem_slide(ten, bo, tai_ve) {
-    qua_cong('slide:' + slide_bo_dung(bo).bo, function () { mo_slide(ten, bo, tai_ve); });
+  function xem_slide(ten, bo, tai_ve, trang_dau) {
+    qua_cong('slide:' + slide_bo_dung(bo).bo, function () { mo_slide(ten, bo, tai_ve, trang_dau); });
   }
-  function mo_slide(ten, bo, tai_ve) {
+  function mo_slide(ten, bo, tai_ve, trang_dau) {
     var dung = slide_bo_dung(bo);
     bo = dung.bo;
     var so = dung.so;
@@ -1046,7 +1092,10 @@
       return;
     }
     var k = khung_xem(ten, tai_ve);
-    var i = 1;
+    // Mở đúng trang bắt đầu nội dung buổi (TKB) thay vì luôn trang 1 — xem
+    // trangDau trong data/lop.js; vẫn kẹp trong khoảng hợp lệ phòng khi số
+    // trang slide thay đổi mà quên cập nhật trangDau.
+    var i = Math.min(so, Math.max(1, trang_dau || 1));
 
     var anh = el('img', 'trang');
     anh.alt = ''; anh.draggable = false;

@@ -725,6 +725,12 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
 .tkb-diem p { font-size: 13.5px; margin-top: 4px; }
 .tkb-chuong > b { font-size: 13px; color: var(--chinh); display: block; margin-bottom: 6px; }
 .tkb-chuong p { font-size: 13.5px; color: var(--chu-nhat); margin-top: 3px; }
+.tkb-hoclieu { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.nut-hoclieu {
+  font-family: inherit; font-size: 12px; font-weight: 600; color: var(--chinh);
+  background: var(--mat); border: none; border-radius: 999px; padding: 5px 11px;
+  box-shadow: var(--clay-lom); cursor: pointer;
+}
 
 /* ------------------------------------------------------------- lớp học ảo */
 /* 3 dãy nằm cạnh nhau (đúng khung phòng thật cô cho: dãy đi từ trước ra sau
