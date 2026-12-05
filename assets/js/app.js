@@ -2323,6 +2323,58 @@
     h2.appendChild(csv1); h2.appendChild(csv2); the2.appendChild(h2);
     v.appendChild(the2);
 
+    // Danh sách sinh viên ghi danh: dùng lại đúng dữ liệu của nút tải CSV ở trên
+    // (qt_tai_lieu, bảng ec1103_doc_opens) nhưng xem ngay trong app thay vì phải
+    // tải tệp về mở. Gộp theo email vì một người mở nhiều slide/video ra nhiều
+    // dòng nhật ký — xem trực tiếp thì cần danh sách NGƯỜI, không phải danh sách
+    // LƯỢT MỞ. Tải riêng khi bấm nút (không tải cùng lúc với qt_xem) vì có thể
+    // tới 5000 dòng, nặng hơn hẳn phần còn lại của màn quản trị.
+    var the_gd = el('div', 'the'); the_gd.style.marginTop = '14px';
+    the_gd.appendChild(el('h2', null, t('qt.ghidanh.tieude')));
+    the_gd.appendChild(el('p', 'rieng', t('qt.ghidanh.mo')));
+    var khung_gd = el('div');
+    var xem_gd = el('button', 'nut nho', t('qt.ghidanh.xem')); xem_gd.type = 'button';
+    xem_gd.addEventListener('click', function () {
+      xem_gd.disabled = true; xem_gd.textContent = t('qt.tailieu.dangtai');
+      goi_qt('qt_tai_lieu').then(function (x) {
+        xem_gd.remove();
+        if (!x.ok) { khung_gd.appendChild(el('p', 'loi-gd', loi_thi(x))); return; }
+        var theo = {};
+        x.tai_lieu.forEach(function (d) {
+          var g = theo[d.email];
+          if (!g) g = theo[d.email] = { ten: d.ten, email: d.email, so: 0, dau: d.created_at, cuoi: d.created_at };
+          g.so++;
+          // Nhật ký máy chủ trả về mới nhất trước (created_at giảm dần) nên dòng đầu
+          // gặp mỗi email đã là lần mở GẦN NHẤT — lấy luôn tên ở đó cho đúng hiện tại,
+          // phòng khi người học đổi tên tự khai giữa các lần ghi danh.
+          if (d.created_at > g.cuoi) g.cuoi = d.created_at;
+          if (d.created_at < g.dau) { g.dau = d.created_at; }
+        });
+        var ds = Object.keys(theo).map(function (k) { return theo[k]; })
+          .sort(function (a, b) { return a.cuoi < b.cuoi ? 1 : -1; });
+        if (!ds.length) { khung_gd.appendChild(el('p', 'rieng', t('qt.ghidanh.trong'))); return; }
+        var cuon = el('div', 'bang-cuon');
+        var bg = el('table', 'bang-qt');
+        var dau_hang = el('tr');
+        ['qt.c.ten', 'qt.ghidanh.solan', 'qt.ghidanh.daumo', 'qt.ghidanh.cuoimo'].forEach(function (k) {
+          var th_ = el('th', null, t(k)); th_.scope = 'col'; dau_hang.appendChild(th_);
+        });
+        bg.appendChild(dau_hang);
+        ds.forEach(function (g) {
+          var h = el('tr');
+          var o_ten = el('td', null, g.ten || ''); o_ten.appendChild(el('small', null, g.email)); h.appendChild(o_ten);
+          h.appendChild(el('td', null, String(g.so)));
+          h.appendChild(el('td', null, gio_vn(g.dau)));
+          h.appendChild(el('td', null, gio_vn(g.cuoi)));
+          bg.appendChild(h);
+        });
+        cuon.appendChild(bg); khung_gd.appendChild(cuon);
+      }, function () { xem_gd.remove(); khung_gd.appendChild(el('p', 'loi-gd', loi_thi(null))); });
+    });
+    khung_gd.appendChild(xem_gd);
+    the_gd.appendChild(khung_gd);
+    v.appendChild(the_gd);
+
     var the3 = el('div', 'the o-ten'); the3.style.marginTop = '14px';
     the3.appendChild(el('label', null, t('qt.nhap')));
     the3.appendChild(el('p', 'rieng', t('qt.nhap.mo')));
