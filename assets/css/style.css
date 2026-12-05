@@ -10,6 +10,15 @@
   --coral-dam: #AC4D33;
   --coral-nhat: #FBCEC9;
 
+  /* Màu nhấn PHỤ, mượn từ bộ nhận diện xanh aqua của BizOn (bizonland.com,
+     cùng tác giả) — chỉ dùng cho vài chỗ không phải nút hành động chính
+     (liên kết trong tài liệu, nút điều hướng phụ tới slide/video), để phân
+     biệt "đi tới nơi khác" khỏi "làm một việc" (vẫn dùng --chinh). Không
+     đổi màu đất sét làm tông chính của ứng dụng. */
+  --aqua: #1E8A93;
+  --aqua-dam: #0E6269;
+  --aqua-nhat: #DCF1F2;
+
   --nen: #FAF0EA;
   --nen-sau: #F3E4DC;
   --mat: #FEF8F5;
@@ -69,6 +78,10 @@ html[data-theme="dark"] {
   --coral: #E89187;
   --coral-dam: #F0A79E;
   --coral-nhat: #4A302B;
+
+  --aqua: #6FCBD4;
+  --aqua-dam: #94DBE1;
+  --aqua-nhat: #1C3A3D;
 
   --nen: #241D1B;
   --nen-sau: #1B1614;
@@ -727,7 +740,9 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
 .tkb-chuong p { font-size: 13.5px; color: var(--chu-nhat); margin-top: 3px; }
 .tkb-hoclieu { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .nut-hoclieu {
-  font-family: inherit; font-size: 12px; font-weight: 600; color: var(--chinh);
+  /* Màu aqua phụ: đây là nút ĐI TỚI đúng slide/video, không phải nút làm một
+     việc (nộp bài, mở bài...) — những nút đó vẫn giữ --chinh (đất sét). */
+  font-family: inherit; font-size: 12px; font-weight: 600; color: var(--aqua);
   background: var(--mat); border: none; border-radius: 999px; padding: 5px 11px;
   box-shadow: var(--clay-lom); cursor: pointer;
 }
@@ -1169,7 +1184,7 @@ html[data-theme="dark"] .hero-ban-do {
 .md-doc li { margin-bottom: 4px; }
 .md-doc hr { border: none; border-top: 1px solid var(--vien); margin: 16px 0; }
 .md-doc code { background: var(--mat-2); border-radius: 5px; padding: 1px 5px; font-size: 12.5px; }
-.md-doc a { color: var(--chinh); }
+.md-doc a { color: var(--aqua-dam); }
 .md-doc .md-bang { width: 100%; border-collapse: collapse; font-size: 13px; margin: 10px 0; }
 .md-doc .md-bang th, .md-doc .md-bang td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--mat-2); vertical-align: top; }
 .md-doc .md-bang th { color: var(--chu-mo); font-weight: 600; background: var(--mat-2); }
