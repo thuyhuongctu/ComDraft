@@ -123,10 +123,22 @@ html[data-theme="dark"] {
   --hero-man-mau: 36, 29, 27;
 }
 
+/* Bảng màu "Đất sét": tắt hẳn aqua, cho những ai thích nguyên bản đất sét
+   một tông. Đặt SAU khối nền tối ở trên để cùng mức ưu tiên (0,1,1) thì
+   luật đến sau thắng — nhờ vậy dùng được cả khi đang ở chế độ tối (gộp hai
+   thuộc tính data-theme và data-bang-mau trên <html>). Không cần viết lại
+   cả nghìn chỗ đã dùng var(--aqua...) trong tệp này: ba biến trỏ thẳng về
+   đúng ba biến đất sét sẵn có, nơi dùng chúng tự đổi màu theo. */
+html[data-bang-mau="dat-set"] {
+  --aqua: var(--chinh);
+  --aqua-dam: var(--coral-dam);
+  --aqua-nhat: var(--chinh-nen);
+}
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 /* Cỡ biểu tượng nét ở những nút không có lớp .bt riêng. */
-.sang-toi button svg { width: 17px; height: 17px; }
+.sang-toi button svg, .bang-mau button svg { width: 17px; height: 17px; }
 .khung-phim .nut-phat svg { width: 26px; height: 26px; }
 .dieu-nhac .phat svg { width: 19px; height: 19px; }
 
@@ -258,17 +270,17 @@ body {
 .cong-cu { display: flex; gap: 8px; margin-top: 18px; padding: 0 4px; }
 .cong-cu > * { flex: 1; }
 
-.ngu, .sang-toi {
+.ngu, .sang-toi, .bang-mau {
   display: flex; border-radius: 999px; overflow: hidden;
   background: var(--mat-2); box-shadow: var(--clay-lom); padding: 3px;
 }
-.ngu button, .sang-toi button {
+.ngu button, .sang-toi button, .bang-mau button {
   flex: 1; border: none; background: transparent; cursor: pointer;
   font-family: var(--body); font-size: 12.5px; font-weight: 700;
   color: var(--chu-mo); padding: 6px 4px; border-radius: 999px;
   transition: background .16s, color .16s, box-shadow .16s;
 }
-.ngu button[aria-pressed="true"], .sang-toi button[aria-pressed="true"] {
+.ngu button[aria-pressed="true"], .sang-toi button[aria-pressed="true"], .bang-mau button[aria-pressed="true"] {
   background: var(--mat); color: var(--aqua); box-shadow: var(--clay-nho);
 }
 
@@ -1020,7 +1032,7 @@ p.rieng { font-size: 12.5px; color: var(--chu-mo); margin-top: 10px; line-height
   }
   /* Vòng tiêu điểm không bao giờ được chạy hiệu ứng, kể cả ở đây. */
   /* Cỡ mặc định của biểu tượng nét. Nút nào cần khác thì tự đè bên dưới. */
-.sang-toi button svg { width: 17px; height: 17px; }
+.sang-toi button svg, .bang-mau button svg { width: 17px; height: 17px; }
 .khung-phim .nut-phat svg { width: 26px; height: 26px; }
 .dieu-nhac .phat svg { width: 19px; height: 19px; }
 
