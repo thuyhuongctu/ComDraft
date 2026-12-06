@@ -10,14 +10,15 @@
   --coral-dam: #AC4D33;
   --coral-nhat: #FBCEC9;
 
-  /* Màu nhấn PHỤ, mượn từ bộ nhận diện xanh aqua của BizOn (bizonland.com,
-     cùng tác giả) — chỉ dùng cho vài chỗ không phải nút hành động chính
-     (liên kết trong tài liệu, nút điều hướng phụ tới slide/video), để phân
-     biệt "đi tới nơi khác" khỏi "làm một việc" (vẫn dùng --chinh). Không
-     đổi màu đất sét làm tông chính của ứng dụng. */
-  --aqua: #1E8A93;
-  --aqua-dam: #0E6269;
-  --aqua-nhat: #DCF1F2;
+  /* Màu nhấn PHỤ, lấy ĐÚNG giá trị thật trong mã nguồn BizOn (bizonland.com,
+     cùng tác giả, css/bizon-clay.css): --aqua = --clay-teal-2 (#1E7E8C),
+     --aqua-dam = --clay-teal (#006687, "màu nhấn BizOn" chính hãng),
+     --aqua-nhat = --clay-c5 (#D9F0F2) — không tự bịa màu nữa. Dùng cho
+     điều hướng/thông tin khắp ứng dụng; nút "làm một việc" và thành tích
+     vẫn giữ --chinh (đất sét), không đổi tông chính của ứng dụng. */
+  --aqua: #1E7E8C;
+  --aqua-dam: #006687;
+  --aqua-nhat: #D9F0F2;
 
   --nen: #FAF0EA;
   --nen-sau: #F3E4DC;
@@ -79,9 +80,13 @@ html[data-theme="dark"] {
   --coral-dam: #F0A79E;
   --coral-nhat: #4A302B;
 
-  --aqua: #6FCBD4;
-  --aqua-dam: #94DBE1;
-  --aqua-nhat: #1C3A3D;
+  /* Vẫn lấy từ BizOn (css/bizon-clay.css, khối nền tối): --aqua = --clay-teal
+     bản tối (#5EC4D6), --aqua-dam = --clay-teal bản thẻ nổi ".the" (#85CED1,
+     sáng hơn để làm chữ nhấn trên nền tối), --aqua-nhat = --clay-c1 bản tối
+     (#1D4E55). */
+  --aqua: #5EC4D6;
+  --aqua-dam: #85CED1;
+  --aqua-nhat: #1D4E55;
 
   --nen: #241D1B;
   --nen-sau: #1B1614;
