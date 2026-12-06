@@ -2713,6 +2713,19 @@
     if (m) m.setAttribute('content', x === 'dark' ? '#241D1B' : '#DC756A');
   }
 
+  // Bảng màu: "aqua" (mặc định, có thêm xanh aqua cho chỗ điều hướng/thông
+  // tin) hay "dat-set" (tắt hẳn aqua, chỉ còn một tông đất sét như trước).
+  // Chỉ cần đổi thuộc tính trên <html>; ba biến --aqua/--aqua-dam/--aqua-nhat
+  // tự trỏ lại về đúng ba biến đất sét khi ở data-bang-mau="dat-set" (xem
+  // style.css), nên không phải viết lại từng nơi đã dùng var(--aqua...).
+  function dat_bang_mau(x) {
+    document.documentElement.setAttribute('data-bang-mau', x);
+    try { localStorage.setItem('comdraft.bangmau', x); } catch (e) {}
+    document.querySelectorAll('[data-mau-btn]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.mauBtn === x ? 'true' : 'false');
+    });
+  }
+
   // Nút "làm mới": xoá sạch bộ nhớ đệm của service worker rồi tải lại
   // trang, thay vì chỉ reload() suông. Trang này chạy cache-first (xem
   // sw.js) nên F5 thường vẫn trả về ảnh/mã cũ đã lưu; sinh viên không biết
@@ -2790,6 +2803,9 @@
       th = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
     dat_theme(th);
+    var bm;
+    try { bm = localStorage.getItem('comdraft.bangmau'); } catch (e) {}
+    dat_bang_mau(bm === 'dat-set' ? 'dat-set' : 'aqua');
     var tung_chon_ngu;
     try { tung_chon_ngu = !!localStorage.getItem('comdraft.lang'); } catch (e) {}
     window.I18n.khoi_dong();
@@ -2800,6 +2816,9 @@
     });
     document.querySelectorAll('[data-theme-btn]').forEach(function (b) {
       b.addEventListener('click', function () { dat_theme(b.dataset.themeBtn); });
+    });
+    document.querySelectorAll('[data-mau-btn]').forEach(function (b) {
+      b.addEventListener('click', function () { dat_bang_mau(b.dataset.mauBtn); });
     });
     var nut_lam_moi = $('#nut-lam-moi');
     if (nut_lam_moi) nut_lam_moi.addEventListener('click', lam_moi_ung_dung);
