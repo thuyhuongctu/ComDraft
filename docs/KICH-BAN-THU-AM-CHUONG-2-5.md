@@ -63,11 +63,14 @@ Giảng viên đã chốt bốn trong sáu điểm còn treo ở mục dưới:
 - **Chương 3, trang 13 và 15:** xác nhận không nằm trong video nào (trùng đoạn «Nhiệm vụ»); trang
   13 dùng ở buổi 7, vòng 2 — đã khớp với Tiết 2 (phút 0–25, tình huống tổng hợp) trong
   `GIAO-AN-THEO-TIET-261b.md`.
+- **Chương 2, trang 15 (dòng tài liệu tham khảo cắt mất năm xuất bản):** không sửa được — giảng
+  viên xác nhận tệp gốc của slide này không còn, không phải chỉ chưa gửi. Giữ nguyên ảnh slide như
+  hiện tại; không phải vấn đề của lời đọc video 9, vì video 9 không đọc dòng tài liệu tham khảo ở
+  chân trang 15.
 
 ## Chỗ còn cần giảng viên quyết trước khi thu
 
-1. **Chương 2, trang 15:** dòng tài liệu tham khảo ở chân trang bị cắt mất năm xuất bản; cần tệp
-   gốc của slide mới sửa được — giảng viên chưa gửi tệp gốc, vẫn chờ.
+(Không còn điểm nào — sáu điểm ở trên đều đã quyết hoặc xác nhận không sửa được.)
 
 ---
 
