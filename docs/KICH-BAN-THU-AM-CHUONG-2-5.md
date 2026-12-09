@@ -49,19 +49,25 @@ Bốn ảnh slide tiếng Việt và hai tài liệu đã được sửa cho kh�
 
 Bản tiếng Anh của các chương dựng từ tài liệu riêng nên không đổi.
 
+## Đã quyết ngày 09/12/2026
+
+Giảng viên đã chốt bốn trong sáu điểm còn treo ở mục dưới:
+
+- **Chương 3, mục 3.3 (Video 12):** đã thêm quy tắc xếp chỗ cho khách chính và phiên dịch vào lời
+  đọc trang 8 («Khách chính ngồi vị trí danh dự... phiên dịch ngồi sát bên khách chính...») — quy
+  tắc chuẩn, không lấy từ slide (slide trang 8 không có mục này), giảng viên xem lại trước khi thu.
+- **Chương 3, mục 3.2 (Video 11):** giữ nguyên, không thêm câu riêng cho «đối tác» — câu nối hiện
+  tại đã đủ.
+- **Chương 2, Video 9:** giữ một video, không tách trang 10 – 15 thành hai video.
+- **Chương 5, trang 14 («phòng A0105»):** đúng với lớp 261b, giữ nguyên câu nhắc phòng.
+- **Chương 3, trang 13 và 15:** xác nhận không nằm trong video nào (trùng đoạn «Nhiệm vụ»); trang
+  13 dùng ở buổi 7, vòng 2 — đã khớp với Tiết 2 (phút 0–25, tình huống tổng hợp) trong
+  `GIAO-AN-THEO-TIET-261b.md`.
+
 ## Chỗ còn cần giảng viên quyết trước khi thu
 
-1. **Video 9 gánh sáu trang** (10 – 15, gồm bốn trang tổng kết chương) nên phần điện thoại nói gọn.
-   Có thể tách trang 12 – 15 thành một video tổng kết riêng.
-2. **Chương 3, mục 3.3:** slide trang 8 không có quy tắc xếp chỗ cho khách chính và phiên dịch, mà
-   nhiệm vụ buổi 6 là xếp chỗ mười người. Lời đọc không tự thêm quy tắc; cần bổ sung khi chốt.
-3. **Chương 3, mục 3.2:** slide không có nội dung riêng cho «đối tác»; lời đọc chỉ có một câu nối.
-4. **Chương 3, trang 13 và 15 không nằm trong video nào** (bài tập hai thẻ tình huống; chuẩn bị
-   Chương 4), vì trùng với đoạn «Nhiệm vụ». Trang 13 hợp với buổi 7, vòng 2.
-5. **Chương 5, trang 14** nhắc «phòng A0105»; lời đọc video 20 đọc đúng như slide. Nếu lớp 261b học
-   phòng khác thì bỏ câu ấy.
-6. **Chương 2, trang 15:** dòng tài liệu tham khảo ở chân trang bị cắt mất năm xuất bản; cần tệp
-   gốc của slide mới sửa được.
+1. **Chương 2, trang 15:** dòng tài liệu tham khảo ở chân trang bị cắt mất năm xuất bản; cần tệp
+   gốc của slide mới sửa được — giảng viên chưa gửi tệp gốc, vẫn chờ.
 
 ---
 
@@ -332,7 +338,9 @@ trên bàn tiệc, người ta vẫn đang quan sát cách mình ứng xử. Cá
 chiếc đĩa có bốn vùng nghi thức.
 
 Vùng thứ nhất, chỗ ngồi. Vị trí thể hiện thứ bậc. Vì vậy các bạn chờ chủ tiệc mời và xếp chỗ,
-đừng tự chọn ghế rồi ngồi xuống.
+đừng tự chọn ghế rồi ngồi xuống. Khách chính ngồi vị trí danh dự, đối diện cửa ra vào hoặc ngay
+bên phải chủ tiệc; phiên dịch ngồi sát bên khách chính để dịch liền mạch, không xếp lẫn giữa các
+khách khác.
 
 Vùng thứ hai, khi ăn. Chủ tiệc bắt đầu trước. Và không nói khi đang nhai. Muốn trả lời thì nuốt
 xong rồi hãy nói.
