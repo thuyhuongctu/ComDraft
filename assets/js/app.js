@@ -2699,6 +2699,12 @@
     lk.href = './chinh-sach.html';
     p4.appendChild(lk);
     ct.appendChild(p4);
+    var p5 = el('p');
+    var chPlay = el('a', null, t('ct.chplay'));
+    chPlay.href = 'https://play.google.com/store/apps/details?id=io.github.thuyhuongctu.comdraft';
+    chPlay.rel = 'noopener';
+    p5.appendChild(chPlay);
+    ct.appendChild(p5);
     v.appendChild(f);
   }
 
