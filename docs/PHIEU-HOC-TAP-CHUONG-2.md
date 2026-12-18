@@ -20,11 +20,13 @@ Mở ứng dụng ComDraft, **ghi danh** để mở slide và video.
 
 | Mục | Video (mục **Video** → Chương 2) | Dài | Slide Chương 2 |
 |---|---|---|---|
-| 2.1 Ấn tượng ban đầu và xã giao | Video 2.1 | 2 phút 9 | trang 1 – 4; bổ sung trang 16 |
-| 2.2 Thuyết trình | Video 2.2 | 2 phút 45 | trang 5 – 7; bổ sung trang 17 |
-| 2.3 Lắng nghe và đặt câu hỏi | Video 2.3 | 2 phút 19 | trang 8 – 9; bổ sung trang 18 |
-| 2.4 Giao tiếp qua điện thoại | Video 2.4 | 2 phút 51 | trang 10 – 12; bổ sung trang 19 |
-| Thực chiến cuối chương | Hướng dẫn ở **Phần 5** của phiếu này | — | trang 13 – 15; bổ sung trang 20 |
+| 2.1 Ấn tượng ban đầu và xã giao | Video 2.1 | 2 phút 9 | trang 1 – 4 và trang 16 |
+| 2.2 Thuyết trình | Video 2.2 | 2 phút 45 | trang 5 – 7 và trang 17 |
+| 2.3 Lắng nghe và đặt câu hỏi | Video 2.3 | 2 phút 19 | trang 8 – 9 và trang 18 |
+| 2.4 Giao tiếp qua điện thoại | Video 2.4 | 2 phút 51 | trang 10 – 12 và trang 19 |
+| Thực chiến cuối chương | Hướng dẫn ở **Phần 5** của phiếu này | — | trang 13 – 15 và trang 20 |
+
+Số trang hiện ở góc trình xem slide, ví dụ «Trang 16/20». Phiếu ghi kèm tên slide để bạn nhận ra đúng trang.
 
 **Nhóm và vai cố định** (giữ suốt chương, đổi vai sau mỗi mục): Trưởng nhóm (giữ giờ) · Thư ký
 (ghi phiếu nhóm) · Người quan sát (chấm bảng kiểm) · Người trình bày · Người phản biện.
@@ -35,7 +37,7 @@ Mở ứng dụng ComDraft, **ghi danh** để mở slide và video.
 
 ### 1A. Xem và ghi (cá nhân, 8 phút)
 
-Xem video 2.1 và slide trang 3 – 4.
+Xem video 2.1 và hai slide **«Quy tắc 4x20»** (trang 3), **«Nghi thức xã giao chốn công sở»** (trang 4).
 
 | Quy tắc 4 × 20 | Người đối diện «đọc» được gì ở cửa ải này? | Mình chuẩn bị gì trước? |
 |---|---|---|
@@ -57,7 +59,7 @@ Ba nghi thức xã giao — điền đúng / sai (Đ/S):
 **Tình huống.** Bạn là nhân viên kinh doanh mới của một công ty phân phối thiết bị văn phòng, gặp
 chị **Trần Mai — Trưởng phòng Hành chính** của một công ty khách hàng tại hội chợ. Bạn có 20 giây.
 
-1. Soạn lời tự giới thiệu theo công thức (slide bổ sung trang 16):
+1. Soạn lời tự giới thiệu theo công thức (slide **«Tự giới thiệu 20 giây & bảng kiểm 4 cửa ải»**, trang 16):
    **Chào + Tên + Đơn vị/vai trò → Một điều liên quan đến người nghe → Lời mời/đề nghị nhỏ.**
 
    ......................................................................................................................................................
@@ -102,7 +104,7 @@ Viết câu giới thiệu đúng thứ tự cho từng tình huống:
 
 ### 2A. Xem và ghi (cá nhân, 8 phút)
 
-Xem video 2.2 và slide trang 5 – 7.
+Xem video 2.2 và ba slide **«5 Bước chuẩn bị»**, **«Giải phẫu một bài thuyết trình chuẩn»**, **«Nghệ thuật trình bày»** (trang 5 – 7).
 
 1. Năm bậc chuẩn bị: (1) .......................... (2) .......................... (3) .......................... (4) .......................... (5) ..........................
 2. Cấu trúc bài thuyết trình: Mở đầu ...... % · Thân bài ...... % (tối đa ...... ý) · Kết luận ...... %
@@ -127,7 +129,7 @@ dụng học tập, đặc sản quê bạn). Điền trên **một trang A4**:
 ### 2C. Nhiệm vụ 4 — Thuyết trình 3 phút, không slide (cả lớp)
 
 Mỗi nhóm thuyết trình **3 phút**, Trưởng nhóm khác bấm giờ. Hai nhóm còn lại chấm theo **phiếu
-chấm thuyết trình** (slide bổ sung trang 17):
+chấm thuyết trình** (slide **«Phiếu chấm thuyết trình 3 phút»**, trang 17):
 
 | Tiêu chí | 0 | 1 | 2 | Ghi chú |
 |---|---|---|---|---|
@@ -156,7 +158,7 @@ chấm thuyết trình** (slide bổ sung trang 17):
 
 ### 3A. Xem và ghi (cá nhân, 8 phút)
 
-Xem video 2.3 và slide trang 8 – 9.
+Xem video 2.3 và hai slide **«5 Tầng sâu của sự lắng nghe»**, **«Ma trận đặt câu hỏi chiến lược»** (trang 8 – 9).
 
 1. Năm tầng lắng nghe từ nông đến sâu: .......................... → .......................... → .......................... → .......................... → ..........................
 2. Lắng nghe chủ động = Không .......................... + Phản hồi bằng .......................... + Diễn đạt lại: «Nếu em hiểu đúng thì ..........................».
@@ -193,7 +195,7 @@ Ghi loại câu hỏi (Đóng / Mở / Thăm dò), rồi **viết lại câu đ�
 | Người nghe có nói ra được cảm xúc của người nói không? (Có/Không) | | | |
 | Tầng lắng nghe cao nhất đạt được (1 – 5) | | | |
 
-Theo **phễu câu hỏi** (slide bổ sung trang 18): đi từ câu **mở** (rộng) → **thăm dò** (sâu) →
+Theo **phễu câu hỏi** (slide **«Phễu câu hỏi & 4 rào cản lắng nghe»**, trang 18): đi từ câu **mở** (rộng) → **thăm dò** (sâu) →
 **đóng** (chốt). Lượt nào người nghe đi đúng phễu?
 ......................................................................................................................................................
 
@@ -209,7 +211,7 @@ Theo **phễu câu hỏi** (slide bổ sung trang 18): đi từ câu **mở** (r
 
 ### 4A. Xem và ghi (cá nhân, 8 phút)
 
-Xem video 2.4 và slide trang 10 – 11.
+Xem video 2.4 và hai slide **«Kịch bản 4 bước cho cuộc gọi đi»**, **«Văn hóa nhận cuộc gọi & Di động nơi công sở»** (trang 10 – 11).
 
 | Bốn bước cuộc gọi đi | Việc cần làm | Câu mẫu của bạn |
 |---|---|---|
@@ -260,7 +262,7 @@ sang 14 giờ chiều mai, chị gọi lại cho tôi trước 17 giờ hôm nay
 # PHẦN 5 — THỰC CHIẾN CUỐI CHƯƠNG: NHIỆM VỤ KÉP
 
 *Phần này thay cho video hướng dẫn thực hành Chương 2 (đang soạn). Đọc kỹ trước khi bắt đầu; slide
-trang 13 và slide bổ sung trang 20.*
+**«Thực chiến: Nhiệm vụ kép»** (trang 13) và **«Hướng dẫn thực hành Chương 2: 4 trạm»** (trang 20).*
 
 ### Chia nhóm và đề bài
 
@@ -281,7 +283,7 @@ Lớp chia hai loại nhóm (giảng viên phân công):
 
 | Trạm | Làm gì | Phút | Sản phẩm |
 |---|---|---|---|
-| 1. Xem | Xem lại slide trang 10 – 13 và slide bổ sung trang 19 – 20 | 5 | — |
+| 1. Xem | Xem lại slide trang 10 – 13, «Kịch bản mẫu: gọi hẹn gặp & xử lý giao trễ» (trang 19) và «Hướng dẫn thực hành Chương 2: 4 trạm» (trang 20) | 5 | — |
 | 2. Chuẩn bị | Nhóm Thuyết trình sửa trang A4; Nhóm Điện thoại viết kịch bản bốn bước và **thẻ vai khách** | 25 | Trang A4 / kịch bản |
 | 3. Trình diễn | Mỗi nhóm 3 phút trước lớp | 3 / nhóm | Phần trình diễn |
 | 4. Chấm và rút kinh nghiệm | Nhóm khác chấm; nhóm trình diễn viết **ba điều sẽ làm tốt hơn** | 5 / nhóm | Phiếu chấm + 3 điều |
@@ -306,7 +308,7 @@ Lớp chia hai loại nhóm (giảng viên phân công):
 
 ### Câu hỏi thảo luận tổng kết chương
 
-- **TL13.** Bốn kỹ năng nối với nhau thành vòng (slide trang 12). Trong phần trình diễn của nhóm
+- **TL13.** Bốn kỹ năng nối với nhau thành vòng (slide **«Chuẩn trình giao tiếp chuyên nghiệp»**, trang 12). Trong phần trình diễn của nhóm
   bạn, kỹ năng nào «đỡ» cho kỹ năng nào?
 - **TL14.** Nhân viên A ở Chương 1 trượt cả bốn cửa ải. Hãy viết lại kịch bản cuộc gặp đó dùng đủ
   bốn kỹ năng của Chương 2.
@@ -334,7 +336,7 @@ Lớp chia hai loại nhóm (giảng viên phân công):
 **Tự ôn sau chương:**
 
 - Làm đủ **trắc nghiệm Chương 2** trên ứng dụng, đạt từ 8/10.
-- Trả lời vào vở **bốn câu hỏi tự luận** ở slide trang 15.
+- Trả lời vào vở **bốn câu hỏi tự luận** ở slide **«Ôn tập & Chuẩn bị»** (trang 15).
 - Chuẩn bị Chương 3: mỗi bạn sưu tầm **một tình huống khó xử có thật** tại nơi làm việc (ẩn danh,
   không ghi tên người, tên công ty).
 

@@ -56,7 +56,7 @@ def trang(bo, tieu_de, than, phu=''):
     phu_html = f'<div class="phu">{phu}</div>' if phu else ''
     return (f'<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><style>{CSS}'
             f':root{{--nen:{NEN[bo]}}}h1{{{TIEU_DE[bo]}}}</style></head><body>'
-            f'<div class="the">TRANG BỔ SUNG · {"CHƯƠNG 1" if bo == "ch1" else "CHƯƠNG 2"}</div>'
+            f'<div class="the">{"CHƯƠNG 1" if bo == "ch1" else "CHƯƠNG 2"} · THỰC HÀNH</div>'
             f'<h1>{tieu_de}</h1>{phu_html}{than}</body></html>')
 
 TRANG = []
@@ -95,8 +95,8 @@ TRANG.append(('ch1', 16, trang('ch1', 'Khắc phục nhiễu: 5 thói quen chuy�
  <div class="khoi trang"><b>Nhiễu ở khâu nào → thói quen nào</b>Mã hoá → 1, 2 · Kênh → 3 · Giải mã, phản hồi → 4 · Môi trường, cảm xúc → 5</div>
  <div class="khoi trang"><b>Câu hỏi đóng chặn cả chuỗi sự cố</b>«Dạ chị cần số liệu nào, gửi trước mấy giờ thứ Hai ạ?»</div>
 </div>
-<div class="chan kem">Hỏng ở yếu tố nào thì sửa đúng yếu tố ấy — trang 9.</div>
-''', 'Nối mô hình 5 bước (trang 4) và 4 nguồn nhiễu (trang 9) với việc cần làm')))
+<div class="chan kem">Hỏng ở yếu tố nào thì sửa đúng yếu tố ấy (slide «Nhận diện Nhiễu»).</div>
+''', 'Từ «Cỗ máy giao tiếp» và «Nhận diện Nhiễu» đến việc cần làm ngay')))
 
 TRANG.append(('ch1', 17, trang('ch1', 'Viết lại tin nhắn cộc lốc theo 5 nguyên tắc', '''
 <div class="luoi" style="grid-template-columns:1fr 1.5fr;align-items:stretch">
@@ -146,7 +146,7 @@ TRANG.append(('ch2', 17, trang('ch2', 'Phiếu chấm thuyết trình 3 phút', 
  <div class="khoi trang"><b>Góp ý 1 + 1</b>Một điều nên giữ, một điều nên sửa — nói về hành vi, không nói về con người.</div>
  <div class="khoi trang"><b>Lượt hai</b>Nhóm đã trình bày nói lại phần mở đầu theo góp ý.</div>
 </div>
-<div class="chan kem">Không slide: người nghe nhìn bạn, không nhìn màn hình — trang 5 – 7.</div>
+<div class="chan kem">Không slide: người nghe nhìn bạn, không nhìn màn hình .</div>
 ''', 'Hai nhóm chấm một nhóm — Phiếu học tập Chương 2, Phần 2')))
 
 TRANG.append(('ch2', 18, trang('ch2', 'Phễu câu hỏi &amp; 4 rào cản lắng nghe', '''
@@ -163,7 +163,7 @@ TRANG.append(('ch2', 18, trang('ch2', 'Phễu câu hỏi &amp; 4 rào cản lắ
   <div class="khoi trang"><b>4. Nhiễu xung quanh</b>Điện thoại, tiếng ồn, làm việc khác khi nghe.</div>
  </div>
 </div>
-<div class="chan kem">Đi từ rộng đến hẹp · mỗi lần một câu · hỏi xong im lặng chờ — trang 8 – 9.</div>
+<div class="chan kem">Đi từ rộng đến hẹp · mỗi lần một câu · hỏi xong im lặng chờ.</div>
 ''', 'Nối ba loại câu hỏi thành một trình tự — Phiếu học tập Chương 2, Phần 3')))
 
 TRANG.append(('ch2', 19, trang('ch2', 'Kịch bản mẫu: gọi hẹn gặp &amp; xử lý giao trễ', '''
@@ -187,16 +187,16 @@ TRANG.append(('ch2', 19, trang('ch2', 'Kịch bản mẫu: gọi hẹn gặp &am
 
 TRANG.append(('ch2', 20, trang('ch2', 'Hướng dẫn thực hành Chương 2: 4 trạm', '''
 <div class="luoi" style="grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px">
- <div class="khoi kem"><span class="so">1</span><b>Xem · 5 phút</b>Slide trang 10 – 13, trang bổ sung 19. Nhận vai: nhóm Thuyết trình hoặc nhóm Điện thoại.</div>
+ <div class="khoi kem"><span class="so">1</span><b>Xem · 5 phút</b>Xem lại «Kịch bản 4 bước», «Thực chiến» và «Kịch bản mẫu». Nhận vai: nhóm Thuyết trình hoặc nhóm Điện thoại.</div>
  <div class="khoi dao"><span class="so">2</span><b>Chuẩn bị · 25 phút</b>Thuyết trình: sửa trang A4 theo góp ý. Điện thoại: viết kịch bản 4 bước và thẻ vai khách.</div>
  <div class="khoi dat"><span class="so">3</span><b>Trình diễn · 3 phút</b>Trước lớp. Nhóm Điện thoại ngồi quay lưng, không nhìn nhau.</div>
- <div class="khoi xanh"><span class="so">4</span><b>Chấm · 5 phút</b>Hai nhóm khác chấm: phiếu thuyết trình (trang 17) hoặc bảng kiểm 4 bước gọi điện.</div>
+ <div class="khoi xanh"><span class="so">4</span><b>Chấm · 5 phút</b>Hai nhóm khác chấm: «Phiếu chấm thuyết trình 3 phút» hoặc bảng kiểm 4 bước gọi điện.</div>
 </div>
 <div class="luoi" style="grid-template-columns:1fr 1fr;margin-top:24px;flex:0 0 auto">
  <div class="khoi trang"><b>Bảng kiểm gọi điện (0 – 1 – 2)</b>Chuẩn bị · Mở đầu xin phép thời gian · Tóm tắt lại thỏa thuận · Để khách gác máy trước · Giọng tươi, rõ · (giao trễ) xin lỗi + phương án + mốc gọi lại</div>
  <div class="khoi trang"><b>Sau trình diễn</b>Mỗi nhóm viết <b style="display:inline">3 điều sẽ làm tốt hơn</b> nếu được làm lại, nộp cùng Phiếu học tập.</div>
 </div>
-''', 'Tóm tắt bài thực chiến trang 13 — chi tiết ở Phiếu học tập Chương 2, Phần 5')))
+''', 'Tóm tắt slide «Thực chiến: Nhiệm vụ kép» — chi tiết ở Phiếu học tập Chương 2, Phần 5')))
 
 
 def dung():

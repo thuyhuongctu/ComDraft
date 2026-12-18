@@ -19,14 +19,14 @@ chốt ý và gỡ chỗ vướng. Mở ứng dụng ComDraft (Google Play hoặ
 |---|---|---|
 | Video 1.4 — Các yếu tố ảnh hưởng | Mục **Video** → Chương 1 → 1.4 | 1 phút 51 |
 | Video 1.5 — Nguyên tắc giao tiếp | Mục **Video** → Chương 1 → 1.5 | 2 phút 19 |
-| Slide Chương 1 | Mục **Bài giảng** → Chương 1: trang 4, 9 – 14; trang bổ sung 15 – 17 | — |
+| Slide Chương 1 | Mục **Bài giảng** → Chương 1, từ trang 9 đến trang cuối (17). Số trang hiện ở góc trình xem, ví dụ «Trang 9/17» | — |
 | Trắc nghiệm Chương 1 | Mục **Ôn tập** → Chương 1 | 10 câu |
 
 **Lộ trình 135 phút** (kể cả giải lao):
 
 | Trạm | Việc của sinh viên | Phút |
 |---|---|---|
-| 1 | Xem video 1.4 và slide trang 4, 9; điền Phần A | 12 |
+| 1 | Xem video 1.4 và hai slide «Cỗ máy giao tiếp», «Nhận diện Nhiễu»; điền Phần A | 12 |
 | 2 | Nhóm làm Nhiệm vụ 1 (email giao việc bị hiểu sai) | 30 |
 | 3 | Hai nhóm trình bày, cả lớp phản biện theo câu hỏi thảo luận | 15 |
 | — | Giải lao | 10 |
@@ -38,7 +38,7 @@ chốt ý và gỡ chỗ vướng. Mở ứng dụng ComDraft (Google Play hoặ
 
 ## PHẦN A — Xem video 1.4, ghi chép có hướng dẫn (cá nhân, 10 phút)
 
-Xem video 1.4 và slide trang 4, 9. Điền vào chỗ trống.
+Xem video 1.4 và hai slide **«Cỗ máy Giao tiếp: Quá trình 5 bước»** (trang 4) và **«Nhận diện "Nhiễu"»** (trang 9). Điền vào chỗ trống.
 
 1. Quá trình giao tiếp có năm bước:
    (1) Người gửi .......................... → (2) .......................... → (3) Thông điệp đi qua .......................... → (4) .......................... → (5) ..........................
@@ -52,7 +52,7 @@ Xem video 1.4 và slide trang 4, 9. Điền vào chỗ trống.
 | Thông điệp và kênh | | |
 | Môi trường | | |
 
-4. Dòng ghi chú cuối slide trang 9 nói gì? Chép lại:
+4. Dòng ghi chú cuối slide «Nhận diện "Nhiễu"» nói gì? Chép lại:
    ......................................................................................................................................................
 
 ---
@@ -94,7 +94,7 @@ nhóm năm nhân viên:
    việc gì ngay tối thứ Sáu để tránh cả chuỗi sự cố?
 3. **Viết lại email** của chị Lan cho đúng: có tiêu đề rõ, gửi đích danh người phụ trách, nêu
    *việc gì – của ai – hạn khi nào – gửi dưới dạng gì*, và một câu yêu cầu xác nhận đã nhận việc.
-   (Gợi ý: slide bổ sung trang 15 – 16.)
+   (Gợi ý: xem slide **«Khắc phục nhiễu: 5 thói quen chuyên nghiệp»**, trang 16.)
 
 ......................................................................................................................................................
 ......................................................................................................................................................
@@ -113,7 +113,7 @@ nhóm năm nhân viên:
 
 ## PHẦN B — Xem video 1.5, ghi chép có hướng dẫn (cá nhân, 5 phút)
 
-Năm nguyên tắc giao tiếp hiệu quả (slide trang 10). Ở cột cuối, ghi **một hành vi cụ thể** cho
+Năm nguyên tắc giao tiếp hiệu quả (slide **«5 Nguyên tắc Vận hành Giao tiếp»**, trang 10). Ở cột cuối, ghi **một hành vi cụ thể** cho
 thấy người ta đang giữ nguyên tắc đó.
 
 | # | Nguyên tắc | Nội dung chính | Một hành vi cụ thể |
@@ -130,8 +130,8 @@ Câu «Thắng một cuộc cãi, ..........................................» t
 
 ## NHIỆM VỤ 2 — Chẩn đoán «cuộc gặp thảm hoạ» (nhóm, 15 phút)
 
-Đọc slide trang 11 (nhân viên A gặp khách lần đầu). **Che slide trang 12**, nhóm tự điền trước,
-rồi mới mở trang 12 để đối chiếu.
+Đọc slide **«Hồ sơ Case Study: Cuộc gặp thảm họa»** (trang 11). **Chưa lật sang** slide kế tiếp
+«Chẩn đoán lỗi hệ thống» (trang 12): nhóm tự điền trước, rồi mới mở ra để đối chiếu.
 
 | Lỗi của A | Hỏng ở khâu nào của quá trình giao tiếp? | Vi phạm nguyên tắc nào? | A nên làm gì thay vào đó? |
 |---|---|---|---|
@@ -140,7 +140,7 @@ rồi mới mở trang 12 để đối chiếu.
 | Nói liên tục 20 phút | | | |
 | Bắt máy điện thoại hai lần | | | |
 
-Nhóm bạn chẩn đoán **khác** slide trang 12 ở điểm nào? Ghi lại để tranh luận:
+Nhóm bạn chẩn đoán **khác** slide «Chẩn đoán lỗi hệ thống» ở điểm nào? Ghi lại để tranh luận:
 ......................................................................................................................................................
 
 ---
@@ -189,7 +189,7 @@ bản sau cho cả lớp.
 
 ## PHẦN C — Ba điều mang theo của Chương 1 (cá nhân)
 
-Đọc slide trang 13. Viết lại mỗi điều **bằng lời của bạn**, kèm một ví dụ từ việc học hoặc việc
+Đọc slide **«3 Cốt lõi cần mang theo»** (trang 13). Viết lại mỗi điều **bằng lời của bạn**, kèm một ví dụ từ việc học hoặc việc
 làm thêm.
 
 1. Có mục đích và có luật chơi: ................................................................................................
@@ -224,7 +224,7 @@ làm thêm.
 ## Chuẩn bị cho buổi sau (Chương 2)
 
 - Làm trọn **10 câu trắc nghiệm Chương 1** trên ứng dụng, đạt từ 8/10 trở lên.
-- Trả lời vào vở **câu hỏi tự luận** ở slide trang 14 (bốn câu).
+- Trả lời vào vở **câu hỏi tự luận** ở slide **«Ôn tập & Hành trang buổi tới»** (trang 14, bốn câu).
 - Xem trước video **2.1 Ấn tượng ban đầu và xã giao** (2 phút 9).
 - Mỗi nhóm chọn **một sản phẩm quen thuộc** để thuyết trình 3 phút ở Chương 2 (xem Phiếu học tập
   Chương 2, Nhiệm vụ 2).
