@@ -1,9 +1,10 @@
 # PHIẾU HỌC TẬP — CHƯƠNG 1 (PHẦN CUỐI)
 
 **Học phần:** Kỹ năng giao tiếp và soạn thảo văn bản (EC1103) · **Giảng viên:** Đỗ Thùy Hương
+
 **Nội dung:** 1.4 Các yếu tố ảnh hưởng đến quá trình giao tiếp · 1.5 Các nguyên tắc giao tiếp hiệu quả · Tổng kết Chương 1
 
-| Họ và tên: ................................................ | MSSV: ........................ |
+| Họ và tên: ...................................... | MSSV: ........................ |
 |---|---|
 | **Nhóm số:** ........ | **Ngày:** ...... / ...... / 20...... |
 

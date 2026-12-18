@@ -1,10 +1,11 @@
 # PHIẾU HỌC TẬP — CHƯƠNG 2: CÁC KỸ NĂNG GIAO TIẾP CHUYÊN NGHIỆP
 
 **Học phần:** Kỹ năng giao tiếp và soạn thảo văn bản (EC1103) · **Giảng viên:** Đỗ Thùy Hương
+
 **Nội dung:** 2.1 Ấn tượng ban đầu và xã giao · 2.2 Thuyết trình · 2.3 Lắng nghe và đặt câu hỏi ·
 2.4 Giao tiếp qua điện thoại · Thực chiến cuối chương
 
-| Họ và tên: ................................................ | MSSV: ........................ |
+| Họ và tên: ...................................... | MSSV: ........................ |
 |---|---|
 | **Nhóm số:** ........ | **Vai trong nhóm:** ................................ |
 

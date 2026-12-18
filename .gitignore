@@ -13,3 +13,6 @@ _tmp/
 
 # thư mục biên dịch tạm của Python
 __pycache__/
+
+# …và phiếu học tập bản sinh viên: PDF là bản để in, phát.
+!docs/phieu-hoc-tap/*.pdf
