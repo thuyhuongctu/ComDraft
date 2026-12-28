@@ -2705,6 +2705,14 @@
     chPlay.rel = 'noopener';
     p5.appendChild(chPlay);
     ct.appendChild(p5);
+    // Bản Windows trên Microsoft Store. Đứng dòng riêng: chung dòng với Google Play thì trên
+    // điện thoại chữ kéo sang phải, bị bong bóng Hương AI ở góc dưới che mất.
+    var p6 = el('p');
+    var chWin = el('a', null, t('ct.msstore'));
+    chWin.href = 'https://apps.microsoft.com/detail/9PMVF1TWN4G9';
+    chWin.rel = 'noopener';
+    p6.appendChild(chWin);
+    ct.appendChild(p6);
     v.appendChild(f);
   }
 
