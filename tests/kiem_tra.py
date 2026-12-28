@@ -113,6 +113,11 @@ def kiem_chan_trang(p):
                          "10.5281/zenodo") if s not in chu]
     ghi("Chân trang còn tên tác giả, ORCID và DOI", not thieu,
         "" if not thieu else "thiếu: %s" % thieu)
+    kho = [a.get_attribute("href") for a in p.locator("footer .chu-thich a").all()]
+    thieu = [s for s in ("play.google.com/store/apps/details?id=io.github.thuyhuongctu.comdraft",
+                         "apps.microsoft.com/detail/9PMVF1TWN4G9") if not any(s in h for h in kho)]
+    ghi("Chân trang có nút tải Google Play và Microsoft Store", not thieu,
+        "" if not thieu else "thiếu: %s" % thieu)
 
 
 def kiem_giay(p):
